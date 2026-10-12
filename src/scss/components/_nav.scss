@@ -1,3 +1,4 @@
+@use "sass:map";
 //
 // Nav (Navigation components)
 // --------------------------------------------------
@@ -174,7 +175,7 @@
 .bg-faded-primary-hover {
   transition: background-color .2s ease-in-out;
   &:hover {
-    background-color: map-get($theme-faded-colors, "primary") !important; // stylelint-disable-line declaration-no-important
+    background-color: map.get($theme-faded-colors, "primary") !important; // stylelint-disable-line declaration-no-important
   }
 }
 

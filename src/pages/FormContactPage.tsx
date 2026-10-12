@@ -2,7 +2,7 @@ import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
 /** Converted from src/pages/contacts-v2.html. Original HTML was not modified. */
-export default function ContactsV2Page(): JSX.Element {
+export default function FormContactPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (

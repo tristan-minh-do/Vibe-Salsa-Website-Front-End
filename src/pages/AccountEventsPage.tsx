@@ -1,8 +1,8 @@
 import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
-/** Converted from src/pages/account-signin.html. Original HTML was not modified. */
-export default function AccountSigninPage(): JSX.Element {
+/** Converted from src/pages/account-collections.html. Original HTML was not modified. */
+export default function AccountEventsPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (
@@ -21,7 +21,7 @@ export default function AccountSigninPage(): JSX.Element {
 
       {/* Navbar */}
       {/* Remove "fixed-top" class to make navigation bar scrollable with the page */}
-      <header className={"header navbar navbar-expand-lg position-absolute navbar-sticky"}>
+      <header className={"header navbar navbar-expand-lg bg-light border-bottom border-light shadow-sm fixed-top"}>
         <div className={"container px-3"}>
           <a href={"index.html"} className={"navbar-brand pe-3"}>
             <img src={"/assets/img/logo.svg"} width={47} alt={"Silicon"} />
@@ -178,68 +178,241 @@ export default function AccountSigninPage(): JSX.Element {
 
 
       {/* Page content */}
-      <section className={"position-relative h-100 pt-5 pb-4"}>
+      <section className={"container pt-5"}>
+        <div className={"row"}>
 
-        {/* Sign in form */}
-        <div className={"container d-flex flex-wrap justify-content-center justify-content-xl-start h-100 pt-5"}>
-          <div className={"w-100 align-self-end pt-1 pt-md-4 pb-4"} style={{ "maxWidth": "526px" }}>
-            <h1 className={"text-center text-xl-start"}>Welcome Back</h1>
-            <p className={"text-center text-xl-start pb-3 mb-3"}>Don’t have an account yet? <a href={"account-signup.html"}>Register here.</a></p>
-            <form className={"needs-validation mb-2"} noValidate>
-              <div className={"position-relative mb-4"}>
-                <label htmlFor={"email"} className={"form-label fs-base"}>Email</label>
-                <input type={"email"} id={"email"} className={"form-control form-control-lg"} required />
-                <div className={"invalid-feedback position-absolute start-0 top-100"}>Please enter a valid email address!</div>
-              </div>
-              <div className={"mb-4"}>
-                <label htmlFor={"password"} className={"form-label fs-base"}>Password</label>
-                <div className={"password-toggle"}>
-                  <input type={"password"} id={"password"} className={"form-control form-control-lg"} required />
-                  <label className={"password-toggle-btn"} aria-label={"Show/hide password"}>
-                    <input className={"password-toggle-check"} type={"checkbox"} />
-                    <span className={"password-toggle-indicator"}></span>
-                  </label>
-                  <div className={"invalid-feedback position-absolute start-0 top-100"}>Please enter your password!</div>
+  
+          {/* Sidebar (User info + Account menu) */}
+          <aside className={"col-lg-3 col-md-4 border-end pb-5 mt-n5"}>
+            <div className={"position-sticky top-0"}>
+              <div className={"text-center pt-5"}>
+                <div className={"d-table position-relative mx-auto mt-2 mt-lg-4 pt-5 mb-3"}>
+                  <img src={"/assets/img/avatar/18.jpg"} className={"d-block rounded-circle"} width={120} alt={"John Doe"} />
+                  <button type={"button"} className={"btn btn-icon btn-light bg-white btn-sm border rounded-circle shadow-sm position-absolute bottom-0 end-0 mt-4"} data-bs-toggle={"tooltip"} data-bs-placement={"bottom"} title={"Change picture"} aria-label={"Change picture"}>
+                    <i className={"bx bx-refresh"}></i>
+                  </button>
+                </div>
+                <h2 className={"h5 mb-1"}>John Doe</h2>
+                <p className={"mb-3 pb-3"}>jonny@email.com</p>
+                <button type={"button"} className={"btn btn-secondary w-100 d-md-none mt-n2 mb-3"} data-bs-toggle={"collapse"} data-bs-target={"#account-menu"}>
+                  <i className={"bx bxs-user-detail fs-xl me-2"}></i>
+                  Account menu
+                  <i className={"bx bx-chevron-down fs-lg ms-1"}></i>
+                </button>
+                <div id={"account-menu"} className={"list-group list-group-flush collapse d-md-block"}>
+                  <a href={"account-details.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-cog fs-xl opacity-60 me-2"}></i>
+                    Accountt Details
+                  </a>
+                  <a href={"account-security.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-lock-alt fs-xl opacity-60 me-2"}></i>
+                    Security
+                  </a>
+                  <a href={"account-notifications.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-bell fs-xl opacity-60 me-2"}></i>
+                    Notifications
+                  </a>
+                  <a href={"account-messages.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-chat fs-xl opacity-60 me-2"}></i>
+                    Messages
+                  </a>
+                  <a href={"account-saved-items.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-bookmark fs-xl opacity-60 me-2"}></i>
+                    Saved Items
+                  </a>
+                  <a href={"account-collections.html"} className={"list-group-item list-group-item-action d-flex align-items-center active"}>
+                    <i className={"bx bx-collection fs-xl opacity-60 me-2"}></i>
+                    My Collections
+                  </a>
+                  <a href={"account-payment.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-credit-card-front fs-xl opacity-60 me-2"}></i>
+                    Payment Details
+                  </a>
+                  <a href={"account-signin.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-log-out fs-xl opacity-60 me-2"}></i>
+                    Sign Out
+                  </a>
                 </div>
               </div>
-              <div className={"mb-4"}>
-                <div className={"form-check"}>
-                  <input type={"checkbox"} id={"remember"} className={"form-check-input"} />
-                  <label htmlFor={"remember"} className={"form-check-label fs-base"}>Remember me</label>
+            </div>
+          </aside>
+
+
+          {/* Account collections */}
+          <div className={"col-md-8 offset-lg-1 pb-5 mb-lg-2 pt-md-5 mt-n3 mt-md-0"}>
+            <div className={"ps-md-3 ps-lg-0 mt-md-2 pt-md-4 pb-md-2"}>
+              <div className={"d-sm-flex align-items-center justify-content-between pt-xl-1 mb-3 pb-3"}>
+                <h1 className={"h2 mb-sm-0"}>My Collections</h1>
+                <select className={"form-select"} style={{ "maxWidth": "15rem" }}>
+                  <option value={"Published"}>Published</option>
+                  <option value={"Category"}>Category</option>
+                  <option value={"Title AZ"}>Title AZ</option>
+                  <option value={"Title ZA"}>Title ZA</option>
+                </select>
+              </div>
+
+              {/* Item */}
+              <div className={"card border-0 shadow-sm overflow-hidden mb-4"}>
+                <div className={"row g-0"}>
+                  <a href={"#"} className={"col-sm-4 bg-repeat-0 bg-position-center bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/account/collection01.jpg)", "minHeight": "13rem" }} aria-label={"Cover image"}></a>
+                  <div className={"col-sm-8"}>
+                    <div className={"card-body"}>
+                      <div className={"fs-sm text-muted mb-1"}>Nov 30, 2023</div>
+                      <h2 className={"h4 pb-1 mb-2"}>
+                        <a href={"#"}>3D Shape Illustration</a>
+                      </h2>
+                      <p className={"mb-4 mb-lg-5"}>NFT / Graphic Design / Motion Design</p>
+                      <div className={"d-flex"}>
+                        <button type={"button"} className={"btn btn-outline-primary px-3 px-lg-4 me-3"}>
+                          <i className={"bx bx-edit fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Edit</span>
+                        </button>
+                        <button type={"button"} className={"btn btn-outline-secondary px-3 px-lg-4 me-3"}>
+                          <i className={"bx bx-power-off fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Deactivate</span>
+                        </button>
+                        <button type={"button"} className={"btn btn-outline-danger px-3 px-lg-4"}>
+                          <i className={"bx bx-trash-alt fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Delete</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <button type={"submit"} className={"btn btn-primary shadow-primary btn-lg w-100"}>Sign in</button>
-            </form>
-            <a href={"#"} className={"btn btn-link btn-lg w-100"}>Forgot your password?</a>
-            <hr className={"my-4"} />
-            <h6 className={"text-center mb-4"}>Or sign in with your social network</h6>
-            <div className={"row row-cols-1 row-cols-sm-2"}>
-              <div className={"col mb-3"}>
-                <a href={"#"} className={"btn btn-icon btn-secondary btn-google btn-lg w-100"}>
-                  <i className={"bx bxl-google fs-xl me-2"}></i>
-                  Google
-                </a>
+
+              {/* Item */}
+              <div className={"card border-0 shadow-sm overflow-hidden mb-4"}>
+                <div className={"row g-0"}>
+                  <a href={"#"} className={"col-sm-4 bg-repeat-0 bg-position-center bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/account/collection02.jpg)", "minHeight": "13rem" }} aria-label={"Cover image"}></a>
+                  <div className={"col-sm-8"}>
+                    <div className={"card-body"}>
+                      <div className={"fs-sm text-muted mb-1"}>Oct 18, 2023</div>
+                      <h2 className={"h4 pb-1 mb-2"}>
+                        <a href={"#"}>Scene of Sunglasses & Headphone on Human Head</a>
+                      </h2>
+                      <p className={"mb-4 mb-lg-5"}>Graphic Design / Art / Identity / Motion Design</p>
+                      <div className={"d-flex"}>
+                        <button type={"button"} className={"btn btn-outline-primary px-3 px-lg-4 me-3"}>
+                          <i className={"bx bx-edit fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Edit</span>
+                        </button>
+                        <button type={"button"} className={"btn btn-outline-secondary px-3 px-lg-4 me-3"}>
+                          <i className={"bx bx-power-off fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Deactivate</span>
+                        </button>
+                        <button type={"button"} className={"btn btn-outline-danger px-3 px-lg-4"}>
+                          <i className={"bx bx-trash-alt fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Delete</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div className={"col mb-3"}>
-                <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-lg w-100"}>
-                  <i className={"bx bxl-facebook fs-xl me-2"}></i>
-                  Facebook
-                </a>
+
+              {/* Item */}
+              <div className={"card border-0 shadow-sm overflow-hidden mb-4"}>
+                <div className={"row g-0"}>
+                  <a href={"#"} className={"col-sm-4 bg-repeat-0 bg-position-center bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/account/collection03.jpg)", "minHeight": "13rem" }} aria-label={"Cover image"}></a>
+                  <div className={"col-sm-8"}>
+                    <div className={"card-body"}>
+                      <div className={"fs-sm text-muted mb-1"}>Aug 05, 2023</div>
+                      <h2 className={"h4 pb-1 mb-2"}>
+                        <a href={"#"}>Mannequin Hands Holding Phone</a>
+                      </h2>
+                      <p className={"mb-4 mb-lg-5"}>NFT / Mobile App Design / Graphic Design / Art</p>
+                      <div className={"d-flex"}>
+                        <button type={"button"} className={"btn btn-outline-primary px-3 px-lg-4 me-3"}>
+                          <i className={"bx bx-edit fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Edit</span>
+                        </button>
+                        <button type={"button"} className={"btn btn-outline-secondary px-3 px-lg-4 me-3"}>
+                          <i className={"bx bx-power-off fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Deactivate</span>
+                        </button>
+                        <button type={"button"} className={"btn btn-outline-danger px-3 px-lg-4"}>
+                          <i className={"bx bx-trash-alt fs-xl me-xl-2"}></i>
+                          <span className={"d-none d-xl-inline"}>Delete</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-          <div className={"w-100 align-self-end"}>
-            <p className={"nav d-block fs-xs text-center text-xl-start pb-2 mb-0"}>
-              © All rights reserved. Made by 
-              <a className={"nav-link d-inline-block p-0"} href={"https://createx.studio/"} target={"_blank"} rel={"noopener"}>Createx Studio</a>
-            </p>    
-          </div>
         </div>
-        
-        {/* Background */}
-        <div className={"position-absolute top-0 end-0 w-50 h-100 bg-position-center bg-repeat-0 bg-size-cover d-none d-xl-block"} style={{ "backgroundImage": "url(/assets/img/account/signin-bg.jpg)" }}></div>
       </section>
     </main>
+
+
+    {/* Footer */}
+    <footer className={"footer bg-dark border-top border-light pt-5 pb-4 pb-lg-5"} data-bs-theme={"dark"}>
+      <div className={"container pt-lg-4"}>
+        <div className={"row pb-5"}>
+          <div className={"col-lg-4 col-md-6"}>
+            <div className={"navbar-brand text-dark p-0 me-0 mb-3 mb-lg-4"}>
+              <img src={"/assets/img/logo.svg"} width={47} alt={"Silicon"} />
+              Silicon
+            </div>
+            <p className={"fs-sm text-light opacity-70 pb-lg-3 mb-4"}>Proin ipsum pharetra, senectus eget scelerisque varius pretium platea velit. Lacus, eget eu vitae nullam proin turpis etiam mi sit. Non feugiat feugiat egestas nulla nec. Arcu tempus, eget elementum dolor ullamcorper sodales ultrices eros.</p>
+            <form className={"needs-validation"} noValidate>
+              <label htmlFor={"subscr-email"} className={"form-label"}>Subscribe to our newsletter</label>
+              <div className={"input-group"}>
+                <input type={"email"} id={"subscr-email"} className={"form-control rounded-start ps-5"} placeholder={"Your email"} required />
+                <i className={"bx bx-envelope fs-lg text-muted position-absolute top-50 start-0 translate-middle-y ms-3 zindex-5"}></i>
+                <div className={"invalid-tooltip position-absolute top-100 start-0"}>Please provide a valid email address.</div>
+                <button type={"submit"} className={"btn btn-primary"}>Subscribe</button>
+              </div>
+            </form>
+          </div>
+          <div className={"col-xl-6 col-lg-7 col-md-5 offset-xl-2 offset-md-1 pt-4 pt-md-1 pt-lg-0"}>
+            <div id={"footer-links"} className={"row"}>
+              <div className={"col-lg-4"}>
+                <h6 className={"mb-2"}>
+                  <a href={"#useful-links"} className={"d-block text-dark dropdown-toggle d-lg-none py-2"} data-bs-toggle={"collapse"}>Useful Links</a>
+                </h6>
+                <div id={"useful-links"} className={"collapse d-lg-block"} data-bs-parent={"#footer-links"}>
+                  <ul className={"nav flex-column pb-lg-1 mb-lg-3"}>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Home</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>About</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Services</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Our Clients</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>News</a></li>
+                  </ul>
+                  <ul className={"nav flex-column mb-2 mb-lg-0"}>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Terms & Conditions</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Privacy Policy</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div className={"col-xl-4 col-lg-3"}>
+                <h6 className={"mb-2"}>
+                  <a href={"#social-links"} className={"d-block text-dark dropdown-toggle d-lg-none py-2"} data-bs-toggle={"collapse"}>Socials</a>
+                </h6>
+                <div id={"social-links"} className={"collapse d-lg-block"} data-bs-parent={"#footer-links"}>
+                  <ul className={"nav flex-column mb-2 mb-lg-0"}>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Facebook</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>LinkedIn</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Twitter</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Instagram</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div className={"col-xl-4 col-lg-5 pt-2 pt-lg-0"}>
+                <h6 className={"mb-2"}>Contact Us</h6>
+                <a href={"mailto:email@example.com"} className={"fw-medium"}>email@example.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p className={"nav d-block fs-xs text-center text-md-start pb-2 pb-lg-0 mb-0"}>
+          <span className={"text-light opacity-50"}>© All rights reserved. Made by </span>
+          <a className={"nav-link d-inline-block p-0"} href={"https://createx.studio/"} target={"_blank"} rel={"noopener"}>Createx Studio</a>
+        </p>
+      </div>
+    </footer>
 
 
     {/* Back to top button */}
@@ -248,7 +421,7 @@ export default function AccountSigninPage(): JSX.Element {
       <i className={"btn-scroll-top-icon bx bx-chevron-up"}></i>
     </a>
 
-    
+
     {/* Main Theme Script */}
     
   

@@ -1,8 +1,8 @@
 import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
-/** Converted from src/pages/services-single-v1.html. Original HTML was not modified. */
-export default function ServicesSingleV1Page(): JSX.Element {
+/** Converted from src/pages/account-saved-items.html. Original HTML was not modified. */
+export default function PurchasesPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (
@@ -20,8 +20,8 @@ export default function ServicesSingleV1Page(): JSX.Element {
 
 
       {/* Navbar */}
-      {/* Remove "navbar-sticky" class to make navigation bar scrollable with the page */}
-      <header className={"header navbar navbar-expand-lg bg-light navbar-sticky"}>
+      {/* Remove "fixed-top" class to make navigation bar scrollable with the page */}
+      <header className={"header navbar navbar-expand-lg bg-light border-bottom border-light shadow-sm fixed-top"}>
         <div className={"container px-3"}>
           <a href={"index.html"} className={"navbar-brand pe-3"}>
             <img src={"/assets/img/logo.svg"} width={47} alt={"Silicon"} />
@@ -73,7 +73,7 @@ export default function ServicesSingleV1Page(): JSX.Element {
                   </div>
                 </li>
                 <li className={"nav-item dropdown"}>
-                  <a href={"#"} className={"nav-link dropdown-toggle active"} data-bs-toggle={"dropdown"}>Pages</a>
+                  <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Pages</a>
                   <div className={"dropdown-menu"}>
                     <div className={"d-lg-flex pt-lg-3"}>
                       <div className={"mega-dropdown-column"}>
@@ -133,7 +133,7 @@ export default function ServicesSingleV1Page(): JSX.Element {
                   </div>
                 </li>
                 <li className={"nav-item dropdown"}>
-                  <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Account</a>
+                  <a href={"#"} className={"nav-link dropdown-toggle active"} data-bs-toggle={"dropdown"} aria-current={"page"}>Account</a>
                   <ul className={"dropdown-menu"}>
                     <li><a href={"account-details.html"} className={"dropdown-item"}>Account Details</a></li>
                     <li><a href={"account-security.html"} className={"dropdown-item"}>Security</a></li>
@@ -177,231 +177,179 @@ export default function ServicesSingleV1Page(): JSX.Element {
       </header>
 
 
-      {/* Breadcrumb */}
-      <nav className={"container py-4 mb-md-2 mb-lg-5 mt-lg-3"} aria-label={"breadcrumb"}>
-        <ol className={"breadcrumb mb-0"}>
-          <li className={"breadcrumb-item"}>
-            <a href={"index.html"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
-          </li>
-          <li className={"breadcrumb-item"}>
-            <a href={"services-v1.html"}>Services</a>
-          </li>
-          <li className={"breadcrumb-item active"} aria-current={"page"}>Software Development</li>
-        </ol>
-      </nav>
+      {/* Page content */}
+      <section className={"container pt-5"}>
+        <div className={"row"}>
 
-
-      {/* Page title */}
-      <section className={"container pb-5 mb-md-2 mb-lg-4 mb-xl-5"}>
-        <div className={"row pb-5 mb-md-2 mb-lg-4 mb-xl-5"}>
-          <div className={"col-lg-6"}>
-            <h1 className={"display-2 mb-0"}>Custom Software Development</h1>
-          </div>
-          <div className={"col-lg-6 col-xl-5 offset-xl-1 pt-3 pt-sm-4 pt-lg-3"}>
-            <p className={"fs-xl pb-4 mb-1 mb-md-2 mb-xl-3"}>Id eget blandit sapien cras massa lectus lorem placerat. Quam dolor commodo fermentum bibendum dictumst. Risus pretium eget at viverra eget. Sit neque adipiscing malesuada blandit justo, quam.</p>
-            <a href={"#"} className={"btn btn-lg btn-primary shadow-primary"}>Start your project</a>
-          </div>
-        </div>
-        <hr />
-      </section>
-
-
-      {/* What we offer */}
-      <section className={"overflow-hidden pt-md-2 pt-lg-3 pb-3 pb-md-4 pb-xl-5"}>
-        <div className={"container"}>
-          <div className={"d-flex flex-column flex-md-row flex-md-nowrap align-items-start"}>
-            <div className={"col-md-7 ps-0 pe-lg-4 mb-5 mb-md-0"}>
-              <div style={{ "maxWidth": "660px" }}>
-                <h2 className={"h1 pb-3 mb-2 mb-md-3"}>What We Offer</h2>
-                <div className={"row row-cols-1 row-cols-sm-2 gx-lg-5 g-4"}>
-                  <div className={"col pt-1 pt-sm-2 pt-lg-3"}>
-                    <i className={"bx bx-rocket d-block fs-2 text-primary mb-2 mb-sm-3"}></i>
-                    <h3 className={"h5 pb-sm-1 mb-2"}>Innovative Solutions</h3>
-                    <p className={"mb-0"}>Massa enim libero dictum consectetur convallis lobortis cursus mi a magna ullamcorper consectetur.</p>
-                  </div>
-                  <div className={"col pt-1 pt-sm-2 pt-lg-3"}>
-                    <i className={"bx bx-like d-block fs-2 text-primary mb-2 mb-sm-3"}></i>
-                    <h3 className={"h5 pb-sm-1 mb-2"}>Success Guarantee</h3>
-                    <p className={"mb-0"}>At ultricies id non quisque integer eget velit. Facilisis enim malesuada metus, risus amet ultricies magna aliquam.</p>
-                  </div>
-                  <div className={"col pt-1 pt-sm-2 pt-lg-3"}>
-                    <i className={"bx bx-group d-block fs-2 text-primary mb-2 mb-sm-3"}></i>
-                    <h3 className={"h5 pb-sm-1 mb-2"}>Professional Team</h3>
-                    <p className={"mb-0"}>Pellentesque rhoncus viverra vestibu, purus purus quisque qui vestibulum facilisis dictumst consequat.</p>
-                  </div>
-                  <div className={"col pt-1 pt-sm-2 pt-lg-3"}>
-                    <i className={"bx bx-time-five d-block fs-2 text-primary mb-2 mb-sm-3"}></i>
-                    <h3 className={"h5 pb-sm-1 mb-2"}>On Time Service</h3>
-                    <p className={"mb-0"}>Quam dolor commodo fermentum bibendum dictumst. Risus pretium eget at viverra eget neque adipiscing.</p>
-                  </div>
+  
+          {/* Sidebar (User info + Account menu) */}
+          <aside className={"col-lg-3 col-md-4 border-end pb-5 mt-n5"}>
+            <div className={"position-sticky top-0"}>
+              <div className={"text-center pt-5"}>
+                <div className={"d-table position-relative mx-auto mt-2 mt-lg-4 pt-5 mb-3"}>
+                  <img src={"/assets/img/avatar/18.jpg"} className={"d-block rounded-circle"} width={120} alt={"John Doe"} />
+                  <button type={"button"} className={"btn btn-icon btn-light bg-white btn-sm border rounded-circle shadow-sm position-absolute bottom-0 end-0 mt-4"} data-bs-toggle={"tooltip"} data-bs-placement={"bottom"} title={"Change picture"} aria-label={"Change picture"}>
+                    <i className={"bx bx-refresh"}></i>
+                  </button>
+                </div>
+                <h2 className={"h5 mb-1"}>John Doe</h2>
+                <p className={"mb-3 pb-3"}>jonny@email.com</p>
+                <button type={"button"} className={"btn btn-secondary w-100 d-md-none mt-n2 mb-3"} data-bs-toggle={"collapse"} data-bs-target={"#account-menu"}>
+                  <i className={"bx bxs-user-detail fs-xl me-2"}></i>
+                  Account menu
+                  <i className={"bx bx-chevron-down fs-lg ms-1"}></i>
+                </button>
+                <div id={"account-menu"} className={"list-group list-group-flush collapse d-md-block"}>
+                  <a href={"account-details.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-cog fs-xl opacity-60 me-2"}></i>
+                    Accountt Details
+                  </a>
+                  <a href={"account-security.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-lock-alt fs-xl opacity-60 me-2"}></i>
+                    Security
+                  </a>
+                  <a href={"account-notifications.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-bell fs-xl opacity-60 me-2"}></i>
+                    Notifications
+                  </a>
+                  <a href={"account-messages.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-chat fs-xl opacity-60 me-2"}></i>
+                    Messages
+                  </a>
+                  <a href={"account-saved-items.html"} className={"list-group-item list-group-item-action d-flex align-items-center active"}>
+                    <i className={"bx bx-bookmark fs-xl opacity-60 me-2"}></i>
+                    Saved Items
+                  </a>
+                  <a href={"account-collections.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-collection fs-xl opacity-60 me-2"}></i>
+                    My Collections
+                  </a>
+                  <a href={"account-payment.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-credit-card-front fs-xl opacity-60 me-2"}></i>
+                    Payment Details
+                  </a>
+                  <a href={"account-signin.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-log-out fs-xl opacity-60 me-2"}></i>
+                    Sign Out
+                  </a>
                 </div>
               </div>
             </div>
-            <img src={"/assets/img/services/single/dashboard.png"} width={836} className={"ms-3 ms-sm-5 ms-xl-3"} alt={"Dashboard"} />
-          </div>
-        </div>
-      </section>
+          </aside>
 
 
-      {/* How we work (Steps) */}
-      <section className={"container pb-5 mb-md-2 mb-lg-4 mb-xl-5"}>
-        <h2 className={"h1 pb-2 pb-md-0 mb-4 mb-md-5"}>How We Work?</h2>
-        <div className={"steps steps-sm steps-horizontal-md pb-2 pb-sm-3"}>
-          <div className={"step"}>
-            <div className={"step-number"}>
-              <div className={"step-number-inner"}>1</div>
-            </div>
-            <div className={"step-body"}>
-              <h3 className={"h4 mb-3"}>Collecting information to identify problem</h3>
-              <p className={"mb-0"}>Massa enim libero dictumst consectetur in convallis lobortis cursus mi a magna ullamcorper consectetur commodo fermentum.</p>
-            </div>
-          </div>
-          <div className={"step"}>
-            <div className={"step-number"}>
-              <div className={"step-number-inner"}>2</div>
-            </div>
-            <div className={"step-body"}>
-              <h3 className={"h4 mb-3"}>Conducting a user research</h3>
-              <p className={"mb-0"}>At ultricies id non quisque integer eget velit. Facilisis enim malesuada metus, risus amet ultricies magna aliquam bibendum convallis.</p>
-            </div>
-          </div>
-          <div className={"step"}>
-            <div className={"step-number"}>
-              <div className={"step-number-inner"}>3</div>
-            </div>
-            <div className={"step-body"}>
-              <h3 className={"h4 mb-3"}>Creating low-fidelity prototypes</h3>
-              <p className={"mb-0"}>Pellentesque rhoncus viverra vestibulum, purus purus quisque quisque vestibulum facilisis dictumst consequat enim libero.</p>
-            </div>
-          </div>
-          <div className={"step"}>
-            <div className={"step-number"}>
-              <div className={"step-number-inner"}>4</div>
-            </div>
-            <div className={"step-body"}>
-              <h3 className={"h4 mb-3"}>Building product MVP version</h3>
-              <p className={"mb-0"}>Quam dolor commodo fermentum bibendum dictumst. Risus pretium eget at viverra eget neque adipiscing lobortis cursus.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      {/* Brands (Carousel) */}
-      <section className={"container pb-5 mb-xl-4"}>
-        <h2 className={"text-center pb-md-2"}>Trusted by Leading Companies</h2>
-        <div className={"swiper mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 2,\n          \"pagination\": {\n            \"el\": \".swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"500\": {\n              \"slidesPerView\": 3,\n              \"spaceBetween\": 8\n            },\n            \"650\": {\n              \"slidesPerView\": 4,\n              \"spaceBetween\": 8\n            },\n            \"900\": {\n              \"slidesPerView\": 5,\n              \"spaceBetween\": 8\n            },\n            \"1100\": {\n              \"slidesPerView\": 6,\n              \"spaceBetween\": 8\n            }\n          }\n        }"}>
-          <div className={"swiper-wrapper"}>
-
-            {/* Item */}
-            <div className={"swiper-slide py-3"}>
-              <a href={"#"} className={"card card-body card-hover px-2 mx-2"}>
-                <img src={"/assets/img/brands/01.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-              </a>
-            </div>
-
-            {/* Item */}
-            <div className={"swiper-slide py-3"}>
-              <a href={"#"} className={"card card-body card-hover px-2 mx-2"}>
-                <img src={"/assets/img/brands/02.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-              </a>
-            </div>
-
-            {/* Item */}
-            <div className={"swiper-slide py-3"}>
-              <a href={"#"} className={"card card-body card-hover px-2 mx-2"}>
-                <img src={"/assets/img/brands/03.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-              </a>
-            </div>
-
-            {/* Item */}
-            <div className={"swiper-slide py-3"}>
-              <a href={"#"} className={"card card-body card-hover px-2 mx-2"}>
-                <img src={"/assets/img/brands/04.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-              </a>
-            </div>
-
-            {/* Item */}
-            <div className={"swiper-slide py-3"}>
-              <a href={"#"} className={"card card-body card-hover px-2 mx-2"}>
-                <img src={"/assets/img/brands/05.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-              </a>
-            </div>
-
-            {/* Item */}
-            <div className={"swiper-slide py-3"}>
-              <a href={"#"} className={"card card-body card-hover px-2 mx-2"}>
-                <img src={"/assets/img/brands/06.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-              </a>
-            </div>
-          </div>
-
-          {/* Pagination (bullets) */}
-          <div className={"swiper-pagination position-relative pt-2 mt-4"}></div>
-        </div>
-      </section>
-
-
-      {/* Image + Text sections */}
-      <section className={"container pb-sm-1 pb-md-3"}>
-
-        {/* Row 1 */}
-        <div className={"row align-items-lg-center pb-5 mb-2 mb-lg-4 mb-xl-5"}>
-          <div className={"col-md-6 mb-4 mb-md-0"}>
-            <img src={"/assets/img/services/single/image01.jpg"} className={"rounded-3"} alt={"Image"} />
-          </div>
-          <div className={"col-md-6"}>
-            <div className={"ps-xl-5 ms-md-2 ms-lg-4"}>
-              <h2 className={"h1 mb-3 mb-sm-4"}>We personalize how we work to fit your project needs</h2>
-              <p className={"mb-4 mb-lg-5"}>Massa enim libero dictumst consectetur in convallis lobortis cursus mi a magna ullamcorper consectetur purus quisque.</p>
-              <a href={"#"} className={"btn btn-lg btn-primary shadow-primary"}>Start your project</a>
+          {/* Account saved items */}
+          <div className={"col-md-8 offset-lg-1 pb-5 mb-lg-2 pt-md-5 mt-n3 mt-md-0"}>
+            <div className={"ps-md-3 ps-lg-0 mt-md-2 pt-md-4 pb-md-2"}>
+              <div className={"d-flex align-items-center justify-content-between pt-xl-1 mb-3 pb-3"}>
+                <h1 className={"h2 mb-0"}>Saved Items</h1>
+                <button type={"button"} className={"btn btn-outline-danger px-3 px-sm-4"}>
+                  <i className={"bx bx-trash-alt fs-xl me-sm-2"}></i>
+                  <span className={"d-none d-sm-inline"}>Remove all</span>
+                </button>
+              </div>
+              <div className={"row row-cols-1 row-cols-sm-2 gx-3 gx-lg-4"}>
+  
+                {/* Item */}
+                <div className={"col pb-lg-2 mb-4"}>
+                  <article className={"card h-100 border-0 shadow-sm"}>
+                    <div className={"position-relative"}>
+                      <a href={"portfolio-single-course.html"} className={"d-block position-absolute w-100 h-100 top-0 start-0"} aria-label={"Cover image"}></a>
+                      <a href={"#"} className={"btn btn-icon btn-light bg-white border-white btn-sm rounded-circle position-absolute top-0 end-0 zindex-2 me-3 mt-3"} data-bs-toggle={"tooltip"} data-bs-placement={"left"} title={"Remove"} aria-label={"Remove"}>
+                        <i className={"bx bxs-bookmark"}></i>
+                      </a>
+                      <img src={"/assets/img/portfolio/courses/07.jpg"} className={"card-img-top"} alt={"Image"} />
+                    </div>
+                    <div className={"card-body pb-3"}>
+                      <h3 className={"h5 mb-2"}>
+                        <a href={"portfolio-single-course.html"}>Blender Character Creator v2.0 for Video Games Design</a>
+                      </h3>
+                      <p className={"fs-sm mb-2"}>By Ralph Edwards</p>
+                      <p className={"fs-lg fw-semibold text-primary mb-0"}>$25.00</p>
+                    </div>
+                    <div className={"card-footer d-flex align-items-center fs-sm text-muted py-4"}>
+                      <div className={"d-flex align-items-center me-4"}>
+                        <i className={"bx bx-time fs-xl me-1"}></i>
+                        160 hours
+                      </div>
+                      <div className={"d-flex align-items-center"}>
+                        <i className={"bx bx-like fs-xl me-1"}></i>
+                        93% (4.5K)
+                      </div>
+                    </div>
+                  </article>
+                </div>
+  
+                {/* Item */}
+                <div className={"col pb-lg-2 mb-4"}>
+                  <article className={"card h-100 border-0 shadow-sm"}>
+                    <div className={"position-relative"}>
+                      <a href={"portfolio-single-course.html"} className={"d-block position-absolute w-100 h-100 top-0 start-0"} aria-label={"Cover image"}></a>
+                      <span className={"badge bg-success position-absolute top-0 start-0 zindex-2 mt-3 ms-3"}>Best Seller</span>
+                      <a href={"#"} className={"btn btn-icon btn-light bg-white border-white btn-sm rounded-circle position-absolute top-0 end-0 zindex-2 me-3 mt-3"} data-bs-toggle={"tooltip"} data-bs-placement={"left"} title={"Remove"} aria-label={"Remove"}>
+                        <i className={"bx bxs-bookmark"}></i>
+                      </a>
+                      <img src={"/assets/img/portfolio/courses/01.jpg"} className={"card-img-top"} alt={"Image"} />
+                    </div>
+                    <div className={"card-body pb-3"}>
+                      <h3 className={"h5 mb-2"}>
+                        <a href={"portfolio-single-course.html"}>Fullstack Web Developer Course from Scratch</a>
+                      </h3>
+                      <p className={"fs-sm mb-2"}>By Albert Flores</p>
+                      <p className={"fs-lg fw-semibold text-primary mb-0"}>$12.50</p>
+                    </div>
+                    <div className={"card-footer d-flex align-items-center fs-sm text-muted py-4"}>
+                      <div className={"d-flex align-items-center me-4"}>
+                        <i className={"bx bx-time fs-xl me-1"}></i>
+                        220 hours
+                      </div>
+                      <div className={"d-flex align-items-center"}>
+                        <i className={"bx bx-like fs-xl me-1"}></i>
+                        94% (4.2K)
+                      </div>
+                    </div>
+                  </article>
+                </div>
+  
+                {/* Item */}
+                <div className={"col pb-lg-2 mb-4"}>
+                  <article className={"card h-100 border-0 shadow-sm"}>
+                    <div className={"position-relative"}>
+                      <a href={"portfolio-single-course.html"} className={"d-block position-absolute w-100 h-100 top-0 start-0"} aria-label={"Cover image"}></a>
+                      <a href={"#"} className={"btn btn-icon btn-light bg-white border-white btn-sm rounded-circle position-absolute top-0 end-0 zindex-2 me-3 mt-3"} data-bs-toggle={"tooltip"} data-bs-placement={"left"} title={"Remove"} aria-label={"Remove"}>
+                        <i className={"bx bxs-bookmark"}></i>
+                      </a>
+                      <img src={"/assets/img/portfolio/courses/09.jpg"} className={"card-img-top"} alt={"Image"} />
+                    </div>
+                    <div className={"card-body pb-3"}>
+                      <h3 className={"h5 mb-2"}>
+                        <a href={"portfolio-single-course.html"}>Learn JMETER from Scratch on Live Apps-Performance Testing</a>
+                      </h3>
+                      <p className={"fs-sm mb-2"}>By Jenny Wilson</p>
+                      <p className={"fs-lg fw-semibold text-primary mb-0"}>$14.50</p>
+                    </div>
+                    <div className={"card-footer d-flex align-items-center fs-sm text-muted py-4"}>
+                      <div className={"d-flex align-items-center me-4"}>
+                        <i className={"bx bx-time fs-xl me-1"}></i>
+                        120 hours
+                      </div>
+                      <div className={"d-flex align-items-center"}>
+                        <i className={"bx bx-like fs-xl me-1"}></i>
+                        92% (3.8K)
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-
-        {/* Row 2 */}
-        <div className={"row align-items-lg-center pt-md-3 pb-5 mb-2 mb-lg-4 mb-xl-5"}>
-          <div className={"col-md-6 order-md-2 mb-4 mb-md-0"}>
-            <img src={"/assets/img/services/single/image02.jpg"} className={"rounded-3"} alt={"Image"} />
-          </div>
-          <div className={"col-md-6 order-md-1"}>
-            <div className={"pe-xl-5 me-md-2 me-lg-4"}>
-              <h2 className={"h1 mb-3 mb-sm-4"}>Product development with the best experience</h2>
-              <p className={"mb-3 mb-sm-4"}>We create diverse, complex, web and mobile solutions for any business need. With us you get quality software and perfect service every time. Quisque integer eget velit facilisis enim malesuada metus, risus amet ultricies.</p>
-              <ul className={"list-unstyled mb-0"}>
-                <li className={"d-flex mb-2"}>
-                  <i className={"bx bx-check text-primary lead me-2"}></i>
-                  Quis euismod lacus, at consectetur porta
-                </li>
-                <li className={"d-flex mb-2"}>
-                  <i className={"bx bx-check text-primary lead me-2"}></i>
-                  Dictumst enim lectus dis eget non metus cras
-                </li>
-                <li className={"d-flex"}>
-                  <i className={"bx bx-check text-primary lead me-2"}></i>
-                  Risus volutpat tellus hendrerit nibh
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      {/* CTA */}
-      <section className={"position-relative bg-dark py-5"}>
-        <span className={"position-absolute top-0 start-0 w-100 h-100"} style={{ "backgroundColor": "rgba(255, 255, 255, .05)" }}></span>
-        <div className={"container position-relative zindex-5 text-center my-xl-3 py-1 py-md-4 py-lg-5"}>
-          <p className={"lead text-light opacity-70 mb-3"}>Ready to get started?</p>
-          <h2 className={"h1 text-light pb-3 pb-lg-0 mb-lg-5"}>Launch Your Project with Us</h2>
-          <a href={"#"} className={"btn btn-primary shadow-primary btn-lg"}>Work with us</a>
         </div>
       </section>
     </main>
 
 
     {/* Footer */}
-    <footer className={"footer bg-dark pt-5 pb-4 pb-lg-5"} data-bs-theme={"dark"}>
+    <footer className={"footer bg-dark border-top border-light pt-5 pb-4 pb-lg-5"} data-bs-theme={"dark"}>
       <div className={"container pt-lg-4"}>
         <div className={"row pb-5"}>
           <div className={"col-lg-4 col-md-6"}>
@@ -429,10 +377,10 @@ export default function ServicesSingleV1Page(): JSX.Element {
                 <div id={"useful-links"} className={"collapse d-lg-block"} data-bs-parent={"#footer-links"}>
                   <ul className={"nav flex-column pb-lg-1 mb-lg-3"}>
                     <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Home</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>About</a></li>
                     <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Services</a></li>
-                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Case Studies</a></li>
-                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>About Us</a></li>
-                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>News & Insights</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Our Clients</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>News</a></li>
                   </ul>
                   <ul className={"nav flex-column mb-2 mb-lg-0"}>
                     <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Terms & Conditions</a></li>
@@ -473,10 +421,6 @@ export default function ServicesSingleV1Page(): JSX.Element {
       <span className={"btn-scroll-top-tooltip text-muted fs-sm me-2"}>Top</span>
       <i className={"btn-scroll-top-icon bx bx-chevron-up"}></i>
     </a>
-
-
-    {/* Vendor Scripts */}
-    
 
     {/* Main Theme Script */}
     

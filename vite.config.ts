@@ -12,6 +12,8 @@ export default defineConfig({
     preprocessorOptions: {
       scss: {
         loadPaths: ['node_modules'],
+        quietDeps: true,
+        silenceDeprecations: ['import', 'color-functions', 'global-builtin', 'if-function'],
       },
     },
   },

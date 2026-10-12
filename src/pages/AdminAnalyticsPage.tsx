@@ -2,7 +2,7 @@ import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
 /** Converted from src/pages/landing-digital-agency.html. Original HTML was not modified. */
-export default function LandingDigitalAgencyPage(): JSX.Element {
+export default function AdminAnalyticsPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (

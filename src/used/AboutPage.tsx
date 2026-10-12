@@ -1,0 +1,824 @@
+import { useRef, type CSSProperties, type JSX } from 'react'
+import { DarkFooter, DarkFooterV2, DarkNavbar, HomeFooter } from '../components/index'
+import { useThemeEffects } from '../hooks/useThemeEffects'
+
+/** Converted from src/pages/about-v3.html. Original HTML was not modified. */
+export default function AboutPage(): JSX.Element {
+  const rootRef = useRef<HTMLDivElement>(null)
+  useThemeEffects(rootRef)
+  return (
+    <div ref={rootRef}>
+      <style>{"\n      .page-loading {\n        position: fixed;\n        top: 0;\n        right: 0;\n        bottom: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        -webkit-transition: all .4s .2s ease-in-out;\n        transition: all .4s .2s ease-in-out;\n        background-color: #fff;\n        opacity: 0;\n        visibility: hidden;\n        z-index: 9999;\n      }\n      [data-bs-theme=\"dark\"] .page-loading {\n        background-color: #0b0f19;\n      }\n      .page-loading.active {\n        opacity: 1;\n        visibility: visible;\n      }\n      .page-loading-inner {\n        position: absolute;\n        top: 50%;\n        left: 0;\n        width: 100%;\n        text-align: center;\n        -webkit-transform: translateY(-50%);\n        transform: translateY(-50%);\n        -webkit-transition: opacity .2s ease-in-out;\n        transition: opacity .2s ease-in-out;\n        opacity: 0;\n      }\n      .page-loading.active > .page-loading-inner {\n        opacity: 1;\n      }\n      .page-loading-inner > span {\n        display: block;\n        font-size: 1rem;\n        font-weight: normal;\n        color: #9397ad;\n      }\n      [data-bs-theme=\"dark\"] .page-loading-inner > span {\n        color: #fff;\n        opacity: .6;\n      }\n      .page-spinner {\n        display: inline-block;\n        width: 2.75rem;\n        height: 2.75rem;\n        margin-bottom: .75rem;\n        vertical-align: text-bottom;\n        border: .15em solid #b4b7c9;\n        border-right-color: transparent;\n        border-radius: 50%;\n        -webkit-animation: spinner .75s linear infinite;\n        animation: spinner .75s linear infinite;\n      }\n      [data-bs-theme=\"dark\"] .page-spinner {\n        border-color: rgba(255,255,255,.4);\n        border-right-color: transparent;\n      }\n      @-webkit-keyframes spinner {\n        100% {\n          -webkit-transform: rotate(360deg);\n          transform: rotate(360deg);\n        }\n      }\n      @keyframes spinner {\n        100% {\n          -webkit-transform: rotate(360deg);\n          transform: rotate(360deg);\n        }\n      }\n    "}</style>
+
+
+      {/* Page loading spinner */}
+
+
+      <DarkNavbar />
+      {/* Page wrapper for sticky footer */}
+      {/* Wraps everything except footer to push footer to the bottom of the page if there is little content */}
+      <main className={"page-wrapper"}>
+
+
+
+
+
+        {/* Hero */}
+        <section className={"position-relative pt-5 mb-5"} style={{ "backgroundColor": "#151515" }}>
+          <span className={"d-dark-mode-none d-block position-absolute start-0 bottom-0 w-100 bg-white"} style={{ "height": "19.875vw" }}></span>
+          <span className={"d-dark-mode-block d-none position-absolute start-0 bottom-0 w-100 bg-light"} style={{ "height": "19.875vw" }}></span>
+          <div className={"container position-relative zindex-2 pt-5"} data-bs-theme={"dark"}>
+
+            {/* Breadcrumb */}
+            <nav className={"pt-lg-4"} aria-label={"breadcrumb"}>
+              <ol className={"breadcrumb mb-0"}>
+                <li className={"breadcrumb-item"}>
+                  <a href={"index.html"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
+                </li>
+                <li className={"breadcrumb-item active"} aria-current={"page"}>About</li>
+              </ol>
+            </nav>
+
+            {/* Page title */}
+            <div className={"mt-4 mb-lg-5 mb-4 py-3"}>
+              <h1 className={"display-4 mb-0"}>We are Vibe</h1>
+            </div>
+
+            {/* Gallery */}
+            <div className={"row g-md-4 g-3"}>
+              <div className={"col-md-6"}>
+                <img src={"/assets/img/about/hero/05.jpg"} alt={"Hero image"} className={"rounded-3"} />
+              </div>
+              <div className={"col-md-3 col-6 d-md-block d-none mt-5 pt-3 pt-xl-4"}>
+                <img src={"/assets/img/about/hero/06.jpg"} alt={"Hero image"} className={"rounded-3"} />
+              </div>
+              <div className={"col-md-3 col-6 d-md-block d-none"}>
+                <img src={"/assets/img/about/hero/07.jpg"} alt={"Hero image"} className={"rounded-3"} />
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        {/* Story */}
+        <section className={"container mb-5 pb-3 pt-3"}>
+          <div className={"mt-4 py-2 pb-sm-3 pb-md-4 pb-lg-5 mx-auto text-center"} style={{ "maxWidth": "46.625rem" }}>
+            <h2 className={"h1 mb-4"}>In 2022 we changed the game</h2>
+            <p className={"mb-4"}>Ac vel feuiat elementum turpis. Euismod eget aliquam non, aliquam dui augue amet lectus donec adipiscing quis molestie eget urna.</p>
+          </div>
+
+          {/* Steps */}
+          <div className={"steps steps-center steps-sm steps-horizontal-lg"} style={{ "--si-steps-number-size-sm": "1.5rem", "--si-steps-number-inner-size-sm": "1rem", "--si-steps-number-bg": "rgba(241, 123, 99, 0.2)", "--si-steps-number-inner-bg": "#c4301f" } as CSSProperties}>
+
+            {/* Step */}
+            <div className={"step w-100 mx-auto"} style={{ "maxWidth": "26rem" }}>
+              <div className={"step-number"}><div className={"step-number-inner"}></div></div>
+              <div className={"step-body"}>
+                <h3 className={"mb-3"}>2022</h3>
+                <p className={"mb-0"}>Nibh in natoque ut blandit est sed massa quam massa. Nisi eu aenean tristique sed tortor tincidunt.</p>
+              </div>
+            </div>
+
+            {/* Step */}
+            <div className={"step w-100 mx-auto"} style={{ "maxWidth": "26rem" }}>
+              <div className={"step-number"}><div className={"step-number-inner"}></div></div>
+              <div className={"step-body"}>
+                <h3 className={"mb-3"}>2023</h3>
+                <p className={"mb-0"}>Orci, lorem rutrum euismod est urna commodo. Dictum fringilla ac sit egestas pharetra tellus in tristique.</p>
+              </div>
+            </div>
+
+            {/* Step */}
+            <div className={"step w-100 mx-auto"} style={{ "maxWidth": "26rem" }}>
+              <div className={"step-number"}><div className={"step-number-inner"}></div></div>
+              <div className={"step-body"}>
+                <h3 className={"mb-3"}>2024</h3>
+                <p className={"mb-0"}>Quisque felis in augue dolor. Risus, id pretium vitae a adipiscing adipiscing posuere maecenas.</p>
+              </div>
+            </div>
+
+            {/* Step */}
+            <div className={"step w-100 mx-auto"} style={{ "maxWidth": "26rem" }}>
+              <div className={"step-number"}><div className={"step-number-inner"}></div></div>
+              <div className={"step-body"}>
+                <h3 className={"mb-3"}>2025</h3>
+                <p className={"mb-0"}>Nunc, sit tempus, varius est duis. Elementum commodo tincidunt mi quis arcu lorem consequat.</p>
+              </div>
+            </div>
+
+            {/* Step */}
+            <div className={"step w-100 mx-auto"} style={{ "maxWidth": "26rem" }}>
+              <div className={"step-number"}><div className={"step-number-inner"}></div></div>
+              <div className={"step-body"}>
+                <h3 className={"mb-3"}>2026</h3>
+                <p className={"mb-0"}>Nunc, sit tempus, varius est duis. Elementum commodo tincidunt mi quis arcu lorem consequat.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+
+        {/* Industries */}
+        <section className={"container pt-2 pt-lg-5 pb-5"}>
+          <h2 className={"h1 text-center pb-3 pb-lg-4"}>Latin Dances</h2>
+
+          {/* Nav tabs */}
+          <ul className={"nav nav-tabs flex-nowrap justify-content-lg-center overflow-auto pb-2 mb-3 mb-lg-4"} role={"tablist"}>
+            <li className={"nav-item"} role={"presentation"}>
+              <button className={"nav-link text-nowrap active"} id={"salsa-tab"} data-bs-toggle={"tab"} data-bs-target={"#salsa"} type={"button"} role={"tab"} aria-controls={"education"} aria-selected={"true"}>
+                <i className={"bx bxs-graduation fs-xl opacity-60 me-2"}></i>
+                Salsa
+              </button>
+            </li>
+            <li className={"nav-item"} role={"presentation"}>
+              <button className={"nav-link text-nowrap"} id={"bachata-tab"} data-bs-toggle={"tab"} data-bs-target={"#bachata"} type={"button"} role={"tab"} aria-controls={"bachata"} aria-selected={"false"}>
+                <i className={"bx bx-cart-alt fs-lg opacity-60 me-2"}></i>
+                Bachata
+              </button>
+            </li>
+            <li className={"nav-item"} role={"presentation"}>
+              <button className={"nav-link text-nowrap"} id={"kizomba-tab"} data-bs-toggle={"tab"} data-bs-target={"#kizomba"} type={"button"} role={"tab"} aria-controls={"kizomba"} aria-selected={"false"}>
+                <i className={"bx bx-paint-roll fs-lg opacity-60 me-2"}></i>
+                Kizomba
+              </button>
+            </li>
+            <li className={"nav-item"} role={"presentation"}>
+              <button className={"nav-link text-nowrap"} id={"zouk-tab"} data-bs-toggle={"tab"} data-bs-target={"#zouk"} type={"button"} role={"tab"} aria-controls={"zouk"} aria-selected={"false"}>
+                <i className={"bx bx-run fs-xl opacity-60 me-2"}></i>
+                Zouk
+              </button>
+            </li>
+            <li className={"nav-item"} role={"presentation"}>
+              <button className={"nav-link text-nowrap"} id={"merengue-tab"} data-bs-toggle={"tab"} data-bs-target={"#merengue"} type={"button"} role={"tab"} aria-controls={"merengue"} aria-selected={"false"}>
+                <i className={"bx bx-plus-medical fs-bse opacity-60 me-2"}></i>
+                Merengue
+              </button>
+            </li>
+            <li className={"nav-item"} role={"presentation"}>
+              <button className={"nav-link text-nowrap"} id={"cumbia-tab"} data-bs-toggle={"tab"} data-bs-target={"#cumbia"} type={"button"} role={"tab"} aria-controls={"cumbia"} aria-selected={"false"}>
+                <i className={"bx bx-buildings fs-lg opacity-60 me-2"}></i>
+                Cumbia
+              </button>
+            </li>
+            <li className={"nav-item"} role={"presentation"}>
+              <button className={"nav-link text-nowrap"} id={"rumba-tab"} data-bs-toggle={"tab"} data-bs-target={"#rumba"} type={"button"} role={"tab"} aria-controls={"rumba"} aria-selected={"false"}>
+                <i className={"bx bx-spa fs-lg opacity-60 me-2"}></i>
+                Rumba
+              </button>
+            </li>
+          </ul>
+
+          {/* Tab panes */}
+          <div className={"tab-content bg-secondary rounded-3 py-4"}>
+
+            {/* Salsa */}
+            <div className={"tab-pane fade show active"} id={"salsa"} role={"tabpanel"} aria-labelledby={"salsa-tab"}>
+              <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
+                <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
+                  <h3 className={"mb-lg-4"}>Salsa</h3>
+                  <p>Vestibulum nunc lectus auctor quis. Natoque lectus tortor lacus, eu. Nunc feugiat nisl maecenas nulla hac morbi. Vitae, donec facilisis sed nunc netus. Venenatis posuere faucibus enim est. Vel dignissim morbi blandit morbi tellus. Arcu ullamcorper quis enim.</p>
+                </div>
+                <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
+                  <img src={"/assets/img/services/industries/education.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                </div>
+              </div>
+            </div>
+
+            {/* Bachata */}
+            <div className={"tab-pane fade"} id={"bachata"} role={"tabpanel"} aria-labelledby={"bachata-tab"}>
+              <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
+                <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
+                  <h3 className={"mb-lg-4"}>Bachata</h3>
+                  <p>Curabitur auctor quam ut iaculis suscipit. Morbi ullamcorper tellus eu purus dictum convallis. Duis posuere dui sit amet pellentesque malesuada. Morbi ultrices tortor ut diam molestie, vel pharetra lectus lacinia. Lorem ipsum dolor sit amet.</p>
+                </div>
+                <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
+                  <img src={"/assets/img/services/industries/ecommerce.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                </div>
+              </div>
+            </div>
+
+            {/* Kizomba */}
+            <div className={"tab-pane fade"} id={"kizomba"} role={"tabpanel"} aria-labelledby={"kizomba-tab"}>
+              <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
+                <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
+                  <h3 className={"mb-lg-4"}>Kizomba</h3>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus, nunc in iaculis vestibulum, nunc ex convallis est, ut viverra velit sapien ac erat. Vivamus aliquet mi tellus, vel viverra ex blandit sed. Sed blandit lobortis risus. Aliquam blandit cursus ex sed iaculis.</p>
+                </div>
+                <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
+                  <img src={"/assets/img/services/industries/construction.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                </div>
+              </div>
+            </div>
+
+            {/* Zouk */}
+            <div className={"tab-pane fade"} id={"zouk"} role={"tabpanel"} aria-labelledby={"zouk-tab"}>
+              <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
+                <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
+                  <h3 className={"mb-lg-4"}>Zouk</h3>
+                  <p>Etiam vehicula commodo nunc, ut tincidunt risus aliquam sit amet. Vivamus ut velit ut odio malesuada tincidunt ut non eros. Curabitur vel quam varius, ullamcorper mi quis, ultrices eros. Nam eget mi ut diam elementum facilisis vehicula eget augue.</p>
+                </div>
+                <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
+                  <img src={"/assets/img/services/industries/sports.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                </div>
+              </div>
+            </div>
+
+            {/* Merengue */}
+            <div className={"tab-pane fade"} id={"merengue"} role={"tabpanel"} aria-labelledby={"merengue-tab"}>
+              <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
+                <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
+                  <h3 className={"mb-lg-4"}>Merengue</h3>
+                  <p>In vel nulla ac enim pellentesque tristique vel non dui. Integer vulputate ex leo, in accumsan purus consectetur quis. Cras scelerisque orci vel dapibus volutpat. In et consectetur enim. Maecenas lobortis viverra tortor, quis fermentum sem volutpat sit amet.</p>
+                </div>
+                <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
+                  <img src={"/assets/img/services/industries/medicine.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                </div>
+              </div>
+            </div>
+
+            {/* Cumbia */}
+            <div className={"tab-pane fade"} id={"cumbia"} role={"tabpanel"} aria-labelledby={"cumbia-tab"}>
+              <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
+                <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
+                  <h3 className={"mb-lg-4"}>Cumbia</h3>
+                  <p>Donec consequat nibh at urna tincidunt tempor. Integer quis lobortis felis. Nulla id quam vestibulum, aliquam mauris vitae, auctor ex. Aliquam augue nulla, faucibus sed lacus ac, placerat elementum nisi. Curabitur enim nunc, dictum et accumsan.</p>
+                </div>
+                <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
+                  <img src={"/assets/img/services/industries/real-estate.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                </div>
+              </div>
+            </div>
+
+            {/* Rumba */}
+            <div className={"tab-pane fade"} id={"rumba"} role={"tabpanel"} aria-labelledby={"rumba-tab"}>
+              <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
+                <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
+                  <h3 className={"mb-lg-4"}>Rumba</h3>
+                  <p>Morbi ullamcorper tellus eu purus dictum convallis. Duis posuere dui sit amet pellentesque malesuada. Morbi ultrices tortor ut diam molestie, vel pharetra lectus lacinia. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean varius lectus lectus.</p>
+                </div>
+                <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
+                  <img src={"/assets/img/services/industries/wellness.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        {/* Team */}
+        <section className={"container mb-5 pt-md-3 pt-lg-4 pt-xl-5"}>
+          <div className={"d-md-flex align-items-center justify-content-between text-md-start text-center pt-1 pt-sm-3 pt-md-4 mb-5"}>
+            <h2 className={"h1 mb-md-0"}>Our talented team</h2>
+          </div>
+
+          {/* Team grid */}
+          <div className={"row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 pb-lg-2 pb-xl-3"}>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/24.jpg"} className={"rounded-3"} alt={"James Splinter"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>James Splinter</h3>
+                  <p className={"fs-sm mb-0"}>Founder & CEO</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/25.jpg"} className={"rounded-3"} alt={"Nohémie Rémy"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Nohémie Rémy</h3>
+                  <p className={"fs-sm mb-0"}>Principal Consultant</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/26.jpg"} className={"rounded-3"} alt={"Lauren Fortier"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Lauren Fortier</h3>
+                  <p className={"fs-sm mb-0"}>UX Designer</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/27.jpg"} className={"rounded-3"} alt={"John Gonzalez"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>John Gonzalez</h3>
+                  <p className={"fs-sm mb-0"}>Product Manager</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/28.jpg"} className={"rounded-3"} alt={"Aletta Maslova"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Aletta Maslova</h3>
+                  <p className={"fs-sm mb-0"}>VP of Strategy</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/29.jpg"} className={"rounded-3"} alt={"Barbara Bondariuk"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Barbara Bondariuk</h3>
+                  <p className={"fs-sm mb-0"}>Co-Founder</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/30.jpg"} className={"rounded-3"} alt={"Tito Orunesajo"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Tito Orunesajo</h3>
+                  <p className={"fs-sm mb-0"}>Strategic Advisor</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/31.jpg"} className={"rounded-3"} alt={"Virginia Mott Devaney"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Virginia Mott Devaney</h3>
+                  <p className={"fs-sm mb-0"}>Senior Project Manager</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Locations */}
+        <section className={"container mb-5 "}>
+          <div className={"pt-2 pt-sm-4 pb-md-3 mb-4 mt-lg-1 mt-xl-3 mx-auto text-center"} style={{ "maxWidth": "47rem" }}>
+            <h2 className={"h1 mb-4"}>Our party locations every week</h2>
+            <p className={"mb-3"}>Congue gravida vel imperdiet rutrum lectus felis purus blandit ullamcorper. In eleifend in ultrices ultrices aliquam augue praesent.</p>
+          </div>
+
+          {/* Map */}
+          <div className={"mb-4 pb-2"}>
+            <img src={"/assets/img/about/map-light.png"} alt={"Map"} className={"d-dark-mode-none d-block"} />
+            <img src={"/assets/img/about/map-dark.png"} alt={"Map"} className={"d-dark-mode-block d-none"} />
+          </div>
+        </section>
+
+        {/* Stats + Partners */}
+        <section className={"bg-secondary mb-5"}>
+          <div className={"container pt-5"}>
+            <div className={"row align-items-center gy-5 pt-2 pt-sm-3 pt-md-4"}>
+              <div className={"col-lg-5 text-lg-start text-center"}>
+                <h2 className={"h1 mb-4 pb-lg-2"}>Our event structure welcomes newcomers and retains our regulars</h2>
+                <p className={"mb-4 pb-1 pb-sm-2 pb-lg-3"}>In blandit luctus proin mauris a commodo, dolor diam tempus, aenean magna fusce eu. Id porttitor aliquam eget aliquet sagittis eu aut diam ut phasellus sed convallis iaculis neque ultricies convallis sed enim</p>
+                <a href={"contacts-v2.html"} className={"btn btn-primary"}>Contact us</a>
+              </div>
+              <div className={"col-lg-6 offset-lg-1"}>
+                <div className={"row row-cols-sm-2 row-cols-1 g-4 align-items-center"}>
+                  <div className={"col"}>
+                    <div className={"card border-0"}>
+                      <div className={"card-body m-xl-3 m-1 text-center"}>
+                        <a href={"#"} className={"d-inline-block mb-4 pb-2"}>
+                          <img src={"/assets/img/about/clutch-logo-dark.svg"} width={116} alt={"Clutch"} className={"d-dark-mode-none d-block"} />
+                          <img src={"/assets/img/about/clutch-logo-light.svg"} width={116} alt={"Clutch"} className={"d-dark-mode-block d-none"} />
+                        </a>
+                        <h5 className={"mb-3 fs-lg fw-normal lh-1"}>
+                          <span className={"h1 d-block w-100 mb-0"}>100%</span>
+                          Positive Feedback
+                        </h5>
+                        <div className={"mb-3 text-nowrap"}>
+                          <i className={"bx bxs-star text-warning fs-sm"}></i>
+                          <i className={"bx bxs-star text-warning fs-sm"}></i>
+                          <i className={"bx bxs-star text-warning fs-sm"}></i>
+                          <i className={"bx bxs-star text-warning fs-sm"}></i>
+                          <i className={"bx bxs-star text-warning fs-sm"}></i>
+                        </div>
+                        <img src={"/assets/img/about/members-light.png"} width={168} alt={"Members"} className={"d-dark-mode-none d-block mx-auto"} />
+                        <img src={"/assets/img/about/members-dark.png"} width={168} alt={"Members"} className={"d-dark-mode-block d-none mx-auto"} />
+                      </div>
+                    </div>
+                  </div>
+                  <div className={"col"}>
+                    <div className={"card border-0"}>
+                      <div className={"card-body m-xl-3 m-1 text-center"}>
+                        <img src={"/assets/img/about/chat-light.svg"} width={56} alt={"Icon"} className={"d-dark-mode-none d-block mx-auto mb-4"} />
+                        <img src={"/assets/img/about/chat-dark.svg"} width={56} alt={"Icon"} className={"d-dark-mode-block d-none mx-auto mb-4"} />
+                        <h5 className={"mb-3 fs-lg fw-normal lh-1"}>
+                          <span className={"h1 d-block w-100 mb-0"}>24/7</span>
+                          Community building
+                        </h5>
+                      </div>
+                    </div>
+                    <div className={"card border-0 mt-4"}>
+                      <div className={"card-body m-xl-3 m-1 bg-repeat-0 bg-position-top-end"} style={{ "backgroundImage": "url(/assets/img/about/graph.svg)" }}>
+                        <h5 className={"mb-3 fs-lg fw-normal lh-1 mt-5"}>
+                          <span className={"h1 d-block w-100 mb-0"}>+12k</span>
+                          partners and sponsors
+                        </h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Brands (carousel) */}
+            <div className={"swiper mx-n2 mt-lg-5 mt-sm-2 mt-md-4 pt-4"} data-swiper-options={"{\n            \"slidesPerView\": 2,\n            \"loop\": true,\n            \"autoplay\": {\n              \"delay\": 6000,\n              \"disableOnInteraction\": false\n            },\n            \"breakpoints\": {\n              \"500\": {\n                \"slidesPerView\": 3,\n                \"spaceBetween\": 8\n              },\n              \"650\": {\n                \"slidesPerView\": 4,\n                \"spaceBetween\": 8\n              },\n              \"900\": {\n                \"slidesPerView\": 5,\n                \"spaceBetween\": 8\n              },\n              \"1100\": {\n                \"slidesPerView\": 6,\n                \"spaceBetween\": 8\n              }\n            }\n          }"}>
+              <div className={"swiper-wrapper"}>
+
+                {/* Item */}
+                <div className={"swiper-slide py-3"}>
+                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                    <img src={"/assets/img/brands/01.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                  </a>
+                </div>
+
+                {/* Item */}
+                <div className={"swiper-slide py-3"}>
+                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                    <img src={"/assets/img/brands/02.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                  </a>
+                </div>
+
+                {/* Item */}
+                <div className={"swiper-slide py-3"}>
+                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                    <img src={"/assets/img/brands/03.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                  </a>
+                </div>
+
+                {/* Item */}
+                <div className={"swiper-slide py-3"}>
+                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                    <img src={"/assets/img/brands/04.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                  </a>
+                </div>
+
+                {/* Item */}
+                <div className={"swiper-slide py-3"}>
+                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                    <img src={"/assets/img/brands/05.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                  </a>
+                </div>
+
+                {/* Item */}
+                <div className={"swiper-slide py-3"}>
+                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                    <img src={"/assets/img/brands/06.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                  </a>
+                </div>
+              </div>
+
+              {/* Pagination (bullets) */}
+              <div className={"swiper-pagination position-relative pt-2 mt-4"}></div>
+            </div>
+          </div>
+        </section>
+
+
+        {/* Testimonials */}
+        <section className={"container mb-5 pb-3 py-lg-4 py-xl-5"}>
+          <div className={"row gy-4 gy-md-5 pt-3 py-md-4"}>
+            <div className={"col-xl-2 col-lg-3 text-lg-start text-center"}>
+              <h2 className={"mb-4 mb-xl-5 pb-2 pb-md-3 pb-lg-4"}>Check Out Our Google Reviews:</h2>
+              <button type={"button"} id={"prev"} className={"btn btn-prev btn-icon btn-sm me-2"} aria-label={"Previous"}>
+                <i className={"bx bx-chevron-left"}></i>
+              </button>
+              <button type={"button"} id={"next"} className={"btn btn-next btn-icon btn-sm ms-2"} aria-label={"Next"}>
+                <i className={"bx bx-chevron-right"}></i>
+              </button>
+            </div>
+            <div className={"col-lg-9 offset-xl-1"}>
+              <div className={"swiper"} data-swiper-options={"{\n              \"loop\": true,\n              \"navigation\": {\n                \"prevEl\": \"#prev\",\n                \"nextEl\": \"#next\"\n              },\n              \"breakpoints\": {\n                \"0\": {\n                  \"slidesPerView\": 1\n                },\n                \"500\": {\n                  \"slidesPerView\": 2\n                },\n                \"768\": {\n                  \"slidesPerView\": 3\n                }\n              }\n            }"}>
+                <div className={"swiper-wrapper"}>
+
+                  {/* Item */}
+                  <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <figure className={"d-flex flex-column h-100 mt-4"}>
+                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                          <i className={"bx bxs-quote-left"}></i>
+                        </span>
+                        <blockquote className={"card-body pb-3 mb-0"}>
+                          <p className={"mb-0"}>Best spot in Ottawa for social dancing! Super welcoming if you're new, and easy to go solo or with friends. Best price and two locations and the community is genuinely very supportive!!</p>
+                        </blockquote>
+                        <div className={"card-footer border-0 text-nowrap pt-0"}>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                        </div>
+                      </div>
+                      <figcaption className={"d-flex align-items-center pt-4"}>
+                        <img src={"/assets/img/avatar/03.jpg"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
+                        <div className={"ps-3"}>
+                          <h6 className={"fs-sm fw-semibold mb-0"}>Sandra Bojic</h6>
+                          <span className={"fs-xs text-muted"}>5 months ago</span>
+                        </div>
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <figure className={"d-flex flex-column h-100 mt-4"}>
+                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                          <i className={"bx bxs-quote-left"}></i>
+                        </span>
+                        <blockquote className={"card-body pb-3 mb-0"}>
+                          <p className={"mb-0"}>I joined Vibe Salsa 3 months ago and absolutely love it. The instructors are great, the classes are so much fun, and everyone is incredibly friendly and welcoming...</p>
+                        </blockquote>
+                        <div className={"card-footer border-0 text-nowrap pt-0"}>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                        </div>
+                      </div>
+                      <figcaption className={"d-flex align-items-center pt-4"}>
+                        <img src={"/assets/img/avatar/02.jpg"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
+                        <div className={"ps-3"}>
+                          <h6 className={"fs-sm fw-semibold mb-0"}>Lexmi Vijayasree</h6>
+                          <span className={"fs-xs text-muted"}>A month ago</span>
+                        </div>
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <figure className={"d-flex flex-column h-100 mt-4"}>
+                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                          <i className={"bx bxs-quote-left"}></i>
+                        </span>
+                        <blockquote className={"card-body pb-3 mb-0"}>
+                          <p className={"mb-0"}>I absolutely love Vibe Salsa. I walked in as a complete beginner and quickly felt welcomed and encouraged. The environment makes it easy to learn, improve, and most importantly, have fun...</p>
+                        </blockquote>
+                        <div className={"card-footer border-0 text-nowrap pt-0"}>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                        </div>
+                      </div>
+                      <figcaption className={"d-flex align-items-center pt-4"}>
+                        <img src={"/assets/img/avatar/10.jpg"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
+                        <div className={"ps-3"}>
+                          <h6 className={"fs-sm fw-semibold mb-0"}>Marjolaine Walker</h6>
+                          <span className={"fs-xs text-muted"}>6 months ago </span>
+                        </div>
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <figure className={"d-flex flex-column h-100 mt-4"}>
+                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                          <i className={"bx bxs-quote-left"}></i>
+                        </span>
+                        <blockquote className={"card-body pb-3 mb-0"}>
+                          <p className={"mb-0"}>I joined Vibe Salsa for what I thought would be a one-time class with a friend five weeks ago—and I’ve been hooked ever since. This community has brought so much joy into my life...</p>
+                        </blockquote>
+                        <div className={"card-footer border-0 text-nowrap pt-0"}>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bx-star text-muted opacity-75"}></i>
+                        </div>
+                      </div>
+                      <figcaption className={"d-flex align-items-center pt-4"}>
+                        <img src={"/assets/img/avatar/03.jpg"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
+                        <div className={"ps-3"}>
+                          <h6 className={"fs-sm fw-semibold mb-0"}>Martina Vavro</h6>
+                          <span className={"fs-xs text-muted"}>5 months ago</span>
+                        </div>
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <figure className={"d-flex flex-column h-100 mt-4"}>
+                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                          <i className={"bx bxs-quote-left"}></i>
+                        </span>
+                        <blockquote className={"card-body pb-3 mb-0"}>
+                          <p className={"mb-0"}>It's not just about dancing. Vibe Salsa is a community of people who look forward to seeing each other improve and connect. For people who enjoy spending time in the house and hesitate...</p>
+                        </blockquote>
+                        <div className={"card-footer border-0 text-nowrap pt-0"}>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                        </div>
+                      </div>
+                      <figcaption className={"d-flex align-items-center pt-4"}>
+                        <img src={"/assets/img/avatar/02.jpg"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
+                        <div className={"ps-3"}>
+                          <h6 className={"fs-sm fw-semibold mb-0"}>Mathiew Giroux</h6>
+                          <span className={"fs-xs text-muted"}>6 months ago</span>
+                        </div>
+                      </figcaption>
+                    </figure>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <figure className={"d-flex flex-column h-100 mt-4"}>
+                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                          <i className={"bx bxs-quote-left"}></i>
+                        </span>
+                        <blockquote className={"card-body pb-3 mb-0"}>
+                          <p className={"mb-0"}>I’ve been attending Vibe Salsa workshops since last summer, and it has been a game-changer. Coming back to Canada wasn’t easy, and I don’t think I would have adjusted without this...</p>
+                        </blockquote>
+                        <div className={"card-footer border-0 text-nowrap pt-0"}>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
+                          <i className={"bx bx-star text-muted opacity-75"}></i>
+                        </div>
+                      </div>
+                      <figcaption className={"d-flex align-items-center pt-4"}>
+                        <img src={"/assets/img/avatar/10.jpg"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
+                        <div className={"ps-3"}>
+                          <h6 className={"fs-sm fw-semibold mb-0"}>Chantal Patton</h6>
+                          <span className={"fs-xs text-muted"}>6 months ago</span>
+                        </div>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+
+      <HomeFooter />
+
+
+      {/* Back to top button */}
+      <a href={"#top"} className={"btn-scroll-top"} data-scroll={""}>
+        <span className={"btn-scroll-top-tooltip text-muted fs-sm me-2"}>Top</span>
+        <i className={"btn-scroll-top-icon bx bx-chevron-up"}></i>
+      </a>
+
+    </div>
+  )
+}

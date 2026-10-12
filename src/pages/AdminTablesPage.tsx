@@ -2,7 +2,7 @@ import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
 /** Converted from src/pages/landing-saas-v4.html. Original HTML was not modified. */
-export default function LandingSaasV4Page(): JSX.Element {
+export default function AdminTablesPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (

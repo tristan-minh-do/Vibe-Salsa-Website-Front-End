@@ -2,7 +2,7 @@ import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
 /** Converted from src/pages/portfolio-single-course.html. Original HTML was not modified. */
-export default function PortfolioSingleCoursePage(): JSX.Element {
+export default function SigninPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (

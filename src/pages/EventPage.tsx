@@ -2,7 +2,7 @@ import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
 /** Converted from src/pages/blog-single.html. Original HTML was not modified. */
-export default function BlogSinglePage(): JSX.Element {
+export default function EventPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (

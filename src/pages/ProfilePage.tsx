@@ -1,8 +1,8 @@
 import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
-/** Converted from src/pages/account-collections.html. Original HTML was not modified. */
-export default function AccountCollectionsPage(): JSX.Element {
+/** Converted from src/pages/account-details.html. Original HTML was not modified. */
+export default function ProfilePage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (
@@ -200,7 +200,7 @@ export default function AccountCollectionsPage(): JSX.Element {
                   <i className={"bx bx-chevron-down fs-lg ms-1"}></i>
                 </button>
                 <div id={"account-menu"} className={"list-group list-group-flush collapse d-md-block"}>
-                  <a href={"account-details.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                  <a href={"account-details.html"} className={"list-group-item list-group-item-action d-flex align-items-center active"}>
                     <i className={"bx bx-cog fs-xl opacity-60 me-2"}></i>
                     Accountt Details
                   </a>
@@ -220,7 +220,7 @@ export default function AccountCollectionsPage(): JSX.Element {
                     <i className={"bx bx-bookmark fs-xl opacity-60 me-2"}></i>
                     Saved Items
                   </a>
-                  <a href={"account-collections.html"} className={"list-group-item list-group-item-action d-flex align-items-center active"}>
+                  <a href={"account-collections.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
                     <i className={"bx bx-collection fs-xl opacity-60 me-2"}></i>
                     My Collections
                   </a>
@@ -238,108 +238,115 @@ export default function AccountCollectionsPage(): JSX.Element {
           </aside>
 
 
-          {/* Account collections */}
-          <div className={"col-md-8 offset-lg-1 pb-5 mb-lg-2 pt-md-5 mt-n3 mt-md-0"}>
-            <div className={"ps-md-3 ps-lg-0 mt-md-2 pt-md-4 pb-md-2"}>
-              <div className={"d-sm-flex align-items-center justify-content-between pt-xl-1 mb-3 pb-3"}>
-                <h1 className={"h2 mb-sm-0"}>My Collections</h1>
-                <select className={"form-select"} style={{ "maxWidth": "15rem" }}>
-                  <option value={"Published"}>Published</option>
-                  <option value={"Category"}>Category</option>
-                  <option value={"Title AZ"}>Title AZ</option>
-                  <option value={"Title ZA"}>Title ZA</option>
-                </select>
-              </div>
+          {/* Account details */}
+          <div className={"col-md-8 offset-lg-1 pb-5 mb-2 mb-lg-4 pt-md-5 mt-n3 mt-md-0"}>
+            <div className={"ps-md-3 ps-lg-0 mt-md-2 py-md-4"}>
+              <h1 className={"h2 pt-xl-1 pb-3"}>Account Details</h1>
 
-              {/* Item */}
-              <div className={"card border-0 shadow-sm overflow-hidden mb-4"}>
-                <div className={"row g-0"}>
-                  <a href={"#"} className={"col-sm-4 bg-repeat-0 bg-position-center bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/account/collection01.jpg)", "minHeight": "13rem" }} aria-label={"Cover image"}></a>
-                  <div className={"col-sm-8"}>
-                    <div className={"card-body"}>
-                      <div className={"fs-sm text-muted mb-1"}>Nov 30, 2023</div>
-                      <h2 className={"h4 pb-1 mb-2"}>
-                        <a href={"#"}>3D Shape Illustration</a>
-                      </h2>
-                      <p className={"mb-4 mb-lg-5"}>NFT / Graphic Design / Motion Design</p>
-                      <div className={"d-flex"}>
-                        <button type={"button"} className={"btn btn-outline-primary px-3 px-lg-4 me-3"}>
-                          <i className={"bx bx-edit fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Edit</span>
-                        </button>
-                        <button type={"button"} className={"btn btn-outline-secondary px-3 px-lg-4 me-3"}>
-                          <i className={"bx bx-power-off fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Deactivate</span>
-                        </button>
-                        <button type={"button"} className={"btn btn-outline-danger px-3 px-lg-4"}>
-                          <i className={"bx bx-trash-alt fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Delete</span>
-                        </button>
-                      </div>
-                    </div>
+              {/* Basic info */}
+              <h2 className={"h5 text-primary mb-4"}>Basic info</h2>
+              <form className={"needs-validation border-bottom pb-3 pb-lg-4"} noValidate>
+                <div className={"row pb-2"}>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"fn"} className={"form-label fs-base"}>First name</label>
+                    <input type={"text"} id={"fn"} className={"form-control form-control-lg"} defaultValue={"John"} required />
+                    <div className={"invalid-feedback"}>Please enter your first name!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"sn"} className={"form-label fs-base"}>Second name</label>
+                    <input type={"text"} id={"sn"} className={"form-control form-control-lg"} defaultValue={"Doe"} required />
+                    <div className={"invalid-feedback"}>Please enter your second name!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"email"} className={"form-label fs-base"}>Email address</label>
+                    <input type={"email"} id={"email"} className={"form-control form-control-lg"} defaultValue={"jonny@email.com"} required />
+                    <div className={"invalid-feedback"}>Please provide a valid email address!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"phone"} className={"form-label fs-base"}>Phone <small className={"text-muted"}>(optional)</small></label>
+                    <input type={"text"} id={"phone"} className={"form-control form-control-lg"} data-format={"{\"numericOnly\": true, \"delimiters\": [\"+1 \", \" \", \" \"], \"blocks\": [0, 3, 3, 2]}"} placeholder={"+1 ___ ___ __"} />
+                  </div>
+                  <div className={"col-12 mb-4"}>
+                    <label htmlFor={"bio"} className={"form-label fs-base"}>Bio <small className={"text-muted"}>(optional)</small></label>
+                    <textarea id={"bio"} className={"form-control form-control-lg"} rows={4} placeholder={"Add a short bio..."}></textarea>
                   </div>
                 </div>
-              </div>
+                <div className={"d-flex mb-3"}>
+                  <button type={"reset"} className={"btn btn-secondary me-3"}>Cancel</button>
+                  <button type={"submit"} className={"btn btn-primary"}>Save changes</button>
+                </div>
+              </form>
 
-              {/* Item */}
-              <div className={"card border-0 shadow-sm overflow-hidden mb-4"}>
-                <div className={"row g-0"}>
-                  <a href={"#"} className={"col-sm-4 bg-repeat-0 bg-position-center bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/account/collection02.jpg)", "minHeight": "13rem" }} aria-label={"Cover image"}></a>
-                  <div className={"col-sm-8"}>
-                    <div className={"card-body"}>
-                      <div className={"fs-sm text-muted mb-1"}>Oct 18, 2023</div>
-                      <h2 className={"h4 pb-1 mb-2"}>
-                        <a href={"#"}>Scene of Sunglasses & Headphone on Human Head</a>
-                      </h2>
-                      <p className={"mb-4 mb-lg-5"}>Graphic Design / Art / Identity / Motion Design</p>
-                      <div className={"d-flex"}>
-                        <button type={"button"} className={"btn btn-outline-primary px-3 px-lg-4 me-3"}>
-                          <i className={"bx bx-edit fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Edit</span>
-                        </button>
-                        <button type={"button"} className={"btn btn-outline-secondary px-3 px-lg-4 me-3"}>
-                          <i className={"bx bx-power-off fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Deactivate</span>
-                        </button>
-                        <button type={"button"} className={"btn btn-outline-danger px-3 px-lg-4"}>
-                          <i className={"bx bx-trash-alt fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Delete</span>
-                        </button>
-                      </div>
-                    </div>
+              {/* Address */}
+              <h2 className={"h5 text-primary pt-1 pt-lg-3 my-4"}>Address</h2>
+              <form className={"needs-validation border-bottom pb-2 pb-lg-4"} noValidate>
+                <div className={"row pb-2"}>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"country"} className={"form-label fs-base"}>Country</label>
+                    <select id={"country"} className={"form-select form-select-lg"} required>
+                      <option value={""} disabled>Choose country</option>
+                      <option value={"Australia"}>Australia</option>
+                      <option value={"Belgium"}>Belgium</option>
+                      <option value={"Canada"}>Canada</option>
+                      <option value={"Denmark"}>Denmark</option>
+                      <option value={"USA"} defaultChecked>USA</option>
+                    </select>
+                    <div className={"invalid-feedback"}>Please choose your country!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"state"} className={"form-label fs-base"}>State</label>
+                    <select id={"state"} className={"form-select form-select-lg"} required>
+                      <option value={""} disabled>Choose state</option>
+                      <option value={"Arizona"}>Arizona</option>
+                      <option value={"California"}>California</option>
+                      <option value={"Iowa"}>Iowa</option>
+                      <option value={"Florida"} defaultChecked>Florida</option>
+                      <option value={"Michigan"}>Michigan</option>
+                      <option value={"Texas"}>Texas</option>
+                    </select>
+                    <div className={"invalid-feedback"}>Please choose your state!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"city"} className={"form-label fs-base"}>City</label>
+                    <select id={"city"} className={"form-select form-select-lg"} required>
+                      <option value={""} disabled>Choose city</option>
+                      <option value={"Boston"}>Boston</option>
+                      <option value={"Chicago"}>Chicago</option>
+                      <option value={"Los Angeles"}>Los Angeles</option>
+                      <option value={"Miami"} defaultChecked>Miami</option>
+                      <option value={"New York"}>New York</option>
+                      <option value={"Philadelphia"}>Philadelphia</option>
+                    </select>
+                    <div className={"invalid-feedback"}>Please choose your city!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"zip"} className={"form-label fs-base"}>ZIP code</label>
+                    <input type={"text"} id={"zip"} className={"form-control form-control-lg"} required />
+                    <div className={"invalid-feedback"}>Please enter your ZIP code!</div>
+                  </div>
+                  <div className={"col-12 mb-4"}>
+                    <label htmlFor={"address1"} className={"form-label fs-base"}>Address line 1</label>
+                    <input type={"text"} id={"address1"} className={"form-control form-control-lg"} required />
+                  </div>
+                  <div className={"col-12 mb-4"}>
+                    <label htmlFor={"address2"} className={"form-label fs-base"}>Address line 2 <small className={"text-muted"}>(optional)</small></label>
+                    <input type={"text"} id={"address2"} className={"form-control form-control-lg"} />
                   </div>
                 </div>
-              </div>
-
-              {/* Item */}
-              <div className={"card border-0 shadow-sm overflow-hidden mb-4"}>
-                <div className={"row g-0"}>
-                  <a href={"#"} className={"col-sm-4 bg-repeat-0 bg-position-center bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/account/collection03.jpg)", "minHeight": "13rem" }} aria-label={"Cover image"}></a>
-                  <div className={"col-sm-8"}>
-                    <div className={"card-body"}>
-                      <div className={"fs-sm text-muted mb-1"}>Aug 05, 2023</div>
-                      <h2 className={"h4 pb-1 mb-2"}>
-                        <a href={"#"}>Mannequin Hands Holding Phone</a>
-                      </h2>
-                      <p className={"mb-4 mb-lg-5"}>NFT / Mobile App Design / Graphic Design / Art</p>
-                      <div className={"d-flex"}>
-                        <button type={"button"} className={"btn btn-outline-primary px-3 px-lg-4 me-3"}>
-                          <i className={"bx bx-edit fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Edit</span>
-                        </button>
-                        <button type={"button"} className={"btn btn-outline-secondary px-3 px-lg-4 me-3"}>
-                          <i className={"bx bx-power-off fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Deactivate</span>
-                        </button>
-                        <button type={"button"} className={"btn btn-outline-danger px-3 px-lg-4"}>
-                          <i className={"bx bx-trash-alt fs-xl me-xl-2"}></i>
-                          <span className={"d-none d-xl-inline"}>Delete</span>
-                        </button>
-                      </div>
-                    </div>
-                  </div>
+                <div className={"d-flex mb-3"}>
+                  <button type={"reset"} className={"btn btn-secondary me-3"}>Cancel</button>
+                  <button type={"submit"} className={"btn btn-primary"}>Save changes</button>
                 </div>
+              </form>
+
+              {/* Delete account */}
+              <h2 className={"h5 text-primary pt-1 pt-lg-3 mt-4"}>Delete account</h2>
+              <p>When you delete your account, your public profile will be deactivated immediately. If you change your mind before the 14 days are up, sign in with your email and password, and we’ll send you a link to reactivate your account.</p>
+              <div className={"form-check mb-4"}>
+                <input type={"checkbox"} id={"delete-account"} className={"form-check-input"} />
+                <label htmlFor={"delete-account"} className={"form-check-label fs-base"}>Yes, I want to delete my account</label>
               </div>
+              <button type={"button"} className={"btn btn-danger"}>Delete</button>
             </div>
           </div>
         </div>
@@ -421,6 +428,9 @@ export default function AccountCollectionsPage(): JSX.Element {
       <i className={"btn-scroll-top-icon bx bx-chevron-up"}></i>
     </a>
 
+
+    {/* Vendor Scripts */}
+    
 
     {/* Main Theme Script */}
     

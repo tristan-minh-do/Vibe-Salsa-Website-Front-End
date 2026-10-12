@@ -1,8 +1,8 @@
 import { useRef, type CSSProperties, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
-/** Converted from src/pages/contacts-v1.html. Original HTML was not modified. */
-export default function ContactsV1Page(): JSX.Element {
+/** Converted from src/pages/account-notifications.html. Original HTML was not modified. */
+export default function SettingsPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
   return (
@@ -20,23 +20,23 @@ export default function ContactsV1Page(): JSX.Element {
 
 
       {/* Navbar */}
-      {/* Remove "navbar-sticky" class to make navigation bar scrollable with the page */}
-      <header className={"header navbar navbar-expand-lg navbar-dark position-absolute navbar-sticky"}>
+      {/* Remove "fixed-top" class to make navigation bar scrollable with the page */}
+      <header className={"header navbar navbar-expand-lg bg-light border-bottom border-light shadow-sm fixed-top"}>
         <div className={"container px-3"}>
           <a href={"index.html"} className={"navbar-brand pe-3"}>
             <img src={"/assets/img/logo.svg"} width={47} alt={"Silicon"} />
             Silicon
           </a>
-          <div id={"navbarNav"} className={"offcanvas offcanvas-end bg-dark"}>
-            <div className={"offcanvas-header border-bottom border-light"}>
-              <h5 className={"offcanvas-title text-white"}>Menu</h5>
-              <button type={"button"} className={"btn-close btn-close-white"} data-bs-dismiss={"offcanvas"} aria-label={"Close"}></button>
+          <div id={"navbarNav"} className={"offcanvas offcanvas-end"}>
+            <div className={"offcanvas-header border-bottom"}>
+              <h5 className={"offcanvas-title"}>Menu</h5>
+              <button type={"button"} className={"btn-close"} data-bs-dismiss={"offcanvas"} aria-label={"Close"}></button>
             </div>
             <div className={"offcanvas-body"}>
               <ul className={"navbar-nav me-auto mb-2 mb-lg-0"}>
                 <li className={"nav-item dropdown"}>
                   <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Landings</a>
-                  <div className={"dropdown-menu dropdown-menu-dark p-0"}>
+                  <div className={"dropdown-menu p-0"}>
                     <div className={"d-lg-flex"}>
                       <div className={"mega-dropdown-column d-flex justify-content-center align-items-center rounded-3 rounded-end-0 px-0"} style={{ "margin": "-1px", "backgroundColor": "#f3f6ff" }}>
                         <img src={"/assets/img/landings.jpg"} alt={"Landings"} />
@@ -73,17 +73,17 @@ export default function ContactsV1Page(): JSX.Element {
                   </div>
                 </li>
                 <li className={"nav-item dropdown"}>
-                  <a href={"#"} className={"nav-link dropdown-toggle active"} data-bs-toggle={"dropdown"} aria-current={"page"}>Pages</a>
-                  <div className={"dropdown-menu dropdown-menu-dark"}>
+                  <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Pages</a>
+                  <div className={"dropdown-menu"}>
                     <div className={"d-lg-flex pt-lg-3"}>
                       <div className={"mega-dropdown-column"}>
-                        <h6 className={"text-light px-3 mb-2"}>About</h6>
+                        <h6 className={"px-3 mb-2"}>About</h6>
                         <ul className={"list-unstyled mb-3"}>
                           <li><a href={"about-v1.html"} className={"dropdown-item py-1"}>About v.1</a></li>
                           <li><a href={"about-v2.html"} className={"dropdown-item py-1"}>About v.2</a></li>
                           <li><a href={"about-v3.html"} className={"dropdown-item py-1"}>About v.3</a></li>
                         </ul>
-                        <h6 className={"text-light px-3 mb-2"}>Blog</h6>
+                        <h6 className={"px-3 mb-2"}>Blog</h6>
                         <ul className={"list-unstyled mb-3"}>
                           <li><a href={"blog-list-with-sidebar.html"} className={"dropdown-item py-1"}>List View with Sidebar</a></li>
                           <li><a href={"blog-grid-with-sidebar.html"} className={"dropdown-item py-1"}>Grid View with Sidebar</a></li>
@@ -95,7 +95,7 @@ export default function ContactsV1Page(): JSX.Element {
                         </ul>
                       </div>
                       <div className={"mega-dropdown-column"}>
-                        <h6 className={"text-light px-3 mb-2"}>Portfolio</h6>
+                        <h6 className={"px-3 mb-2"}>Portfolio</h6>
                         <ul className={"list-unstyled mb-3"}>
                           <li><a href={"portfolio-grid.html"} className={"dropdown-item py-1"}>Grid View</a></li>
                           <li><a href={"portfolio-list.html"} className={"dropdown-item py-1"}>List View</a></li>
@@ -104,7 +104,7 @@ export default function ContactsV1Page(): JSX.Element {
                           <li><a href={"portfolio-single-project.html"} className={"dropdown-item py-1"}>Single Project</a></li>
                           <li><a href={"portfolio-single-course.html"} className={"dropdown-item py-1"}>Single Course</a></li>
                         </ul>
-                        <h6 className={"text-light px-3 mb-2"}>Services</h6>
+                        <h6 className={"px-3 mb-2"}>Services</h6>
                         <ul className={"list-unstyled mb-3"}>
                           <li><a href={"services-v1.html"} className={"dropdown-item py-1"}>Services v.1</a></li>
                           <li><a href={"services-v2.html"} className={"dropdown-item py-1"}>Services v.2</a></li>
@@ -113,17 +113,17 @@ export default function ContactsV1Page(): JSX.Element {
                         </ul>
                       </div>
                       <div className={"mega-dropdown-column"}>
-                        <h6 className={"text-light px-3 mb-2"}>Pricing</h6>
+                        <h6 className={"px-3 mb-2"}>Pricing</h6>
                         <ul className={"list-unstyled mb-3"}>
                           <li><a href={"pricing.html"} className={"dropdown-item py-1"}>Pricing Page</a></li>
                         </ul>
-                        <h6 className={"text-light px-3 mb-2"}>Contacts</h6>
+                        <h6 className={"px-3 mb-2"}>Contacts</h6>
                         <ul className={"list-unstyled mb-3"}>
                           <li><a href={"contacts-v1.html"} className={"dropdown-item py-1"}>Contacts v.1</a></li>
                           <li><a href={"contacts-v2.html"} className={"dropdown-item py-1"}>Contacts v.2</a></li>
                           <li><a href={"contacts-v3.html"} className={"dropdown-item py-1"}>Contacts v.3</a></li>
                         </ul>
-                        <h6 className={"text-light px-3 mb-2"}>Specialty</h6>
+                        <h6 className={"px-3 mb-2"}>Specialty</h6>
                         <ul className={"list-unstyled"}>
                           <li><a href={"404-v1.html"} className={"dropdown-item py-1"}>404 Error v.1</a></li>
                           <li><a href={"404-v2.html"} className={"dropdown-item py-1"}>404 Error v.2</a></li>
@@ -133,8 +133,8 @@ export default function ContactsV1Page(): JSX.Element {
                   </div>
                 </li>
                 <li className={"nav-item dropdown"}>
-                  <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Account</a>
-                  <ul className={"dropdown-menu dropdown-menu-dark"}>
+                  <a href={"#"} className={"nav-link dropdown-toggle active"} data-bs-toggle={"dropdown"} aria-current={"page"}>Account</a>
+                  <ul className={"dropdown-menu"}>
                     <li><a href={"account-details.html"} className={"dropdown-item"}>Account Details</a></li>
                     <li><a href={"account-security.html"} className={"dropdown-item"}>Security</a></li>
                     <li><a href={"account-notifications.html"} className={"dropdown-item"}>Notifications</a></li>
@@ -154,19 +154,17 @@ export default function ContactsV1Page(): JSX.Element {
                 </li>
               </ul>
             </div>
-            <div className={"offcanvas-header border-top border-light"}>
+            <div className={"offcanvas-header border-top"}>
               <a href={"https://themes.getbootstrap.com/product/silicon-business-technology-template-ui-kit/"} className={"btn btn-primary w-100"} target={"_blank"} rel={"noopener"}>
                 <i className={"bx bx-cart fs-4 lh-1 me-1"}></i>
                  Buy now
               </a>
             </div>      
           </div>
-          <div className={"pe-lg-1 ms-auto me-4"} data-bs-theme={"dark"}>
-            <div className={"form-check form-switch mode-switch"} data-bs-toggle={"mode"}>
-              <input type={"checkbox"} className={"form-check-input"} id={"theme-mode"} />
-              <label className={"form-check-label d-none d-sm-block"} htmlFor={"theme-mode"}>Light</label>
-              <label className={"form-check-label d-none d-sm-block"} htmlFor={"theme-mode"}>Dark</label>
-            </div>
+          <div className={"form-check form-switch mode-switch pe-lg-1 ms-auto me-4"} data-bs-toggle={"mode"}>
+            <input type={"checkbox"} className={"form-check-input"} id={"theme-mode"} />
+            <label className={"form-check-label d-none d-sm-block"} htmlFor={"theme-mode"}>Light</label>
+            <label className={"form-check-label d-none d-sm-block"} htmlFor={"theme-mode"}>Dark</label>
           </div>
           <button type={"button"} className={"navbar-toggler"} data-bs-toggle={"offcanvas"} data-bs-target={"#navbarNav"} aria-controls={"navbarNav"} aria-expanded={"false"} aria-label={"Toggle navigation"}>
             <span className={"navbar-toggler-icon"}></span>
@@ -179,172 +177,132 @@ export default function ContactsV1Page(): JSX.Element {
       </header>
 
 
-      {/* Hero */}
-      <section className={"position-relative pt-5"} style={{ "backgroundColor": "#151922" }} data-bs-theme={"dark"}>
+      {/* Page content */}
+      <section className={"container pt-5"}>
+        <div className={"row"}>
 
-        {/* Content */}
-        <div className={"container position-relative zindex-2 pt-5 pb-2 pb-md-0"}>
-
-          {/* Breadcrumb */}
-          <nav className={"pt-lg-4"} aria-label={"breadcrumb"}>
-            <ol className={"breadcrumb mb-0"}>
-              <li className={"breadcrumb-item"}>
-                <a href={"index.html"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
-              </li>
-              <li className={"breadcrumb-item active"} aria-current={"page"}>Contacts v.1</li>
-            </ol>
-          </nav>
-          
-          <div className={"row justify-content-center pt-3 mt-3"}>
-            <div className={"col-xl-6 col-lg-7 col-md-8 col-sm-10 text-center"}>
-              <h1 className={"mb-4"}>Get in Touch</h1>
-              <p className={"text-body fs-lg pb-3 mb-3"}>Have a project in mind? To request a quote contact us directly or fill out the form and let us know how we can help.</p>
-              <div className={"d-flex justify-content-center"}>
-                <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook rounded-circle mx-2"} aria-label={"Facebook"}>
-                  <i className={"bx bxl-facebook"}></i>
-                </a>
-                <a href={"#"} className={"btn btn-icon btn-secondary btn-instagram rounded-circle mx-2"} aria-label={"Instagram"}>
-                  <i className={"bx bxl-instagram"}></i>
-                </a>
-                <a href={"#"} className={"btn btn-icon btn-secondary btn-google rounded-circle mx-2"} aria-label={"Google"}>
-                  <i className={"bx bxl-google"}></i>
-                </a>
-                <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter rounded-circle mx-2"} aria-label={"Twitter"}>
-                  <i className={"bx bxl-twitter"}></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Bottom shape */}
-        <div className={"d-flex position-absolute top-100 start-0 w-100 overflow-hidden mt-n5"} style={{ "color": "#151922" }}>
-          <div className={"position-relative start-50 translate-middle-x flex-shrink-0 mt-n5 mt-md-n3 mt-lg-n1"} style={{ "width": "3788px" }}>
-            <svg xmlns={"http://www.w3.org/2000/svg"} width={3788} height={144} viewBox={"0 0 3788 144"}><path fill={"currentColor"} d={"M0,0h3788.7c-525,90.2-1181.7,143.9-1894.3,143.9S525,90.2,0,0z"}></path></svg>
-          </div>
-        </div>
-      </section>
-
-
-      {/* Email + Phone */}
-      <section className={"container py-5 my-md-2 my-lg-4 my-xl-5"}>
-        <div className={"row justify-content-center pt-5 pb-1 pb-sm-2 pb-md-3"}>
-          <div className={"col-xxl-8 col-xl-9 col-lg-10 pt-sm-2 pt-md-5"}>
-            <div className={"d-sm-flex"}>
-              <div className={"d-flex flex-column w-sm-50 border-0 bg-transparent text-center px-sm-1 px-md-5 pb-3 pb-sm-0 mb-4 mb-sm-0"}>
-                <div className={"card-body p-0"}>
-                  <div className={"d-inline-block bg-secondary text-primary rounded-circle fs-3 lh-1 p-3 mb-3"}>
-                    <i className={"bx bx-envelope"}></i>
-                  </div>
-                  <p className={"pb-2 pb-sm-3 mb-3"}>Please feel free to drop us a line. We will respond as soon as possible.</p>
+  
+          {/* Sidebar (User info + Account menu) */}
+          <aside className={"col-lg-3 col-md-4 border-end pb-5 mt-n5"}>
+            <div className={"position-sticky top-0"}>
+              <div className={"text-center pt-5"}>
+                <div className={"d-table position-relative mx-auto mt-2 mt-lg-4 pt-5 mb-3"}>
+                  <img src={"/assets/img/avatar/18.jpg"} className={"d-block rounded-circle"} width={120} alt={"John Doe"} />
+                  <button type={"button"} className={"btn btn-icon btn-light bg-white btn-sm border rounded-circle shadow-sm position-absolute bottom-0 end-0 mt-4"} data-bs-toggle={"tooltip"} data-bs-placement={"bottom"} title={"Change picture"} aria-label={"Change picture"}>
+                    <i className={"bx bx-refresh"}></i>
+                  </button>
                 </div>
-                <div className={"card-footer border-0 p-0"}>
-                  <a href={"mailto:email@example.com"} className={"btn btn-lg btn-primary"}>Send email</a>
-                </div>
-              </div>
-              <div className={"vr text-border d-none d-sm-inline-block m-4"}></div>
-              <div className={"card w-sm-50 border-0 bg-transparent text-center px-sm-1 px-md-5"}>
-                <div className={"card-body p-0"}>
-                  <div className={"d-inline-block bg-secondary text-primary rounded-circle fs-3 lh-1 p-3 mb-3"}>
-                    <i className={"bx bx-phone-call"}></i>
-                  </div>
-                  <p className={"pb-2 pb-sm-3 mb-3"}>If you need immediate assistance feel free to call us any time.</p>
-                </div>
-                <div className={"card-footer border-0 p-0"}>
-                  <a href={"tel:4065550120"} className={"btn btn-lg btn-primary"}>Call us</a>
+                <h2 className={"h5 mb-1"}>John Doe</h2>
+                <p className={"mb-3 pb-3"}>jonny@email.com</p>
+                <button type={"button"} className={"btn btn-secondary w-100 d-md-none mt-n2 mb-3"} data-bs-toggle={"collapse"} data-bs-target={"#account-menu"}>
+                  <i className={"bx bxs-user-detail fs-xl me-2"}></i>
+                  Account menu
+                  <i className={"bx bx-chevron-down fs-lg ms-1"}></i>
+                </button>
+                <div id={"account-menu"} className={"list-group list-group-flush collapse d-md-block"}>
+                  <a href={"account-details.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-cog fs-xl opacity-60 me-2"}></i>
+                    Accountt Details
+                  </a>
+                  <a href={"account-security.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-lock-alt fs-xl opacity-60 me-2"}></i>
+                    Security
+                  </a>
+                  <a href={"account-notifications.html"} className={"list-group-item list-group-item-action d-flex align-items-center active"}>
+                    <i className={"bx bx-bell fs-xl opacity-60 me-2"}></i>
+                    Notifications
+                  </a>
+                  <a href={"account-messages.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-chat fs-xl opacity-60 me-2"}></i>
+                    Messages
+                  </a>
+                  <a href={"account-saved-items.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-bookmark fs-xl opacity-60 me-2"}></i>
+                    Saved Items
+                  </a>
+                  <a href={"account-collections.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-collection fs-xl opacity-60 me-2"}></i>
+                    My Collections
+                  </a>
+                  <a href={"account-payment.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-credit-card-front fs-xl opacity-60 me-2"}></i>
+                    Payment Details
+                  </a>
+                  <a href={"account-signin.html"} className={"list-group-item list-group-item-action d-flex align-items-center"}>
+                    <i className={"bx bx-log-out fs-xl opacity-60 me-2"}></i>
+                    Sign Out
+                  </a>
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </aside>
 
 
-      {/* FAQ (Accordion) */}
-      <section className={"container"}>
-        <div className={"bg-secondary rounded-3 py-5 px-3 px-sm-4 px-md-0"}>
-          <h2 className={"text-center pt-md-1 pt-lg-3 pt-xl-4 pb-4 mt-xl-1 mb-2"}>Frequently Asked Questions</h2>
-          <div className={"row justify-content-center pb-lg-4 pb-xl-5"}>
-            <div className={"col-xl-8 col-lg-9 col-md-10 pb-md-2"}>
-              <div className={"accordion"} id={"faq"}>
-
-                {/* Item */}
-                <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
-                  <h3 className={"accordion-header"}>
-                    <button className={"accordion-button shadow-none rounded-3"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-1"} aria-expanded={"true"} aria-controls={"q-1"}>What if I don't have any professional background?</button>
-                  </h3>
-                  <div className={"accordion-collapse collapse show"} id={"q-1"} data-bs-parent={"#faq"}>
-                    <div className={"accordion-body fs-sm pt-0"}>
-                      <p>Nunc duis id aenean gravida tincidunt eu, tempor ullamcorper. Viverra aliquam arcu, viverra et, cursus. Aliquet pretium cursus adipiscing gravida et consequat lobortis arcu velit. Nibh pharetra fermentum duis accumsan lectus non. Massa cursus molestie lorem scelerisque pellentesque. Nisi, enim, arcu purus gravida adipiscing euismod montes, duis egestas. Vehicula eu etiam quam tristique tincidunt suspendisse ut consequat.</p>
-                      <p>Ornare senectus fusce dignissim ut. Integer consequat in eu tortor, faucibus et lacinia posuere. Turpis sit viverra lorem suspendisse lacus aliquam auctor vulputate. Quis egestas aliquam nunc purus lacus, elit leo elit facilisi. Dignissim amet adipiscing massa integer.</p>
-                    </div>
-                  </div>
+          {/* Account notifications */}
+          <div className={"col-md-8 offset-lg-1 pb-5 mb-lg-4 pt-md-5 mt-n3 mt-md-0"}>
+            <form className={"ps-md-3 ps-lg-0 mt-md-2 pt-md-4 pb-md-2"}>
+              <div className={"d-flex align-items-center justify-content-between pt-xl-1 mb-3 pb-3"}>
+                <h1 className={"h2 mb-0"}>Notifications</h1>
+                <button type={"button"} className={"btn btn-outline-danger px-3 px-sm-4"}>
+                  <i className={"bx bx-bell-off fs-xl me-sm-1"}></i>
+                  <span className={"d-none d-sm-inline"}>Pause all notifications</span>
+                </button>
+              </div>
+              <div className={"row align-items-end pb-3 mb-2 mb-sm-4"}>
+                <div className={"col-lg-6 col-sm-7"}>
+                  <label htmlFor={"notifications-email"} className={"form-label fs-base"}>Preferred email</label>
+                  <select id={"notifications-email"} className={"form-select form-select-lg"}>
+                    <option value={"jonny@email.com"}>jonny@email.com</option>
+                    <option value={"john_doe@email.com"}>john_doe@email.com</option>
+                  </select>
                 </div>
-
-                {/* Item */}
-                <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
-                  <h3 className={"accordion-header"}>
-                    <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-2"} aria-expanded={"false"} aria-controls={"q-2"}>How is this different from other courses on the market?</button>
-                  </h3>
-                  <div className={"accordion-collapse collapse"} id={"q-2"} data-bs-parent={"#faq"}>
-                    <div className={"accordion-body fs-sm pt-0"}>
-                      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce in facilisis nibh. Vestibulum ac porttitor sapien. Curabitur laoreet malesuada gravida. Phasellus vehicula vestibulum consequat. Curabitur feugiat eget sem vitae laoreet. Fusce porttitor finibus tellus, quis condimentum nibh. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus vehicula malesuada magna at viverra. Fusce non est eget libero convallis fringilla suspendisse.</p>
-                      <p>Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. Dignissim amet adipiscing massa integer.</p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Item */}
-                <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
-                  <h3 className={"accordion-header"}>
-                    <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-3"} aria-expanded={"false"} aria-controls={"q-3"}>How much time does it take to do my homework per week? What if I don't like it?</button>
-                  </h3>
-                  <div className={"accordion-collapse collapse"} id={"q-3"} data-bs-parent={"#faq"}>
-                    <div className={"accordion-body fs-sm pt-0"}>
-                      <p>Suspendisse viverra volutpat eros. Curabitur in scelerisque lacus, quis fringilla sem. Nunc rutrum vel magna et ullamcorper. Sed consectetur augue vitae ligula consectetur, eu dapibus justo molestie. Phasellus sit amet metus magna. Sed tincidunt tempus felis vitae commodo. Etiam lobortis justo in elit pretium, sit amet aliquet tellus euismod. Curabitur in purus sed turpis aliquet pretium. Nunc ut magna tempus, iaculis sem id, vulputate ipsum. Etiam fermentum malesuada quam, in tempus purus pulvinar at. Vestibulum auctor congue pharetra. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nulla facilisi. Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. In hac habitasse platea dictumst. Nullam porta risus vitae lectus pellentesque interdum. Proin ac leo fermentum, volutpat odio ut, lacinia erat. Suspendisse potenti. Praesent vitae faucibus lectus. Sed tincidunt at ex id maximus. Morbi tristique ullamcorper velit, non cursus libero eleifend quis. Aliquam aliquam odio dui.</p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Item */}
-                <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
-                  <h3 className={"accordion-header"}>
-                    <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-4"} aria-expanded={"false"} aria-controls={"q-4"}>Is there any kind of certificate of completion?</button>
-                  </h3>
-                  <div className={"accordion-collapse collapse"} id={"q-4"} data-bs-parent={"#faq"}>
-                    <div className={"accordion-body fs-sm pt-0"}>
-                      <p>Nunc duis id aenean gravida tincidunt eu, tempor ullamcorper. Viverra aliquam arcu, viverra et, cursus. Aliquet pretium cursus adipiscing gravida et consequat lobortis arcu velit. Nibh pharetra fermentum duis accumsan lectus non. Massa cursus molestie lorem scelerisque pellentesque. Nisi, enim, arcu purus gravida adipiscing euismod montes, duis egestas. Vehicula eu etiam quam tristique tincidunt suspendisse ut consequat.</p>
-                      <p>Ornare senectus fusce dignissim ut. Integer consequat in eu tortor, faucibus et lacinia posuere. Turpis sit viverra lorem suspendisse lacus aliquam auctor vulputate. Quis egestas aliquam nunc purus lacus, elit leo elit facilisi. Dignissim amet adipiscing massa integer.</p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Item */}
-                <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
-                  <h3 className={"accordion-header"}>
-                    <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-5"} aria-expanded={"false"} aria-controls={"q-5"}>YouTube is full of free tutorials, videos and courses. Why should I take any courses here?</button>
-                  </h3>
-                  <div className={"accordion-collapse collapse"} id={"q-5"} data-bs-parent={"#faq"}>
-                    <div className={"accordion-body fs-sm pt-0"}>
-                      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce in facilisis nibh. Vestibulum ac porttitor sapien. Curabitur laoreet malesuada gravida. Phasellus vehicula vestibulum consequat. Curabitur feugiat eget sem vitae laoreet. Fusce porttitor finibus tellus, quis condimentum nibh. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus vehicula malesuada magna at viverra. Fusce non est eget libero convallis fringilla suspendisse.</p>
-                      <p>Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. Dignissim amet adipiscing massa integer.</p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Item */}
-                <div className={"accordion-item border-0 rounded-3 shadow-sm"}>
-                  <h3 className={"accordion-header"}>
-                    <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-6"} aria-expanded={"false"} aria-controls={"q-6"}>What happens if I forget or lose my password?</button>
-                  </h3>
-                  <div className={"accordion-collapse collapse"} id={"q-6"} data-bs-parent={"#faq"}>
-                    <div className={"accordion-body fs-sm pt-0"}>
-                      <p>Suspendisse viverra volutpat eros. Curabitur in scelerisque lacus, quis fringilla sem. Nunc rutrum vel magna et ullamcorper. Sed consectetur augue vitae ligula consectetur, eu dapibus justo molestie. Phasellus sit amet metus magna. Sed tincidunt tempus felis vitae commodo. Etiam lobortis justo in elit pretium, sit amet aliquet tellus euismod. Curabitur in purus sed turpis aliquet pretium. Nunc ut magna tempus, iaculis sem id, vulputate ipsum. Etiam fermentum malesuada quam, in tempus purus pulvinar at. Vestibulum auctor congue pharetra. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nulla facilisi. Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. In hac habitasse platea dictumst. Nullam porta risus vitae lectus pellentesque interdum. Proin ac leo fermentum, volutpat odio ut, lacinia erat. Suspendisse potenti. Praesent vitae faucibus lectus. Sed tincidunt at ex id maximus. Morbi tristique ullamcorper velit, non cursus libero eleifend quis. Aliquam aliquam odio dui.</p>
-                    </div>
-                  </div>
+                <div className={"col-lg-6 col-sm-5"}>
+                  <button type={"button"} className={"btn btn-link btn-lg px-0"}>
+                    <i className={"bx bx-plus fs-xl me-2"}></i>
+                    Add new email
+                  </button>
                 </div>
               </div>
-            </div>
+              <div className={"form-check form-switch form-switch-success d-flex mb-4"}>
+                <input type={"checkbox"} id={"activity"} className={"form-check-input flex-shrink-0"} defaultChecked />
+                <label htmlFor={"activity"} className={"form-check-label ps-3"}>
+                  <span className={"h6 d-block mb-2"}>Activity updates</span>
+                  <span className={"fs-sm text-muted"}>Nec, posuere non felis duis massa vitae aliquet interdum scelerisque. Neque ullamcorper.</span>
+                </label>
+              </div>
+              <div className={"form-check form-switch form-switch-success d-flex mb-4"}>
+                <input type={"checkbox"} id={"letters"} className={"form-check-input flex-shrink-0"} />
+                <label htmlFor={"letters"} className={"form-check-label ps-3"}>
+                  <span className={"h6 d-block mb-2"}>Info letters from our partners</span>
+                  <span className={"fs-sm text-muted"}>Tortor massa porttitor enim tristique neque fermentum sed.</span>
+                </label>
+              </div>
+              <div className={"form-check form-switch form-switch-success d-flex mb-4"}>
+                <input type={"checkbox"} id={"account"} className={"form-check-input flex-shrink-0"} defaultChecked />
+                <label htmlFor={"account"} className={"form-check-label ps-3"}>
+                  <span className={"h6 d-block mb-2"}>Account activity</span>
+                  <span className={"fs-sm text-muted"}>Maecenas aenean porta sit integer a duis commodo massa pulvinar.</span>
+                </label>
+              </div>
+              <div className={"form-check form-switch form-switch-success d-flex mb-4"}>
+                <input type={"checkbox"} id={"promoions"} className={"form-check-input flex-shrink-0"} />
+                <label htmlFor={"promoions"} className={"form-check-label ps-3"}>
+                  <span className={"h6 d-block mb-2"}>Promotions, recommendations & helpful resources</span>
+                  <span className={"fs-sm text-muted"}>Aliquam sagittis fames pharetra placerat tempus. Volutpat orci neque elit malesuada mauris neque, tempus.</span>
+                </label>
+              </div>
+              <div className={"form-check form-switch form-switch-success d-flex mb-4"}>
+                <input type={"checkbox"} id={"summary"} className={"form-check-input flex-shrink-0"} />
+                <label htmlFor={"summary"} className={"form-check-label ps-3"}>
+                  <span className={"h6 d-block mb-2"}>Daily summary emails</span>
+                  <span className={"fs-sm text-muted"}>Condimentum nunc, massa, nibh maecenas bibendum morbi neque.</span>
+                </label>
+              </div>
+              <div className={"d-flex pt-3 mb-3"}>
+                <button type={"reset"} className={"btn btn-secondary me-3"}>Restore</button>
+                <button type={"submit"} className={"btn btn-primary"}>Save changes</button>
+              </div>
+            </form>
           </div>
         </div>
       </section>
@@ -352,7 +310,7 @@ export default function ContactsV1Page(): JSX.Element {
 
 
     {/* Footer */}
-    <footer className={"footer pt-5 pb-4 pb-lg-5"}>
+    <footer className={"footer bg-dark border-top border-light pt-5 pb-4 pb-lg-5"} data-bs-theme={"dark"}>
       <div className={"container pt-lg-4"}>
         <div className={"row pb-5"}>
           <div className={"col-lg-4 col-md-6"}>
@@ -360,7 +318,7 @@ export default function ContactsV1Page(): JSX.Element {
               <img src={"/assets/img/logo.svg"} width={47} alt={"Silicon"} />
               Silicon
             </div>
-            <p className={"fs-sm pb-lg-3 mb-4"}>Proin ipsum pharetra, senectus eget scelerisque varius pretium platea velit. Lacus, eget eu vitae nullam proin turpis etiam mi sit. Non feugiat feugiat egestas nulla nec. Arcu tempus, eget elementum dolor ullamcorper sodales ultrices eros.</p>
+            <p className={"fs-sm text-light opacity-70 pb-lg-3 mb-4"}>Proin ipsum pharetra, senectus eget scelerisque varius pretium platea velit. Lacus, eget eu vitae nullam proin turpis etiam mi sit. Non feugiat feugiat egestas nulla nec. Arcu tempus, eget elementum dolor ullamcorper sodales ultrices eros.</p>
             <form className={"needs-validation"} noValidate>
               <label htmlFor={"subscr-email"} className={"form-label"}>Subscribe to our newsletter</label>
               <div className={"input-group"}>
@@ -380,10 +338,10 @@ export default function ContactsV1Page(): JSX.Element {
                 <div id={"useful-links"} className={"collapse d-lg-block"} data-bs-parent={"#footer-links"}>
                   <ul className={"nav flex-column pb-lg-1 mb-lg-3"}>
                     <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Home</a></li>
-                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Features</a></li>
-                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Integrations</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>About</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Services</a></li>
                     <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Our Clients</a></li>
-                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Blog</a></li>
+                    <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>News</a></li>
                   </ul>
                   <ul className={"nav flex-column mb-2 mb-lg-0"}>
                     <li className={"nav-item"}><a href={"#"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Terms & Conditions</a></li>
@@ -412,7 +370,7 @@ export default function ContactsV1Page(): JSX.Element {
           </div>
         </div>
         <p className={"nav d-block fs-xs text-center text-md-start pb-2 pb-lg-0 mb-0"}>
-          © All rights reserved. Made by 
+          <span className={"text-light opacity-50"}>© All rights reserved. Made by </span>
           <a className={"nav-link d-inline-block p-0"} href={"https://createx.studio/"} target={"_blank"} rel={"noopener"}>Createx Studio</a>
         </p>
       </div>
@@ -425,7 +383,7 @@ export default function ContactsV1Page(): JSX.Element {
       <i className={"btn-scroll-top-icon bx bx-chevron-up"}></i>
     </a>
 
-    
+
     {/* Main Theme Script */}
     
   

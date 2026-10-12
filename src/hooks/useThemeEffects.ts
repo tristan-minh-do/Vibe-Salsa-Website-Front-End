@@ -182,6 +182,12 @@ export function useThemeEffects(rootRef: RefObject<HTMLElement | null>) {
         ...userOptions,
         ...pagerOptions,
       })
+      const parentModal = el.closest('.modal')
+      if (parentModal) {
+        const onShown = () => swiper.update()
+        parentModal.addEventListener('shown.bs.modal', onShown)
+        cleanups.push(() => parentModal.removeEventListener('shown.bs.modal', onShown))
+      }
       if (userOptions.tabs) {
         swiper.on('activeIndexChange', (instance: Swiper) => {
           const targetTab = document.querySelector(

@@ -2,3 +2,21 @@
 // user.scss
 // Use this to write your custom SCSS
 //
+
+@import url($path-to-inter-font);
+
+@font-face {
+  font-family: "Mumford";
+  src: url("/assets/fonts/Mumford.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-mumford {
+  font-family: "Mumford", sans-serif;
+}
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
