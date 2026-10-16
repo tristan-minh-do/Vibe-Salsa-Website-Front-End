@@ -1,5 +1,5 @@
 import { useRef, type CSSProperties, type JSX } from 'react'
-import { DarkFooter, DarkFooterV2, DarkNavbar, HomeFooter } from '../components/index'
+import { DarkNavbar, HomeFooter } from '../components/index'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
 /** Converted from src/pages/about-v3.html. Original HTML was not modified. */
@@ -14,7 +14,7 @@ export default function AboutPage(): JSX.Element {
       {/* Page loading spinner */}
 
 
-      <DarkNavbar />
+      <DarkNavbar type="absolute" />
       {/* Page wrapper for sticky footer */}
       {/* Wraps everything except footer to push footer to the bottom of the page if there is little content */}
       <main className={"page-wrapper"}>

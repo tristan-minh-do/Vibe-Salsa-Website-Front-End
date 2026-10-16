@@ -1,40 +1,56 @@
 import type { JSX } from 'react'
 
 /** Dark variant of HomeNavbar for pages with dark heroes. */
-export default function DarkFooter(): JSX.Element {
+export default function DarkFooterV2(): JSX.Element {
   return (
-    <footer className={"footer py-5"}>
-      <div className={"container text-center pt-2 pt-sm-3"}>
-        <div className={"navbar-brand font-mumford d-inline-block text-dark p-0 me-0 mb-4 pb-md-2"}>
-          <img src={"/assets/img/logo.svg"} width={47} alt={"Vibe Salsa"} />
-          Vibe Salsa
+    <footer className={"footer bg-dark pt-5 pb-4 pb-lg-5"} style={{ "marginTop": "-150px" }} data-bs-theme={"dark"}>
+      <div style={{ "height": "158px" }}></div>
+      <div className={"container pt-lg-4"}>
+        <div className={"row pb-5"}>
+          <div className={"col-lg-4 col-md-6"}>
+            <div className={"navbar-brand text-dark p-0 me-0 mb-3 mb-lg-4 font-mumford"}>
+              <img src={"/assets/img/logo.svg"} width={47} alt={"Vibe Salsa"} />
+              Vibe Salsa
+            </div>
+            <p className={"fs-sm text-light opacity-70 pb-lg-3 mb-4"}>Ottawa’s home for salsa and bachata instruction, partner connection, and nights filled with rhythm, movement, and memorable dances.</p>
+          </div>
+          <div className={"col-xl-6 col-lg-7 col-md-5 offset-xl-2 offset-md-1 pt-4 pt-md-1 pt-lg-0"}>
+            <div id={"footer-links"} className={"row"}>
+              <div className={"col-lg-4"}>
+                <h6 className={"mb-2"}>
+                  <a href={"#useful-links"} className={"d-block text-dark dropdown-toggle d-lg-none py-2"} data-bs-toggle={"collapse"}>Useful Links</a>
+                </h6>
+                <div id={"useful-links"} className={"collapse d-lg-block"} data-bs-parent={"#footer-links"}>
+                  <ul className={"nav flex-column pb-lg-1 mb-lg-3"}>
+                    <li className={"nav-item"}><a href={"/"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Home</a></li>
+                    <li className={"nav-item"}><a href={"/about"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>About</a></li>
+                    <li className={"nav-item"}><a href={"/services"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Services</a></li>
+                    <li className={"nav-item"}><a href={"/prices"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Prices</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div className={"col-xl-4 col-lg-3"}>
+                <h6 className={"mb-2"}>
+                  <a href={"#social-links"} className={"d-block text-dark dropdown-toggle d-lg-none py-2"} data-bs-toggle={"collapse"}>Socials</a>
+                </h6>
+                <div id={"social-links"} className={"collapse d-lg-block"} data-bs-parent={"#footer-links"}>
+                  <ul className={"nav flex-column mb-2 mb-lg-0"}>
+                    <li className={"nav-item"}><a target={"_blank"} href={"https://www.facebook.com/vibeSalsa"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Facebook</a></li>
+                    <li className={"nav-item"}><a target={"_blank"} href={"https://www.instagram.com/vibesalsa/"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Instagram</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div className={"col-xl-4 col-lg-5 pt-2 pt-lg-0"}>
+                <h6 className={"mb-2"}>Contact Us</h6>
+                <a href={"mailto:vibesalsa@gmail.com"} className={"fw-medium"}>vibesalsa@gmail.com</a>
+              </div>
+            </div>
+          </div>
         </div>
-        <ul className={"nav align-items-center justify-content-center mb-4 pb-1 pb-md-3"}>
-          <li className={"nav-item mx-lg-1 px-md-2"}>
-            <a href={"/"} className={"nav-link"}>Home</a>
-          </li>
-          <li className={"nav-item mx-lg-1 px-md-2"}>
-            <a href={"/services"} className={"nav-link"}>Services</a>
-          </li>
-          <li className={"nav-item mx-lg-1 px-md-2"}>
-            <a href={"/packages"} className={"nav-link"}>Packages</a>
-          </li>
-          <li className={"nav-item mx-lg-1 px-md-2"}>
-            <a href={"/prices"} className={"nav-link"}>Prices</a>
-          </li>
-        </ul>
-        <div className={"d-inline-block mt-n3 ms-n3 pb-2 pb-md-3 mb-4 mb-lg-5"}>
-          <a href={"https://www.facebook.com/vibeSalsa"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook mt-3 ms-3"} aria-label={"Facebook"}>
-            <i className={"bx bxl-facebook-square"}></i>
-          </a>
-          <a href={"https://www.instagram.com/vibesalsa"} target="_blank" className={"btn btn-icon btn-secondary btn-instagram mt-3 ms-3"} aria-label={"Instagram"}>
-            <i className={"bx bxl-instagram"}></i>
-          </a>
-          <a href={"https://www.youtube.com"} className={"btn btn-icon btn-secondary btn-youtube mt-3 ms-3"} aria-label={"YouTube"}>
-            <i className={"bx bxl-youtube"}></i>
-          </a>
-        </div>
-        <p className={"mb-0 mx-auto fs-sm text-muted"} style={{ "maxWidth": "53.5rem" }}>© All rights reserved. Made by <a className={"nav-link d-inline-block p-0"} href={"#"} rel={"noopener"}>DesigNet.Work</a></p>
+        <p className={"nav d-block fs-xs text-center text-md-start pb-2 pb-lg-0 mb-0"}>
+          <span className={"text-light opacity-50"}>© All rights reserved. Made by </span>
+          <a className={"nav-link d-inline-block p-0"} href={"https://www.phase1ottawa.com"} target={"_blank"} rel={"noopener"}>DesigNet.Work</a>
+        </p>
       </div>
     </footer>
   )

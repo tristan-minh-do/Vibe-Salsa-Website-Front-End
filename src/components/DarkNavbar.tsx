@@ -1,9 +1,13 @@
 import type { CSSProperties, JSX } from 'react'
 
+type DarkNavbarProps = {
+  type: string;
+}; 
+
 /** Dark variant of HomeNavbar for pages with dark heroes. */
-export default function DarkNavbar(): JSX.Element {
+export default function DarkNavbar(props: DarkNavbarProps): JSX.Element {
   return (
-    <header className={"header navbar navbar-expand-lg navbar-dark position-absolute navbar-sticky"}>
+    <header className={"header navbar navbar-expand-lg navbar-dark bg-dark navbar-sticky " + (props.type === "relative" ? "position-relative" : "position-absolute")}>
       <div className={"container px-3"}>
         <a href={"/"} className={"navbar-brand pe-3 font-mumford"}>
           <img src={"/assets/img/logo.svg"} width={47} alt={"Vibe Salsa"} />
@@ -31,9 +35,8 @@ export default function DarkNavbar(): JSX.Element {
                       <h6 className={"text-light px-3 mb-2"}>Services</h6>
                       <ul className={"list-unstyled mb-3"}>
                         <li><a href={"/services#classes"} className={"dropdown-item py-1"}>Classes & Socials</a></li>
-                        <li><a href={"/services#social"} className={"dropdown-item py-1"}>Social Dances</a></li>
+                        <li><a href={"/services#social"} className={"dropdown-item py-1"}>Private Lessons</a></li>
                         <li><a href={"/events"} className={"dropdown-item py-1"}>Special Events</a></li>
-                        <li><a href={"/services#giveaways"} className={"dropdown-item py-1"}>Prize Giveaways</a></li>
                       </ul>
                     </div>
                     <div className={"mega-dropdown-column"}>
@@ -42,8 +45,12 @@ export default function DarkNavbar(): JSX.Element {
                         <li><a href={"/packages#dropins"} className={"dropdown-item py-1"}>Drop-Ins</a></li>
                         <li><a href={"/packages#flex"} className={"dropdown-item py-1"}>Flex Passes</a></li>
                         <li><a href={"/packages#sessions"} className={"dropdown-item py-1"}>Session Passes</a></li>
-                        <li><a href={"/packages#privates"} className={"dropdown-item py-1"}>Private Classes</a></li>
                         <li><a href={"/packages#academy"} className={"dropdown-item py-1"}>Vibe Academy</a></li>
+                      </ul>
+                      <h6 className={"text-light px-3 mb-2"}>Shop</h6>
+                      <ul className={"list-unstyled mb-3"}>
+                        <li><a href={"/shop"} className={"dropdown-item py-1"}>Browse</a></li>
+                        <li><a href={"/shop"} className={"dropdown-item py-1"}>Cart</a></li>
                       </ul>
                     </div>
                   </div>
@@ -85,7 +92,7 @@ export default function DarkNavbar(): JSX.Element {
           <div className={"offcanvas-header border-top border-light"}>
             <a href={"/login"} className={"btn btn-primary w-100"} target={"_blank"} rel={"noopener"}>
               <i className={"bx bx-user fs-4 lh-1 me-1"}></i>
-              Login
+              Cart
             </a>
           </div>
         </div>
@@ -101,7 +108,7 @@ export default function DarkNavbar(): JSX.Element {
         </button>
         <a href={"/login"} className={"btn btn-primary btn-sm fs-sm rounded d-none d-lg-inline-flex"} target={"_blank"} rel={"noopener"}>
           <i className={"bx bx-user fs-5 lh-1 me-1"}></i>
-          Login
+          Cart
         </a>
       </div>
     </header>

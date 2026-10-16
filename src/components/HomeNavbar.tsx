@@ -47,7 +47,11 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
                         <li><a href={"/packages#flex"} className={"dropdown-item py-1"}>Flex Passes</a></li>
                         <li><a href={"/packages#sessions"} className={"dropdown-item py-1"}>Session Passes</a></li>
                         <li><a href={"/packages#academy"} className={"dropdown-item py-1"}>Vibe Academy</a></li>
-                        <li><a href={"/prices"} className={"dropdown-item py-1"}>Prices</a></li>
+                      </ul>
+                      <h6 className={"px-3 mb-2"}>Shop</h6>
+                      <ul className={"list-unstyled mb-3"}>
+                        <li><a href={"/shop"} className={"dropdown-item py-1"}>Browse</a></li>
+                        <li><a href={"/shop"} className={"dropdown-item py-1"}>Cart</a></li>
                       </ul>
                     </div>
                   </div>
@@ -89,7 +93,7 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
           <div className={"offcanvas-header border-top"}>
             <a href={"/login"} className={"btn btn-primary w-100"} target={"_blank"} rel={"noopener"}>
               <i className={"bx bx-user fs-4 lh-1 me-1"}></i>
-              Login
+              Cart
             </a>
           </div>
         </div>
@@ -103,7 +107,7 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
         </button>
         <a href={"/login"} className={"btn btn-primary btn-sm fs-sm rounded d-none d-lg-inline-flex"} target={"_blank"} rel={"noopener"}>
           <i className={"bx bx-user fs-5 lh-1 me-1"}></i>
-          Login
+          Cart
         </a>
       </div>
     </header>

@@ -1,6 +1,6 @@
 import { useRef, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
-import { HomeNavbar, DarkFooterV2 } from '../components/index.ts'
+import { DarkNavbar, HomeFooter } from '../components/index.ts'
 
 /** Converted from src/pages/services-v1.html. Original HTML was not modified. */
 export default function PackagesPage(): JSX.Element {
@@ -12,184 +12,396 @@ export default function PackagesPage(): JSX.Element {
 
 
       {/* Page loading spinner */}
-
+      <DarkNavbar type="relative" />
 
 
       {/* Page wrapper for sticky footer */}
       {/* Wraps everything except footer to push footer to the bottom of the page if there is little content */}
       <main className={"page-wrapper position-relative zindex-2"}>
-        <HomeNavbar type="absolute" />
-
-        <div className={"bg-secondary pt-5"}>
-
-          {/* Breadcrumb */}
-          <nav className={"container mt-2 pt-5 pb-4 mb-lg-2"} aria-label={"breadcrumb"}>
-            <ol className={"breadcrumb pt-lg-3 mb-0"}>
-              <li className={"breadcrumb-item"}>
-                <a href={"/"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
-              </li>
-              <li className={"breadcrumb-item active"} aria-current={"page"}>Packages</li>
-            </ol>
-          </nav>
 
 
-          {/* Page title + Services grid */}
-          <section className={"container"}>
-            <h1 className={"pb-4"}>Classes We Offer</h1>
-            <div className={"row row-cols-1 row-cols-md-2"}>
+        {/* Hero */}
+        <section className={"bg-dark py-4"} data-bs-theme={"dark"}>
+          <div className={"container pb-2 py-lg-3"}>
 
-              {/* Item */}
-              <div className={"col py-4 my-2 my-sm-3"}>
-                <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 me-xl-2"} data-bs-toggle={"modal"} data-bs-target="#salsaBachataModal">
-                  <div className={"card-body pt-3"}>
-                    <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                      <img src={"/assets/img/services/icons/cms.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
-                    </div>
-                    <h2 className={"h4 d-inline-flex align-items-center"}>
-                      Salsa & Bachata Classes (+ Social)
-                      <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
-                    </h2>
-                    <p className={"fs-sm text-body mb-0"}>Nisi, dis sed cursus eget pellentesque mattis. Odio eu proin aliquam a. Semper bibendum tellus non tellus, facilisi dignissim in quam massa. Aliquam, feugiat ut cum tellus, sit. Quis consectetur gravida ac ac lectus cursus egestas.</p>
-                  </div>
-                </button>
-              </div>
+            {/* Breadcrumb */}
+            <nav className={"pb-4 mb-lg-3"} aria-label={"breadcrumb"}>
+              <ol className={"breadcrumb justify-content-center justify-content-lg-start mb-0"}>
+                <li className={"breadcrumb-item"}>
+                  <a href={"index.html"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
+                </li>
+                <li className={"breadcrumb-item active"} aria-current={"page"}>Pricing</li>
+              </ol>
+            </nav>
+          </div>
+          <div style={{ "height": "300px" }}></div>
+        </section>
 
-              {/* Item */}
-              <div className={"col py-4 my-2 my-sm-3"}>
-                <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#salsaModal">
-                  <div className={"card-body pt-3"}>
-                    <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                      <img src={"/assets/img/services/icons/rocket.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
-                    </div>
-                    <h2 className={"h4 d-inline-flex align-items-center"}>
-                      Salsa Class Only(+ Social)
-                      <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
-                    </h2>
-                    <p className={"fs-sm text-body mb-0"}>Id eget blandit sapien cras massa lectus lorem placerat. Quam dolor commodo fermentum bibendum dictumst. Risus pretium eget at viverra eget. Sit neque adipiscing malesuada blandit justo, quam.</p>
-                  </div>
-                </button>
-              </div>
-
-              {/* Item */}
-              <div className={"col py-4 my-2 my-sm-3"}>
-                <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#bachataModal">
-                  <div className={"card-body pt-3"}>
-                    <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                      <img src={"/assets/img/services/icons/mobile-app.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
-                    </div>
-                    <h2 className={"h4 d-inline-flex align-items-center"}>
-                      Bachata Class Only (+ Social)
-                      <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
-                    </h2>
-                    <p className={"fs-sm text-body mb-0"}>Nunc, justo, diam orci, dictum purus convallis risus. Suscipit hendrerit at egestas id id blandit interdum est. Integer fames placerat turpis pretium quis hac leo lacus. Orci, dictum nunc mus quis semper eu bibendum enim, morbi.</p>
-                  </div>
-                </button>
-              </div>
-
-              {/* Item */}
-              <div className={"col py-4 my-2 my-sm-3"}>
-                <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#socialModal">
-                  <div className={"card-body pt-3"}>
-                    <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                      <img src={"/assets/img/services/icons/analytics.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
-                    </div>
-                    <h2 className={"h4 d-inline-flex align-items-center"}>
-                      Social Only
-                      <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
-                    </h2>
-                    <p className={"fs-sm text-body mb-0"}>Gravida eget euismod tempus diam dignissim quam. Dignissim magnis blandit faucibus convallis augue nisl, etiam. Feugiat ut molestie non arcu senectus sed. Diam pellentesque sit mattis nec amet varius nunc a sed.</p>
-                  </div>
-                </button>
+        {/* Pricing plans */}
+        <section className={"container position-relative zindex-2"} style={{ "marginTop": "-350px" }}>
+          <div className={"price-switch-wrapper"}>
+            <div className={"pb-2 pb-lg-3"} data-bs-theme={"dark"}>
+              <div className={"form-check form-switch price-switch justify-content-center mt-2 mb-4"} data-bs-toggle={"price"}>
+                <input type={"checkbox"} className={"form-check-input"} id={"pricing"} />
+                <label className={"form-check-label"} htmlFor={"pricing"}>Drop-In Prices</label>
+                <label className={"form-check-label d-flex align-items-start"} htmlFor={"pricing"}>Session Passes</label>
               </div>
             </div>
-          </section>
-        </div>
+            <div className={"table-responsive-lg"}>
+              <div className={"d-flex align-items-center pb-4"}>
 
-        {/* Contact form */}
-        <section className={"container"}>
-          <div className={"bg-secondary rounded-3 py-5 px-3 px-sm-4 px-lg-0"}>
-            <div className={"row align-items-center pt-1 pb-2 py-lg-4"}>
-              <div className={"col-xl-4 col-lg-5 col-md-6 offset-lg-1 mb-4 pb-3 mb-md-0 pb-md-0"}>
-                <h2 className={"h1 mb-lg-4"}>Get in Touch</h2>
-                <p className={"pb-2 pb-md-4 pb-lg-5"}>Have a project in mind? To request a quote contact us directly or fill out the form and let us know how we can help.</p>
-                <h3 className={"mb-lg-4"}>Contact Info</h3>
-                <ul className={"list-unstyled pb-3 pb-md-4 pb-lg-5 mb-2"}>
-                  <li className={"mb-2"}>
-                    <a href={"tel:4065550120"} className={"nav-link d-flex align-items-center p-0"}>
-                      <i className={"bx bx-phone-call fs-xl text-primary me-2"}></i>
-                      (406) 555‑0120
-                    </a>
-                  </li>
-                  <li className={"mb-2"}>
-                    <a href={"mailto:example@email.com"} className={"nav-link d-flex align-items-center p-0"}>
-                      <i className={"bx bx-envelope fs-xl text-primary me-2"}></i>
-                      example@email.com
-                    </a>
-                  </li>
-                  <li className={"mb-2"}>
-                    <a href={"#"} className={"nav-link d-flex align-items-center p-0"}>
-                      <i className={"bx bx-map fs-xl text-primary me-2"}></i>
-                      2464 Royal Ln. Mesa,New Jersey 45463
-                    </a>
-                  </li>
-                </ul>
-                <div className={"d-flex"}>
-                  <a href={"#"} className={"btn btn-icon btn-outline-secondary btn-facebook me-3"} aria-label={"Facebook"}>
-                    <i className={"bx bxl-facebook"}></i>
-                  </a>
-                  <a href={"#"} className={"btn btn-icon btn-outline-secondary btn-twitter me-3"} aria-label={"Twitter"}>
-                    <i className={"bx bxl-twitter"}></i>
-                  </a>
-                  <a href={"#"} className={"btn btn-icon btn-outline-secondary btn-linkedin me-3"} aria-label={"LinkedIn"}>
-                    <i className={"bx bxl-linkedin"}></i>
-                  </a>
-                  <a href={"#"} className={"btn btn-icon btn-outline-secondary btn-instagram"} aria-label={"Instagram"}>
-                    <i className={"bx bxl-instagram"}></i>
-                  </a>
+                {/* Pricing plan */}
+                <div className={"border rounded-3 rounded-end-0 shadow-sm me-n1"} style={{ "width": "32%", "minWidth": "16rem" }}>
+                  <div className={"card bg-light h-100 border-0 border-end rounded-end-0 py-3 py-sm-4 py-lg-5"}>
+                    <div className={"card-body text-center"}>
+                      <h3 className={"mb-2"}>Salsa or Bachata Class</h3>
+                      <div className={"fs-lg pb-4 mb-3"}>One class and social</div>
+                      <div className={"display-5 text-dark mb-1"} data-monthly-price={""}>$18</div>
+                      <div className={"d-none display-5 text-dark mb-1"} data-annual-price={""}>$9</div>
+                      <div className={"text-muted mb-5"}>per entry (after division)</div>
+                    </div>
+                    <div className={"card-footer border-0 text-center pt-0 pb-4"}>
+                      <a href={"#"} className={"btn btn-outline-primary btn-lg"}>Select class</a>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div className={"col-lg-5 col-md-6 offset-xl-1"}>
-                <div className={"card border-0 shadow-sm p-sm-2"}>
-                  <form className={"card-body needs-validation"} noValidate>
-                    <div className={"mb-4"}>
-                      <label htmlFor={"service"} className={"form-label fs-base"}>Service</label>
-                      <select id={"service"} className={"form-select form-select-lg"} required>
-                        <option value={""} defaultChecked disabled>Choose the service you are interested in</option>
-                        <option value={"Custom Software Development"}>Custom Software Development</option>
-                        <option value={"Software Integration"}>Software Integration</option>
-                        <option value={"Mobile App Development"}>Mobile App Development</option>
-                        <option value={"Business Analytics"}>Business Analytics</option>
-                        <option value={"Software Testing"}>Software Testing</option>
-                        <option value={"Project Management"}>Project Management</option>
-                      </select>
-                      <div className={"invalid-feedback"}>Please choose the service!</div>
+
+                {/* Featurd pricing plan */}
+                <div className={"bg-primary position-relative rounded-3 shadow-primary shadow-dark-mode-none zindex-2 p-4"} style={{ "width": "36%", "minWidth": "18rem" }}>
+                  <div className={"card bg-transparent border-light py-3 py-sm-4 py-lg-5"}>
+                    <div className={"card-body text-light text-center"}>
+                      <h3 className={"text-light mb-2"}>Combo (Salsa & Bachata) Class</h3>
+                      <div className={"fs-lg opacity-70 pb-4 mb-3"}>Two classes and social</div>
+                      <div className={"display-5 mb-1"} data-monthly-price={""}>$22</div>
+                      <div className={"d-none display-5 mb-1"} data-annual-price={""}>$6</div>
+                      <div className={"opacity-50 mb-5"}>per entry (after division)</div>
                     </div>
-                    <div className={"mb-4"}>
-                      <label htmlFor={"name"} className={"form-label fs-base"}>Full name</label>
-                      <input type={"text"} id={"name"} className={"form-control form-control-lg"} required />
-                      <div className={"invalid-feedback"}>Please enter your name!</div>
+                    <div className={"card-footer border-0 text-center pt-0 pb-4"}>
+                      <a href={"#"} className={"btn btn-light btn-lg shadow-secondary"}>Add to cart</a>
                     </div>
-                    <div className={"mb-4"}>
-                      <label htmlFor={"email"} className={"form-label fs-base"}>Email address</label>
-                      <input type={"email"} id={"email"} className={"form-control form-control-lg"} required />
-                      <div className={"invalid-feedback"}>Please provide a valid email address!</div>
+                  </div>
+                </div>
+
+                {/* Pricing plan */}
+                <div className={"border rounded-3 rounded-start-0 shadow-sm"} style={{ "width": "32%", "minWidth": "16rem" }}>
+                  <div className={"card bg-light h-100 border-0 rounded-start-0 py-3 py-sm-4 py-lg-5"}>
+                    <div className={"card-body text-center"}>
+                      <h3 className={"mb-2"}>Social Dance Party</h3>
+                      <div className={"fs-lg pb-4 mb-3"}>Access to social only</div>
+                      <div className={"display-5 text-dark mb-1"} data-monthly-price={""}>$10</div>
+                      <div className={"d-none display-5 text-dark mb-1"} data-annual-price={""}>$5</div>
+                      <div className={"text-muted mb-5"}>per entry (after division)</div>
                     </div>
-                    <div className={"mb-4 pb-2"}>
-                      <label htmlFor={"message"} className={"form-label fs-base"}>Email address</label>
-                      <textarea id={"message"} className={"form-control form-control-lg"} rows={3} placeholder={"Tell us about your project"} required></textarea>
-                      <div className={"invalid-feedback"}>Please enter you message!</div>
+                    <div className={"card-footer border-0 text-center pt-0 pb-4"}>
+                      <a href={"#"} className={"btn btn-outline-primary btn-lg"}>Select pass</a>
                     </div>
-                    <button type={"submit"} className={"btn btn-primary shadow-primary btn-lg"}>Send request</button>
-                  </form>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </section>
+
+        {/* Page title + Services grid */}
+        <section className={"container"}>
+          <h1 className={"pb-4"}>Classes We Offer</h1>
+          <div className={"row row-cols-1 row-cols-md-2"}>
+
+            {/* Item */}
+            <div className={"col py-4 my-2 my-sm-3"}>
+              <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 me-xl-2"} data-bs-toggle={"modal"} data-bs-target="#salsaBachataModal">
+                <div className={"card-body pt-3"}>
+                  <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
+                    <img src={"/assets/img/services/icons/cms.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                  </div>
+                  <h2 className={"h4 d-inline-flex align-items-center"}>
+                    Salsa & Bachata Classes (+ Social)
+                    <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
+                  </h2>
+                  <p className={"fs-sm text-body mb-0"}>Nisi, dis sed cursus eget pellentesque mattis. Odio eu proin aliquam a. Semper bibendum tellus non tellus, facilisi dignissim in quam massa. Aliquam, feugiat ut cum tellus, sit. Quis consectetur gravida ac ac lectus cursus egestas.</p>
+                </div>
+              </button>
+            </div>
+
+            {/* Item */}
+            <div className={"col py-4 my-2 my-sm-3"}>
+              <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#salsaModal">
+                <div className={"card-body pt-3"}>
+                  <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
+                    <img src={"/assets/img/services/icons/rocket.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                  </div>
+                  <h2 className={"h4 d-inline-flex align-items-center"}>
+                    Salsa Class Only(+ Social)
+                    <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
+                  </h2>
+                  <p className={"fs-sm text-body mb-0"}>Id eget blandit sapien cras massa lectus lorem placerat. Quam dolor commodo fermentum bibendum dictumst. Risus pretium eget at viverra eget. Sit neque adipiscing malesuada blandit justo, quam.</p>
+                </div>
+              </button>
+            </div>
+
+            {/* Item */}
+            <div className={"col py-4 my-2 my-sm-3"}>
+              <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#bachataModal">
+                <div className={"card-body pt-3"}>
+                  <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
+                    <img src={"/assets/img/services/icons/mobile-app.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                  </div>
+                  <h2 className={"h4 d-inline-flex align-items-center"}>
+                    Bachata Class Only (+ Social)
+                    <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
+                  </h2>
+                  <p className={"fs-sm text-body mb-0"}>Nunc, justo, diam orci, dictum purus convallis risus. Suscipit hendrerit at egestas id id blandit interdum est. Integer fames placerat turpis pretium quis hac leo lacus. Orci, dictum nunc mus quis semper eu bibendum enim, morbi.</p>
+                </div>
+              </button>
+            </div>
+
+            {/* Item */}
+            <div className={"col py-4 my-2 my-sm-3"}>
+              <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#socialModal">
+                <div className={"card-body pt-3"}>
+                  <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
+                    <img src={"/assets/img/services/icons/analytics.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                  </div>
+                  <h2 className={"h4 d-inline-flex align-items-center"}>
+                    Social Only
+                    <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
+                  </h2>
+                  <p className={"fs-sm text-body mb-0"}>Gravida eget euismod tempus diam dignissim quam. Dignissim magnis blandit faucibus convallis augue nisl, etiam. Feugiat ut molestie non arcu senectus sed. Diam pellentesque sit mattis nec amet varius nunc a sed.</p>
+                </div>
+              </button>
+            </div>
+          </div>
+        </section>
+
+
+        {/* Plans comparison */}
+        <section className={"container pt-5 mt-md-3 mt-lg-5"}>
+          <div className={"row align-items-center"}>
+            <div className={"col-md-4 text-center text-md-start"}>
+              <h2 className={"h1 mb-4"}>Pricing Chart</h2>
+              <p className={"fs-lg mb-md-0"}>Choose the option that makes the most sense for your learning schedule.</p>
+            </div>
+            <div className={"col-md-8"}>
+              <div className={"row row-cols-1 row-cols-md-3"}>
+                <div className={"col d-none d-md-block text-md-center pb-2 mb-4"}>
+                  <h3 className={"h5 mb-2 mb-md-3"}>Price per Class</h3>
+                </div>
+                <div className={"col text-md-center pb-2 mb-4"}>
+                  <h3 className={"h5 mb-2 mb-md-3"}>Prices</h3>
+                  <ul className={"d-md-none list-unstyled"}>
+                    <li className={"d-flex align-items-center p-2"}>
+                      <span className={"text-dark fw-medium"}>Combo Flex Pass: </span>
+                      5 included
+                    </li>
+                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>Salsa Flex Pass: </span>
+                      3 hours
+                    </li>
+                    <li className={"d-flex align-items-center p-2"}>
+                      <span className={"text-dark fw-medium"}>Bachata Flex Pass: </span>
+                      10+ members
+                    </li>
+                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>Social Flex Pass: </span>
+                      <i className={"bx bx-check lead text-primary"}></i>
+                    </li>
+                    <li className={"d-flex align-items-center p-2"}>
+                      <span className={"text-dark fw-medium"}>6-Week Combo Pass: </span>
+                      Unlimited
+                    </li>
+                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>6-Week Bachata Pass: </span>
+                      <i className={"bx bx-check lead text-primary"}></i>
+                    </li>
+                    <li className={"d-flex align-items-center flex-wrap gap-1 p-2"}>
+                      <span className={"text-dark fw-medium"}>Combo Drop-In:</span>
+                      $22
+                    </li>
+                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>6-Week Social Pass: </span>
+                      <i className={"bx bx-x lead text-muted"}></i>
+                    </li>
+                    <li className={"d-flex align-items-center p-2"}>
+                      <span className={"text-dark fw-medium"}>Combo Drop-In: </span>
+                      <i className={"bx bx-check lead text-primary"}></i>
+                    </li>
+                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>Bachata Drop-In: </span>
+                      <i className={"bx bx-check lead text-primary"}></i>
+                    </li>
+                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>Salsa Drop-In: </span>
+                      <i className={"bx bx-check lead text-primary"}></i>
+                    </li>
+                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>Social Drop-In: </span>
+                      <i className={"bx bx-check lead text-primary"}></i>
+                    </li>
+                  </ul>
+                </div>
+                <div className={"col d-none d-md-block text-md-center mb-3"}>
+                  <h3 className={"h5 mb- mb-md-3"}>Savings</h3>
+                  <p className="text-muted fs-sm mt-n3"><em>Compared to drop-in prices</em></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className={"d-none d-md-block pt-5 mt-2 pb-4"}>
+            <div className={"row g-0"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Combo Flex Pass <span className="badge bg-faded-success d-none d-lg-inline text-success fs-xs fw-normal">Good Value</span> <span className="badge bg-warning d-none d-lg-inline fs-xs fw-normal text-dark">Popular</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$8/class</div>
+                  <div className={"col position-relative bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$60</span>
+                    <span className={"position-absolute start-0 bottom-100 w-100 bg-primary rounded-3 rounded-bottom-0"} style={{ "height": "2rem" }}></span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-success text-success">-27%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0 bg-secondary rounded-3"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Bachata/Salsa Flex Pass <span className="badge bg-danger d-none d-lg-inline fs-xs fw-normal">One Dance Only</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4"}>$10/class</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$40</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-success text-success">-45%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Social Flex Pass <span className="badge bg-faded-success d-none d-lg-inline text-success fs-xs fw-normal">Good Value</span> <span className="badge bg-warning d-none d-lg-inline fs-xs fw-normal text-dark">Popular</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4"}>$6/social</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$25</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-success text-success">-40%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0 bg-secondary rounded-3"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Combo Pass <span className="badge d-none d-lg-inline bg-success fs-xs fw-normal">Best Value</span> <span className="badge d-none d-lg-inline bg-warning fs-xs fw-normal text-dark">Popular</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4"}>$6/class</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$75</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-success text-success fs-lg">-45%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Bachata/Salsa Pass <span className="badge d-none d-lg-inline bg-danger fs-xs fw-normal">One Dance Only</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4"}>$9/class</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$55</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-success text-success fs-lg">-50%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0 bg-secondary rounded-3"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Social Pass <span className="badge d-none d-lg-inline bg-success fs-xs fw-normal">Great Value</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4"}>$5/social</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$30</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-success text-success fs-lg">-50%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Combo Drop-In</div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$11/class</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$22</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-dark"><span className="text-dark">0%</span></span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0 bg-secondary rounded-3"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Bachata/Salsa Drop-In <span className="badge bg-danger d-none d-lg-inline fs-xs fw-normal">One Dance Only</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$18/class</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$18</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-dark"><span className="text-dark">0%</span></span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Social Drop-In <span className="badge bg-warning d-none d-lg-inline text-dark fs-xs fw-normal">Popular</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$10/social</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$10</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-faded-dark"><span className="text-dark">0%</span></span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0 bg-secondary rounded-3"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Combo Super Pass <span className="badge bg-success d-none d-lg-inline fs-xs fw-normal">Best Value</span> <span className="badge bg-info d-none d-lg-inline fs-xs fw-normal">Both Days</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$5/class</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$120</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-success">-55%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Bachata/Salsa Super Pass <span className="badge bg-info fs-xs fw-normal d-none d-lg-inline">Both Days</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$8/class</div>
+                  <div className={"col bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$90</span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-success">-60%</span></div>
+                </div>
+              </div>
+            </div>
+            <div className={"row g-0 bg-secondary rounded-3"}>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Social Super Pass <span className="badge bg-info fs-xs fw-normal d-none d-lg-inline">Both Days</span></div>
+              <div className={"col-md-8 text-center d-flex"}>
+                <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$5/social</div>
+                  <div className={"col position-relative bg-primary px-2 py-4 d-flex align-items-center justify-content-center"}>
+                    <span className={"text-white fs-xl text-center"}>$60</span>
+                    <span className={"position-absolute start-0 top-100 w-100 bg-primary rounded-3 rounded-top-0"} style={{ "height": "2rem" }}></span>
+                  </div>
+                  <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}><span className="badge bg-success">-55%</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
       </main>
 
 
-      <DarkFooterV2 />
+
+
+      <HomeFooter />
 
       <div className="modal fade" id="salsaBachataModal" tabIndex={-1} role="dialog" aria-labelledby="salsaBachataModalLabel" aria-hidden="true">
         <div className="modal-dialog modal-xl modal-dialog-centered" role="document">
@@ -199,7 +411,82 @@ export default function PackagesPage(): JSX.Element {
               <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div className="modal-body">
-              <p className="mb-0">Hello</p>
+
+              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#combo-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
+                <div className={"swiper-wrapper"}>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Combo Drop-In - $22</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Combo Flex Pass - $60</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 4 Classes + 4 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Combo 6-Week Pass - $75</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 6 Classes + 6 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                </div>
+                <div id="combo-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
+              </div>
+
             </div>
           </div>
         </div>
@@ -213,7 +500,82 @@ export default function PackagesPage(): JSX.Element {
               <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div className="modal-body">
-              <p className="mb-0">Hello</p>
+
+              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#salsa-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
+                <div className={"swiper-wrapper"}>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Salsa Drop-In - $18</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Salsa Flex Pass - $40</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 4 Classes + 4 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Salsa 6-Week Pass - $55</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 6 Classes + 6 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                </div>
+                <div id="salsa-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
+              </div>
+
             </div>
           </div>
         </div>
@@ -227,7 +589,81 @@ export default function PackagesPage(): JSX.Element {
               <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div className="modal-body">
-              <p className="mb-0">Hello</p>
+              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#bachata-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
+                <div className={"swiper-wrapper"}>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Bachata Drop-In - $18</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Bachata Flex Pass - $40</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 4 Classes + 4 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                  {/* Item */}
+                  <div className={"swiper-slide py-3"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
+                      <div className={"card-body pb-0"}>
+                        <div className={"d-flex align-items-center mb-3"}>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
+                        </div>
+                        <h3 className={"h6"}>
+                          <div>Bachata 6-Week Pass - $55</div>
+                        </h3>
+                        <p className={"mb-0 fs-xs"}>Value: 6 Classes + 6 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
+                      </div>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <div className={"d-flex align-items-center me-3"}>
+                          <i className={"bx bx-cart fs-lg me-1"}></i>
+                          <span className={"fs-sm"}>Add to cart</span>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+
+                </div>
+                <div id="bachata-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
+              </div>
+
             </div>
           </div>
         </div>
@@ -242,23 +678,23 @@ export default function PackagesPage(): JSX.Element {
             </div>
             <div className="modal-body">
 
-              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#social-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 4\n            }\n          }\n        }"}>
+              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#social-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
                 <div className={"swiper-wrapper"}>
 
                   {/* Item */}
                   <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary h-100 mx-2"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
                       <div className={"card-body pb-0"}>
                         <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm text-nav bg-secondary text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm text-nav bg-secondary text-decoration-none position-relative zindex-2"}>Thursday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
                         </div>
                         <h3 className={"h6"}>
-                          <div>Drop-In - $10</div>
+                          <div>Social Drop-In - $10</div>
                         </h3>
                         <p className={"mb-0 fs-xs"}>Value: 1 Social</p>
                       </div>
-                      <div className={"card-footer d-flex align-items-center py-4 text-muted border-top-0"}>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
                         <div className={"d-flex align-items-center me-3"}>
                           <i className={"bx bx-cart fs-lg me-1"}></i>
                           <span className={"fs-sm"}>Add to cart</span>
@@ -269,18 +705,19 @@ export default function PackagesPage(): JSX.Element {
 
                   {/* Item */}
                   <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary h-100 mx-2"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
                       <div className={"card-body pb-0"}>
                         <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm text-nav bg-secondary text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm text-nav bg-secondary text-decoration-none position-relative zindex-2"}>Thursday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
                         </div>
                         <h3 className={"h6"}>
-                          <div>Flex Pass - $25</div>
+                          <div>Social Flex Pass - $25</div>
                         </h3>
                         <p className={"mb-0 fs-xs"}>Value: 4 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
                       </div>
-                      <div className={"card-footer d-flex align-items-center py-4 text-muted border-top-0"}>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
                         <div className={"d-flex align-items-center me-3"}>
                           <i className={"bx bx-cart fs-lg me-1"}></i>
                           <span className={"fs-sm"}>Add to cart</span>
@@ -291,40 +728,20 @@ export default function PackagesPage(): JSX.Element {
 
                   {/* Item */}
                   <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary h-100 mx-2"}>
+                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
                       <div className={"card-body pb-0"}>
                         <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm text-nav bg-secondary text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm text-nav bg-secondary text-decoration-none position-relative zindex-2"}>Thursday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
+                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
                         </div>
                         <h3 className={"h6"}>
-                          <div>6-Week Pass - $35</div>
+                          <div>Social 6-Week Pass - $30</div>
                         </h3>
                         <p className={"mb-0 fs-xs"}>Value: 6 Socials</p>
+                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
                       </div>
-                      <div className={"card-footer d-flex align-items-center py-4 text-muted border-top-0"}>
+                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
-                        </div>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card bg-primary p-md-3 p-2 border-0 shadow-sm h-100 mx-2"}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm text-nav bg-secondary text-decoration-none position-relative zindex-2 me-1"}>Tuesday & Thursday</div>
-                        </div>
-                        <h3 className={"h6 text-white"}>
-                          6-Week Pass (Both Days) - $55
-                        </h3>
-                        <p className={"mb-0 text-white fs-xs"}>Value: 12 Socials</p>
-                      </div>
-                      <div className={"card-footer d-flex align-items-center py-4 text-muted border-top-0"}>
-                        <div className={"d-flex text-white align-items-center me-3"}>
                           <i className={"bx bx-cart fs-lg me-1"}></i>
                           <span className={"fs-sm"}>Add to cart</span>
                         </div>
@@ -334,9 +751,6 @@ export default function PackagesPage(): JSX.Element {
                 </div>
                 <div id="social-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
               </div>
-
-
-
             </div>
           </div>
         </div>
