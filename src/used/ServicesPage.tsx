@@ -210,7 +210,7 @@ export default function ServicesPage(): JSX.Element {
 
         {/* CTA */}
         <section className={"container"}>
-          <div className={"position-relative bg-dark rounded-3 overflow-hidden px-3 py-5"}>
+          <div className={"position-relative bg-dark rounded-3 overflow-hidden px-3 py-5 mb-5"}>
             <span className={"position-absolute top-0 start-0 w-100 h-100"} style={{ "backgroundColor": "rgba(255, 255, 255, .05)" }}></span>
             <div className={"position-relative zindex-5 text-center my-xl-3 py-1 py-md-4 py-lg-5 px-0 px-md-5"}>
               <p className={"lead text-light opacity-70 mb-3"}>We Also Host Special Events</p>

@@ -17,7 +17,7 @@ export default function PackagesPage(): JSX.Element {
 
       {/* Page wrapper for sticky footer */}
       {/* Wraps everything except footer to push footer to the bottom of the page if there is little content */}
-      <main className={"page-wrapper position-relative zindex-2"}>
+      <main className={"page-wrapper position-relative zindex-2 mb-md-5"}>
 
 
         {/* Hero */}
@@ -30,7 +30,7 @@ export default function PackagesPage(): JSX.Element {
                 <li className={"breadcrumb-item"}>
                   <a href={"index.html"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
                 </li>
-                <li className={"breadcrumb-item active"} aria-current={"page"}>Pricing</li>
+                <li className={"breadcrumb-item active"} aria-current={"page"}>Packages</li>
               </ol>
             </nav>
           </div>
@@ -175,7 +175,7 @@ export default function PackagesPage(): JSX.Element {
 
 
         {/* Plans comparison */}
-        <section className={"container pt-5 mt-md-3 mt-lg-5"}>
+        <section className={"container pt-5 mt-md-3 mt-lg-5 pb-md-5"}>
           <div className={"row align-items-center"}>
             <div className={"col-md-4 text-center text-md-start"}>
               <h2 className={"h1 mb-4"}>Pricing Chart</h2>
@@ -189,53 +189,53 @@ export default function PackagesPage(): JSX.Element {
                 <div className={"col text-md-center pb-2 mb-4"}>
                   <h3 className={"h5 mb-2 mb-md-3"}>Prices</h3>
                   <ul className={"d-md-none list-unstyled"}>
-                    <li className={"d-flex align-items-center p-2"}>
-                      <span className={"text-dark fw-medium"}>Combo Flex Pass: </span>
-                      5 included
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
+                      <span className={"text-dark fw-medium"}>Combo Flex Pass <span className={"badge bg-faded-success text-success fs-xs fw-normal"}>Good Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
+                      <span className={"fw-normal text-nowrap"}>$60</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>Salsa Flex Pass: </span>
-                      3 hours
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>Bachata/Salsa Flex Pass <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
+                      <span className={"fw-normal text-nowrap"}>$40</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2"}>
-                      <span className={"text-dark fw-medium"}>Bachata Flex Pass: </span>
-                      10+ members
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
+                      <span className={"text-dark fw-medium"}>Social Flex Pass <span className={"badge bg-faded-success text-success fs-xs fw-normal"}>Good Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
+                      <span className={"fw-normal text-nowrap"}>$25</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>Social Flex Pass: </span>
-                      <i className={"bx bx-check lead text-primary"}></i>
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>6-Week Combo Pass <span className={"badge bg-success fs-xs fw-normal"}>Best Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
+                      <span className={"fw-normal text-nowrap"}>$75</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2"}>
-                      <span className={"text-dark fw-medium"}>6-Week Combo Pass: </span>
-                      Unlimited
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
+                      <span className={"text-dark fw-medium"}>6-Week Bachata/Salsa Pass <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
+                      <span className={"fw-normal text-nowrap"}>$55</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>6-Week Bachata Pass: </span>
-                      <i className={"bx bx-check lead text-primary"}></i>
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>6-Week Social Pass <span className={"badge bg-success fs-xs fw-normal"}>Great Value</span></span>
+                      <span className={"fw-normal text-nowrap"}>$30</span>
                     </li>
-                    <li className={"d-flex align-items-center flex-wrap gap-1 p-2"}>
-                      <span className={"text-dark fw-medium"}>Combo Drop-In:</span>
-                      $22
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
+                      <span className={"text-dark fw-medium"}>Combo Drop-In</span>
+                      <span className={"fw-normal text-nowrap"}>$22</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>6-Week Social Pass: </span>
-                      <i className={"bx bx-x lead text-muted"}></i>
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>Bachata/Salsa Drop-In <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
+                      <span className={"fw-normal text-nowrap"}>$18</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2"}>
-                      <span className={"text-dark fw-medium"}>Combo Drop-In: </span>
-                      <i className={"bx bx-check lead text-primary"}></i>
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
+                      <span className={"text-dark fw-medium"}>Social Drop-In <span className={"badge bg-warning text-dark fs-xs fw-normal"}>Popular</span></span>
+                      <span className={"fw-normal text-nowrap"}>$10</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>Bachata Drop-In: </span>
-                      <i className={"bx bx-check lead text-primary"}></i>
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>6-Week Combo Super Pass <span className={"badge bg-success fs-xs fw-normal"}>Best Value</span> <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
+                      <span className={"fw-normal text-nowrap"}>$120</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>Salsa Drop-In: </span>
-                      <i className={"bx bx-check lead text-primary"}></i>
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
+                      <span className={"text-dark fw-medium"}>6-Week Bachata/Salsa Super Pass <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
+                      <span className={"fw-normal text-nowrap"}>$90</span>
                     </li>
-                    <li className={"d-flex align-items-center p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>Social Drop-In: </span>
-                      <i className={"bx bx-check lead text-primary"}></i>
+                    <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
+                      <span className={"text-dark fw-medium"}>6-Week Social Super Pass <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
+                      <span className={"fw-normal text-nowrap"}>$60</span>
                     </li>
                   </ul>
                 </div>

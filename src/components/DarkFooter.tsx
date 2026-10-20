@@ -25,7 +25,7 @@ export default function DarkFooterV2(): JSX.Element {
                     <li className={"nav-item"}><a href={"/"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Home</a></li>
                     <li className={"nav-item"}><a href={"/about"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>About</a></li>
                     <li className={"nav-item"}><a href={"/services"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Services</a></li>
-                    <li className={"nav-item"}><a href={"/prices"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Prices</a></li>
+                    <li className={"nav-item"}><a href={"/packages"} className={"nav-link d-inline-block px-0 pt-1 pb-2"}>Packages</a></li>
                   </ul>
                 </div>
               </div>

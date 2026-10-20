@@ -19,7 +19,7 @@ import {
   HomePage,
   LoginPage,
   PackagesPage,
-  PricesPage,
+  ShopPage,
   ProfilePage,
   PurchasesPage,
   RegisterPage,
@@ -40,7 +40,7 @@ function App() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/packages" element={<PackagesPage />} />
-        <Route path="/prices" element={<PricesPage />} />
+        <Route path="/shop" element={<ShopPage />} />
 
         {/* Contact Routes */}
         <Route path="/contact" element={<ContactPage/>} />

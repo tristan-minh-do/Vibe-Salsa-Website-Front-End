@@ -533,7 +533,7 @@ export default function LandingMedicalPage(): JSX.Element {
 
 
       {/* Contacts */}
-      <section className={"container pb-5 mb-1 mb-md-4 mb-lg-5"} id="locations">
+      <section className={"container mb-0 mb-md-4 mb-lg-5"} id="locations">
         <div className={"row pb-xl-3"}>
           <div className={"col-md-6 pb-2 pb-md-0 mb-4 mb-md-0"}>
             <div className={"gallery rounded-3 shadow-sm"}>
