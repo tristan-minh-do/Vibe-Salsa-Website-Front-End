@@ -22,7 +22,7 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
           <div className={"offcanvas-body"}>
             <ul className={"navbar-nav me-auto mb-2 mb-lg-0"}>
               <li className={"nav-item dropdown"}>
-                <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>About</a>
+                <a href={"/about"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>About</a>
                 <ul className={"dropdown-menu"}>
                   <li><a href={"/about#story"} className={"dropdown-item"}>the Story</a></li>
                   <li><a href={"/about#dance"} className={"dropdown-item"}>the Dance</a></li>
@@ -31,15 +31,7 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
                 </ul>
               </li>
               <li className={"nav-item dropdown"}>
-                <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Services</a>
-                <ul className={"dropdown-menu"}>
-                  <li><a href={"/services#classes"} className={"dropdown-item"}>Classes & Socials</a></li>
-                  <li><a href={"/services#private-lessons"} className={"dropdown-item"}>Private Lessons</a></li>
-                  <li><a href={"/services#special-events"} className={"dropdown-item"}>Special Events</a></li>
-                </ul>
-              </li>
-              <li className={"nav-item dropdown"}>
-                <a href={"#"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"} aria-current={"page"}>Packages</a>
+                <a href={"/services"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"} aria-current={"page"}>Services</a>
                 <div className={"dropdown-menu p-0"}>
                   <div className={"d-lg-flex"}>
                     <div className={"mega-dropdown-column d-lg-flex d-none justify-content-center align-items-center rounded-3 rounded-end-0 px-0"} style={{ "margin": "-1px", "backgroundColor": "#f3f6ff" }}>
@@ -47,15 +39,24 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
                     </div>
                     <div className={"mega-dropdown-column pt-lg-3 pb-lg-4"} style={{ "--si-mega-dropdown-column-width": "15rem" } as CSSProperties}>
                       <ul className={"list-unstyled mb-0"}>
-                        <li><a href={"/packages#drop-ins"} className={"dropdown-item"}>Drop-Ins</a></li>
-                        <li><a href={"/packages#flex-passes"} className={"dropdown-item"}>Flex Passes</a></li>
-                        <li><a href={"/packages#session-passes"} className={"dropdown-item"}>Session Passes</a></li>
-                        <li><a href={"/packages#vibe-academy"} className={"dropdown-item"}>Vibe Academy</a></li>
+                        <li><a href={"/services#classes"} className={"dropdown-item"}>Dance Classes</a></li>
+                        <li><a href={"/services#socials"} className={"dropdown-item"}>Party Socials</a></li>
+                        <li><a href={"/services#privates"} className={"dropdown-item"}>Private Lessons</a></li>
+                        <li><a href={"/services#academy"} className={"dropdown-item"}>Vibe Academy</a></li>
+                        <li><a href={"/services#special-events"} className={"dropdown-item"}>Special Events</a></li>
                       </ul>
                     </div>
 
                   </div>
                 </div>
+              </li>
+              <li className={"nav-item dropdown"}>
+                <a href={"/packages"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Packages</a>
+                <ul className={"dropdown-menu"}>
+                  <li><a href={"/packages#comparisons"} className={"dropdown-item"}>Drop-Ins</a></li>
+                  <li><a href={"/packages#packages"} className={"dropdown-item"}>By Classes</a></li>
+                  <li><a href={"/packages#prices"} className={"dropdown-item"}>By Prices</a></li>
+                </ul>
               </li>
               <li className={"nav-item"}>
                 <a href={"/contact"} className={"nav-link"}>Contact</a>

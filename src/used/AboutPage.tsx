@@ -1,4 +1,4 @@
-import { useRef, type CSSProperties, type JSX } from 'react'
+import { useRef, type CSSProperties, type JSX, useEffect } from 'react'
 import { DarkNavbar, HomeFooter } from '../components/index'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
@@ -6,25 +6,32 @@ import { useThemeEffects } from '../hooks/useThemeEffects'
 export default function AboutPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
+
+  // Makes sure React elements are loaded before scrolling to it
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) {
+      document.getElementById(id)?.scrollIntoView({
+        behavior: "smooth",
+      });
+    }
+  }, []);
+
   return (
     <div ref={rootRef}>
       <style>{"\n      .page-loading {\n        position: fixed;\n        top: 0;\n        right: 0;\n        bottom: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        -webkit-transition: all .4s .2s ease-in-out;\n        transition: all .4s .2s ease-in-out;\n        background-color: #fff;\n        opacity: 0;\n        visibility: hidden;\n        z-index: 9999;\n      }\n      [data-bs-theme=\"dark\"] .page-loading {\n        background-color: #0b0f19;\n      }\n      .page-loading.active {\n        opacity: 1;\n        visibility: visible;\n      }\n      .page-loading-inner {\n        position: absolute;\n        top: 50%;\n        left: 0;\n        width: 100%;\n        text-align: center;\n        -webkit-transform: translateY(-50%);\n        transform: translateY(-50%);\n        -webkit-transition: opacity .2s ease-in-out;\n        transition: opacity .2s ease-in-out;\n        opacity: 0;\n      }\n      .page-loading.active > .page-loading-inner {\n        opacity: 1;\n      }\n      .page-loading-inner > span {\n        display: block;\n        font-size: 1rem;\n        font-weight: normal;\n        color: #9397ad;\n      }\n      [data-bs-theme=\"dark\"] .page-loading-inner > span {\n        color: #fff;\n        opacity: .6;\n      }\n      .page-spinner {\n        display: inline-block;\n        width: 2.75rem;\n        height: 2.75rem;\n        margin-bottom: .75rem;\n        vertical-align: text-bottom;\n        border: .15em solid #b4b7c9;\n        border-right-color: transparent;\n        border-radius: 50%;\n        -webkit-animation: spinner .75s linear infinite;\n        animation: spinner .75s linear infinite;\n      }\n      [data-bs-theme=\"dark\"] .page-spinner {\n        border-color: rgba(255,255,255,.4);\n        border-right-color: transparent;\n      }\n      @-webkit-keyframes spinner {\n        100% {\n          -webkit-transform: rotate(360deg);\n          transform: rotate(360deg);\n        }\n      }\n      @keyframes spinner {\n        100% {\n          -webkit-transform: rotate(360deg);\n          transform: rotate(360deg);\n        }\n      }\n    "}</style>
 
-
-      {/* Page loading spinner */}
-
-
+      {/* Navbar */}
       <DarkNavbar type="absolute" />
+
+
       {/* Page wrapper for sticky footer */}
       {/* Wraps everything except footer to push footer to the bottom of the page if there is little content */}
       <main className={"page-wrapper"}>
 
 
-
-
-
         {/* Hero */}
-        <section className={"position-relative pt-5 mb-5"} style={{ "backgroundColor": "#151515" }}>
+        <section className={"position-relative pt-5 mb-5"} id="about" style={{ "backgroundColor": "#151515" }}>
           <span className={"d-dark-mode-none d-block position-absolute start-0 bottom-0 w-100 bg-white"} style={{ "height": "19.875vw" }}></span>
           <span className={"d-dark-mode-block d-none position-absolute start-0 bottom-0 w-100 bg-light"} style={{ "height": "19.875vw" }}></span>
           <div className={"container position-relative zindex-2 pt-5"} data-bs-theme={"dark"}>
@@ -61,10 +68,10 @@ export default function AboutPage(): JSX.Element {
 
 
         {/* Story */}
-        <section className={"container mb-5 pb-3 pt-3"}>
+        <section className={"container mb-5 pb-3 pt-3"} id="story">
           <div className={"mt-4 py-2 pb-sm-3 pb-md-4 pb-lg-5 mx-auto text-center"} style={{ "maxWidth": "46.625rem" }}>
             <h2 className={"h1 mb-4"}>In 2022 we changed the game</h2>
-            <p className={"mb-4"}>Ac vel feuiat elementum turpis. Euismod eget aliquam non, aliquam dui augue amet lectus donec adipiscing quis molestie eget urna.</p>
+            <p className={"mb-4"}>Vibe Salsa started with a genuine desire to foster a fun and safe environment where a community of Latin dance lovers can learn and grow. Ater many phases and growth periods, we now host the largest salsa events multiple times a week, every week.</p>
           </div>
 
           {/* Steps */}
@@ -75,7 +82,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"step-number"}><div className={"step-number-inner"}></div></div>
               <div className={"step-body"}>
                 <h3 className={"mb-3"}>2022</h3>
-                <p className={"mb-0"}>Nibh in natoque ut blandit est sed massa quam massa. Nisi eu aenean tristique sed tortor tincidunt.</p>
+                <p className={"mb-0"}>James starts Vibe Salsa at Amigos Bar with a small, trusted team of exceptional dancers to teach every Tuesday.</p>
               </div>
             </div>
 
@@ -84,7 +91,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"step-number"}><div className={"step-number-inner"}></div></div>
               <div className={"step-body"}>
                 <h3 className={"mb-3"}>2023</h3>
-                <p className={"mb-0"}>Orci, lorem rutrum euismod est urna commodo. Dictum fringilla ac sit egestas pharetra tellus in tristique.</p>
+                <p className={"mb-0"}>Heavy networking, advertising, and in-person word of mouth steadily helps us grow as we keep our classes solid. </p>
               </div>
             </div>
 
@@ -93,7 +100,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"step-number"}><div className={"step-number-inner"}></div></div>
               <div className={"step-body"}>
                 <h3 className={"mb-3"}>2024</h3>
-                <p className={"mb-0"}>Quisque felis in augue dolor. Risus, id pretium vitae a adipiscing adipiscing posuere maecenas.</p>
+                <p className={"mb-0"}>As Vibe grows, the staff increases with new roles and jobs to accomodate. Classes are now divided into 3 levels of experience.</p>
               </div>
             </div>
 
@@ -102,7 +109,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"step-number"}><div className={"step-number-inner"}></div></div>
               <div className={"step-body"}>
                 <h3 className={"mb-3"}>2025</h3>
-                <p className={"mb-0"}>Nunc, sit tempus, varius est duis. Elementum commodo tincidunt mi quis arcu lorem consequat.</p>
+                <p className={"mb-0"}>Vibe Salsa expands to two locations, bringing the same class format and energy on Thursdays at our location downtown.</p>
               </div>
             </div>
 
@@ -111,16 +118,15 @@ export default function AboutPage(): JSX.Element {
               <div className={"step-number"}><div className={"step-number-inner"}></div></div>
               <div className={"step-body"}>
                 <h3 className={"mb-3"}>2026</h3>
-                <p className={"mb-0"}>Nunc, sit tempus, varius est duis. Elementum commodo tincidunt mi quis arcu lorem consequat.</p>
+                <p className={"mb-0"}>Now well established, Vibe hosts galas, Vibe Bachata, and Vibe Academy, with Wednesday classes on the horizon.</p>
               </div>
             </div>
           </div>
         </section>
 
 
-
         {/* Industries */}
-        <section className={"container pt-2 pt-lg-5 pb-5"}>
+        <section className={"container pt-2 pt-lg-5 pb-5"} id="dance">
           <h2 className={"h1 text-center pb-3 pb-lg-4"}>Latin Dances</h2>
 
           {/* Nav tabs */}
@@ -156,9 +162,9 @@ export default function AboutPage(): JSX.Element {
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
-              <button className={"nav-link text-nowrap"} id={"cumbia-tab"} data-bs-toggle={"tab"} data-bs-target={"#cumbia"} type={"button"} role={"tab"} aria-controls={"cumbia"} aria-selected={"false"}>
+              <button className={"nav-link text-nowrap"} id={"cha-cha-tab"} data-bs-toggle={"tab"} data-bs-target={"#cha-cha"} type={"button"} role={"tab"} aria-controls={"cha-cha"} aria-selected={"false"}>
                 <i className={"bx bx-buildings fs-lg opacity-60 me-2"}></i>
-                Cumbia
+                Cha-Cha
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
@@ -177,7 +183,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
                 <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
                   <h3 className={"mb-lg-4"}>Salsa</h3>
-                  <p>Vestibulum nunc lectus auctor quis. Natoque lectus tortor lacus, eu. Nunc feugiat nisl maecenas nulla hac morbi. Vitae, donec facilisis sed nunc netus. Venenatis posuere faucibus enim est. Vel dignissim morbi blandit morbi tellus. Arcu ullamcorper quis enim.</p>
+                  <p>Salsa is a lively social dance full of rhythm, personality, and playful connection. With an approachable basic step, it welcomes beginners to find their rhythm, build confidence, and enjoy spontaneous moments with a partner on the dance floor.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
                   <img src={"/assets/img/services/industries/education.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
@@ -190,7 +196,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
                 <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
                   <h3 className={"mb-lg-4"}>Bachata</h3>
-                  <p>Curabitur auctor quam ut iaculis suscipit. Morbi ullamcorper tellus eu purus dictum convallis. Duis posuere dui sit amet pellentesque malesuada. Morbi ultrices tortor ut diam molestie, vel pharetra lectus lacinia. Lorem ipsum dolor sit amet.</p>
+                  <p>Bachata is a sensual partner dance from the Dominican Republic, known for its close connection, flowing hip movements, and romantic music. The basic rhythm follows three steps and a tap, with room for playful footwork and smooth body movement.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
                   <img src={"/assets/img/services/industries/ecommerce.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
@@ -203,7 +209,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
                 <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
                   <h3 className={"mb-lg-4"}>Kizomba</h3>
-                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus, nunc in iaculis vestibulum, nunc ex convallis est, ut viverra velit sapien ac erat. Vivamus aliquet mi tellus, vel viverra ex blandit sed. Sed blandit lobortis risus. Aliquam blandit cursus ex sed iaculis.</p>
+                  <p>Kizomba is characterized by an unhurried pace, grounded steps, and a close embrace. Subtle shifts in weight guide walking patterns, pivots, and measured hip motion, with an emphasis on musicality and communication between partners.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
                   <img src={"/assets/img/services/industries/construction.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
@@ -216,7 +222,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
                 <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
                   <h3 className={"mb-lg-4"}>Zouk</h3>
-                  <p>Etiam vehicula commodo nunc, ut tincidunt risus aliquam sit amet. Vivamus ut velit ut odio malesuada tincidunt ut non eros. Curabitur vel quam varius, ullamcorper mi quis, ultrices eros. Nam eget mi ut diam elementum facilisis vehicula eget augue.</p>
+                  <p>Brazilian Zouk is recognized for its sweeping turns, flowing body waves, and expressive upper-body movements. Partners weave through circular patterns, alternating between expansive motion and softer pauses, adapting to different music.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
                   <img src={"/assets/img/services/industries/sports.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
@@ -229,7 +235,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
                 <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
                   <h3 className={"mb-lg-4"}>Merengue</h3>
-                  <p>In vel nulla ac enim pellentesque tristique vel non dui. Integer vulputate ex leo, in accumsan purus consectetur quis. Cras scelerisque orci vel dapibus volutpat. In et consectetur enim. Maecenas lobortis viverra tortor, quis fermentum sem volutpat sit amet.</p>
+                  <p>Merengue keeps things simple with a marching step on every beat, natural hip action, and easy turns. Repeating patterns make it easy for beginners, building balance and coordination without the pressure of memorizing complicated sequences.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
                   <img src={"/assets/img/services/industries/medicine.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
@@ -237,12 +243,12 @@ export default function AboutPage(): JSX.Element {
               </div>
             </div>
 
-            {/* Cumbia */}
-            <div className={"tab-pane fade"} id={"cumbia"} role={"tabpanel"} aria-labelledby={"cumbia-tab"}>
+            {/* Cha-Cha */}
+            <div className={"tab-pane fade"} id={"cha-cha"} role={"tabpanel"} aria-labelledby={"cha-cha-tab"}>
               <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
                 <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
-                  <h3 className={"mb-lg-4"}>Cumbia</h3>
-                  <p>Donec consequat nibh at urna tincidunt tempor. Integer quis lobortis felis. Nulla id quam vestibulum, aliquam mauris vitae, auctor ex. Aliquam augue nulla, faucibus sed lacus ac, placerat elementum nisi. Curabitur enim nunc, dictum et accumsan.</p>
+                  <h3 className={"mb-lg-4"}>Cha-Cha</h3>
+                  <p>Cha-cha is a Cuban dance distinguished by its unmistakable “cha-cha-cha” rhythm. Crisp footwork, quick weight changes, and sharp accents give it a cheeky character, while compact steps and timing keep dancers closely matched to the beat.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
                   <img src={"/assets/img/services/industries/real-estate.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
@@ -255,7 +261,7 @@ export default function AboutPage(): JSX.Element {
               <div className={"row align-items-center pt-3 pt-sm-4 pt-md-0 px-3 px-sm-4 px-lg-0"}>
                 <div className={"col-lg-4 col-md-5 offset-lg-1 text-center text-md-start"}>
                   <h3 className={"mb-lg-4"}>Rumba</h3>
-                  <p>Morbi ullamcorper tellus eu purus dictum convallis. Duis posuere dui sit amet pellentesque malesuada. Morbi ultrices tortor ut diam molestie, vel pharetra lectus lacinia. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean varius lectus lectus.</p>
+                  <p>Ballroom rumba is a slow, expressive dance with Cuban roots, marked by deliberate steps and pronounced hip action. Controlled weight transfers and subtle gestures give it a romantic, graceful character attuned to the timing that goes "slow, quick, quick".</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
                   <img src={"/assets/img/services/industries/wellness.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
@@ -267,7 +273,7 @@ export default function AboutPage(): JSX.Element {
 
 
         {/* Team */}
-        <section className={"container mb-5 pt-md-3 pt-lg-4 pt-xl-5"}>
+        <section className={"container mb-5 pt-md-3 pt-lg-4 pt-xl-5"} id="team">
           <div className={"d-md-flex align-items-center justify-content-between text-md-start text-center pt-1 pt-sm-3 pt-md-4 mb-5"}>
             <h2 className={"h1 mb-md-0"}>Our talented team</h2>
           </div>
@@ -494,7 +500,7 @@ export default function AboutPage(): JSX.Element {
         </section>
 
         {/* Locations */}
-        <section className={"container mb-5 "}>
+        <section className={"container mb-5 "} id="location">
           <div className={"pt-2 pt-sm-4 pb-md-3 mb-4 mt-lg-1 mt-xl-3 mx-auto text-center"} style={{ "maxWidth": "47rem" }}>
             <h2 className={"h1 mb-4"}>Our party locations every week</h2>
             <p className={"mb-3"}>Congue gravida vel imperdiet rutrum lectus felis purus blandit ullamcorper. In eleifend in ultrices ultrices aliquam augue praesent.</p>
@@ -508,7 +514,7 @@ export default function AboutPage(): JSX.Element {
         </section>
 
         {/* Stats + Partners */}
-        <section className={"bg-secondary mb-5"}>
+        <section className={"bg-secondary mb-5"} id="partners">
           <div className={"container pt-5"}>
             <div className={"row align-items-center gy-5 pt-2 pt-sm-3 pt-md-4"}>
               <div className={"col-lg-5 text-lg-start text-center"}>
@@ -620,7 +626,7 @@ export default function AboutPage(): JSX.Element {
 
 
         {/* Testimonials */}
-        <section className={"container mb-5 pb-3 py-lg-4 py-xl-5"}>
+        <section className={"container mb-5 pb-3 py-lg-4 py-xl-5"} id="testimonials">
           <div className={"row gy-4 gy-md-5 pt-3 py-md-4"}>
             <div className={"col-xl-2 col-lg-3 text-lg-start text-center"}>
               <h2 className={"mb-4 mb-xl-5 pb-2 pb-md-3 pb-lg-4"}>Check Out Our Google Reviews:</h2>
@@ -809,9 +815,8 @@ export default function AboutPage(): JSX.Element {
         </section>
       </main>
 
-
+      {/* Footer */}
       <HomeFooter />
-
 
       {/* Back to top button */}
       <a href={"#top"} className={"btn-scroll-top"} data-scroll={""}>

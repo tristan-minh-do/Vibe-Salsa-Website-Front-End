@@ -1,4 +1,4 @@
-import { useRef, type JSX } from 'react'
+import { useRef, type JSX, useEffect } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 import { DarkNavbar, HomeFooter } from '../components/index.ts'
 
@@ -6,6 +6,17 @@ import { DarkNavbar, HomeFooter } from '../components/index.ts'
 export default function PackagesPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
   useThemeEffects(rootRef)
+
+  // Makes sure React elements are loaded before scrolling to it
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) {
+      document.getElementById(id)?.scrollIntoView({
+        behavior: "smooth",
+      });
+    }
+  }, []);
+
   return (
     <div ref={rootRef}>
       <style>{"\n      .page-loading {\n        position: fixed;\n        top: 0;\n        right: 0;\n        bottom: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        -webkit-transition: all .4s .2s ease-in-out;\n        transition: all .4s .2s ease-in-out;\n        background-color: #fff;\n        opacity: 0;\n        visibility: hidden;\n        z-index: 9999;\n      }\n      [data-bs-theme=\"dark\"] .page-loading {\n        background-color: #0b0f19;\n      }\n      .page-loading.active {\n        opacity: 1;\n        visibility: visible;\n      }\n      .page-loading-inner {\n        position: absolute;\n        top: 50%;\n        left: 0;\n        width: 100%;\n        text-align: center;\n        -webkit-transform: translateY(-50%);\n        transform: translateY(-50%);\n        -webkit-transition: opacity .2s ease-in-out;\n        transition: opacity .2s ease-in-out;\n        opacity: 0;\n      }\n      .page-loading.active > .page-loading-inner {\n        opacity: 1;\n      }\n      .page-loading-inner > span {\n        display: block;\n        font-size: 1rem;\n        font-weight: normal;\n        color: #9397ad;\n      }\n      [data-bs-theme=\"dark\"] .page-loading-inner > span {\n        color: #fff;\n        opacity: .6;\n      }\n      .page-spinner {\n        display: inline-block;\n        width: 2.75rem;\n        height: 2.75rem;\n        margin-bottom: .75rem;\n        vertical-align: text-bottom;\n        border: .15em solid #b4b7c9;\n        border-right-color: transparent;\n        border-radius: 50%;\n        -webkit-animation: spinner .75s linear infinite;\n        animation: spinner .75s linear infinite;\n      }\n      [data-bs-theme=\"dark\"] .page-spinner {\n        border-color: rgba(255,255,255,.4);\n        border-right-color: transparent;\n      }\n      @-webkit-keyframes spinner {\n        100% {\n          -webkit-transform: rotate(360deg);\n          transform: rotate(360deg);\n        }\n      }\n      @keyframes spinner {\n        100% {\n          -webkit-transform: rotate(360deg);\n          transform: rotate(360deg);\n        }\n      }\n    "}</style>
@@ -38,7 +49,7 @@ export default function PackagesPage(): JSX.Element {
         </section>
 
         {/* Pricing plans */}
-        <section className={"container position-relative zindex-2"} style={{ "marginTop": "-350px" }}>
+        <section className={"container position-relative zindex-2"} style={{ "marginTop": "-350px" }}  id="comparison">
           <div className={"price-switch-wrapper"}>
             <div className={"pb-2 pb-lg-3"} data-bs-theme={"dark"}>
               <div className={"form-check form-switch price-switch justify-content-center mt-2 mb-4"} data-bs-toggle={"price"}>
@@ -103,7 +114,7 @@ export default function PackagesPage(): JSX.Element {
         </section>
 
         {/* Page title + Services grid */}
-        <section className={"container"}>
+        <section className={"container"} id="packages">
           <h1 className={"pb-4"}>Classes We Offer</h1>
           <div className={"row row-cols-1 row-cols-md-2"}>
 
@@ -175,7 +186,7 @@ export default function PackagesPage(): JSX.Element {
 
 
         {/* Plans comparison */}
-        <section className={"container pt-5 mt-md-3 mt-lg-5 pb-md-5"}>
+        <section className={"container pt-5 mt-md-3 mt-lg-5 pb-md-5"} id="prices">
           <div className={"row align-items-center"}>
             <div className={"col-md-4 text-center text-md-start"}>
               <h2 className={"h1 mb-4"}>Pricing Chart</h2>
@@ -399,10 +410,10 @@ export default function PackagesPage(): JSX.Element {
       </main>
 
 
-
-
+      {/* Footer */}
       <HomeFooter />
 
+{/* TURN INTO REACT COMPONENTS */}
       <div className="modal fade" id="salsaBachataModal" tabIndex={-1} role="dialog" aria-labelledby="salsaBachataModalLabel" aria-hidden="true">
         <div className="modal-dialog modal-xl modal-dialog-centered" role="document">
           <div className="modal-content">
@@ -755,19 +766,13 @@ export default function PackagesPage(): JSX.Element {
           </div>
         </div>
       </div>
+{/* TURN INTO REACT COMPONENTS */}
 
       {/* Back to top button */}
       <a href={"#top"} className={"btn-scroll-top"} data-scroll={""}>
         <span className={"btn-scroll-top-tooltip text-muted fs-sm me-2"}>Top</span>
         <i className={"btn-scroll-top-icon bx bx-chevron-up"}></i>
       </a>
-
-
-      {/* Vendor Scripts */}
-
-
-      {/* Main Theme Script */}
-
 
 
     </div>
