@@ -47,7 +47,7 @@ export default function ServicesPage(): JSX.Element {
         <h1 className={"container pb-4 mt-n1 mt-lg-0"}>What We Offer</h1>
 
 
-        {/* Service */}
+        {/* Classes */}
         <section className={"container mb-md-3 mb-lg-5 pb-5"} id="classes">
           <div className={"row"}>
             <div className={"col-md-6 pb-2 pb-md-0 mb-4 mb-md-0"}>
@@ -57,43 +57,43 @@ export default function ServicesPage(): JSX.Element {
             </div>
             <div className={"col-md-6"}>
               <h2 className={"h3 mb-sm-4"}>Classes</h2>
-              <p className={"d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>Orci, ac libero sit ultrices enim volutpat augue. Congue sit nulla velit ornare cras. Facilisis tempus non erat ornare imperdiet. In ac ullamcorper proin urna, lacus, tortor, ullamcorper egestas mattis mauris.</p>
+              <p className={"d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>Our salsa and bachata classes are divided into three levels: brand-new dancers, beginner-intermediate, and intermediate-advanced. After a shared warm-up, instructors break down the pattern of the day step-by-step, adding to the sequence as the class progresses. Each group practices with music twice during the class to consolidate their learning.</p>
               <div className={"border rounded-3 mb-4 mb-lg-5"}>
                 <div className={"row row-cols-1 row-cols-sm-2 g-0"}>
                   <div className={"col d-flex align-items-center border-end-sm border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/digital.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Digital transformation</h3>
-                      <p className={"fs-xs mb-0"}>Aliquam quis odio senectus.</p>
+                      <h3 className={"h6 mb-0"}>Guided Practice</h3>
+                      <p className={"fs-xs mb-0"}>Learn with instructed support</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/chart.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Analytics services</h3>
-                      <p className={"fs-xs mb-0"}>Curabitur neque ut morbi sapien.</p>
+                      <h3 className={"h6 mb-0"}>Detailed Breakdowns</h3>
+                      <p className={"fs-xs mb-0"}>Understand theory and application</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-end-sm p-3"}>
                     <img src={"/assets/img/services/icons/marketing.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Marketing & sales</h3>
-                      <p className={"fs-xs mb-0"}>At faucibus molestie egestas sed.</p>
+                      <h3 className={"h6 mb-0"}>Fundamental Focused</h3>
+                      <p className={"fs-xs mb-0"}>Build a strong foundation</p>
                     </div>
                   </div>
                   <hr className={"d-sm-none"} />
                   <div className={"col d-flex align-items-center p-3"}>
                     <img src={"/assets/img/services/icons/cybersecurity.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Cybersecurity & strategy</h3>
-                      <p className={"fs-xs mb-0"}>Orci bibendum ullamcorper lorem.</p>
+                      <h3 className={"h6 mb-0"}>Rhythm Matching</h3>
+                      <p className={"fs-xs mb-0"}>Match your steps to the music</p>
                     </div>
                   </div>
                 </div>
               </div>
               <div className={"d-flex flex-column flex-sm-row"}>
-                <a href={"#"} className={"btn btn-primary mb-3 mb-sm-0 me-sm-3"}>Send request</a>
-                <a href={"#"} className={"btn btn-outline-primary"}>
+                <a href={"/shop"} className={"btn btn-primary mb-3 mb-sm-0 me-sm-3"}>Buy class packages</a>
+                <a href={"/packages#packages"} className={"btn btn-outline-primary"}>
                   Learn more
                   <i className={"bx bx-right-arrow-alt fs-xl ms-2 me-n1"}></i>
                 </a>
@@ -103,7 +103,7 @@ export default function ServicesPage(): JSX.Element {
         </section>
 
 
-        {/* Service */}
+        {/* Socials */}
         <section className={"container pt-2 pt-lg-3 mb-md-3 mb-lg-5 pb-5"} id="socials">
           <div className={"row"}>
             <div className={"col-md-6 order-md-2 pb-2 pb-md-0 mb-4 mb-md-0"}>
@@ -116,15 +116,15 @@ export default function ServicesPage(): JSX.Element {
               <ul className={"list-unstyled d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>
                 <li className={"d-flex align-items-center mb-2"}>
                   <i className={"bx bx-check lead text-primary me-2"}></i>
-                  Sagittis quam egestas sit sit convallis turpis sit augue interdum morbi.
+                  Social party after class allows you to show off your new moves with others
                 </li>
                 <li className={"d-flex align-items-center mb-2"}>
                   <i className={"bx bx-check lead text-primary me-2"}></i>
-                  Sollicitudin cursus habitasse adipiscing est sed aenean sapien.
+                  Our socials are welcome and encouraged for dancers of all levels
                 </li>
                 <li className={"d-flex align-items-center"}>
                   <i className={"bx bx-check lead text-primary me-2"}></i>
-                  At arcu arcu morbi scelerisque nibh. Quam velit fermentum porta facilisi massa.
+                  Salsa and bachata are played alternately, so youcan dance to both styles
                 </li>
               </ul>
               <div className={"border rounded-3 mb-4 mb-lg-5"}>
@@ -132,29 +132,36 @@ export default function ServicesPage(): JSX.Element {
                   <div className={"col d-flex align-items-center border-end-sm border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/insurance.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Insurance</h3>
-                      <p className={"fs-xs mb-0"}>Nunc dui aliquam volutpat augue.</p>
+                      <h3 className={"h6 mb-0"}>Lights Out</h3>
+                      <p className={"fs-xs mb-0"}>Dimmed lights sets the dancing mood</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/banking.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Banking risk</h3>
-                      <p className={"fs-xs mb-0"}>Habitasse adipiscing aenean sapien.</p>
+                      <h3 className={"h6 mb-0"}>Free Freezies</h3>
+                      <p className={"fs-xs mb-0"}>Cool down between your dances</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-end-sm p-3"}>
                     <img src={"/assets/img/services/icons/payments.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Payments</h3>
-                      <p className={"fs-xs mb-0"}>At faucibus molestie egestas sed.</p>
+                      <h3 className={"h6 mb-0"}>Safe Environment</h3>
+                      <p className={"fs-xs mb-0"}>Strict 'no harassment' policy enforced</p>
+                    </div>
+                  </div>
+                  <div className={"col d-flex align-items-center border-end-sm p-3"}>
+                    <img src={"/assets/img/services/icons/payments.svg"} width={48} alt={"Icon"} />
+                    <div className={"ps-2 ms-1"}>
+                      <h3 className={"h6 mb-0"}>Ambassador Program</h3>
+                      <p className={"fs-xs mb-0"}>Volunteers to dance with newcomers</p>
                     </div>
                   </div>
                 </div>
               </div>
               <div className={"d-flex flex-column flex-sm-row"}>
-                <a href={"#"} className={"btn btn-primary mb-3 mb-sm-0 me-sm-3"}>Send request</a>
-                <a href={"#"} className={"btn btn-outline-primary"}>
+                <a href={"/shop"} className={"btn btn-primary mb-3 mb-sm-0 me-sm-3"}>Buy Social Pass</a>
+                <a href={"/packages#packages"} className={"btn btn-outline-primary"}>
                   Learn more
                   <i className={"bx bx-right-arrow-alt fs-xl ms-2 me-n1"}></i>
                 </a>
@@ -164,7 +171,7 @@ export default function ServicesPage(): JSX.Element {
         </section>
 
 
-        {/* Service */}
+        {/* Privates */}
         <section className={"container pt-2 pt-lg-3 mb-md-3 mb-lg-5 pb-5"} id="privates" >
           <div className={"row"}>
             <div className={"col-md-6 pb-2 pb-md-0 mb-4 mb-md-0"}>
@@ -173,45 +180,44 @@ export default function ServicesPage(): JSX.Element {
               </div>
             </div>
             <div className={"col-md-6"}>
-              <h2 className={"h3 mb-sm-4"}>Privates</h2>
-              <p className={"d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>Sem scelerisque laoreet commodo velit. Fringilla tempor egestas mattis mauris eu dui in. Viverra enim velit fringilla turpis suspendisse amet ipsum, nisi sed.</p>
+              <h2 className={"h3 mb-sm-4"}>Private Lessons</h2>
+              <p className={"d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>Private lessons offer concentrated one-on-one instruction in salsa or bachata, tailored to your level and goals. Work at your own pace, ask questions, and get detailed feedback on steps, technique, or patterns you’d like to improve.</p>
               <div className={"border rounded-3 mb-4 mb-lg-5"}>
                 <div className={"row row-cols-1 row-cols-sm-2 g-0"}>
                   <div className={"col d-flex align-items-center border-end-sm border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/asset.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Asset management</h3>
-                      <p className={"fs-xs mb-0"}>Mattis sodales tellus risus placerat in.</p>
+                      <h3 className={"h6 mb-0"}>Personal Attention</h3>
+                      <p className={"fs-xs mb-0"}>Get undivided focus on your dancing</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/operations.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Operations & technology</h3>
-                      <p className={"fs-xs mb-0"}>Viverra volutpat tellus orci enim.</p>
+                      <h3 className={"h6 mb-0"}>Flexible Pace</h3>
+                      <p className={"fs-xs mb-0"}>Learn at a speed that suits your level</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-end-sm p-3"}>
                     <img src={"/assets/img/services/icons/finance.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Corporate finance</h3>
-                      <p className={"fs-xs mb-0"}>Aliquet amet pharetra fermentum sem.</p>
+                      <h3 className={"h6 mb-0"}>Technique Refinement</h3>
+                      <p className={"fs-xs mb-0"}>Make small adjustments that matter</p>
                     </div>
                   </div>
                   <hr className={"d-sm-none"} />
                   <div className={"col d-flex align-items-center p-3"}>
                     <img src={"/assets/img/services/icons/audit.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Audit services</h3>
-                      <p className={"fs-xs mb-0"}>Venenatis congue iaculis malesuada.</p>
+                      <h3 className={"h6 mb-0"}>Custom Content</h3>
+                      <p className={"fs-xs mb-0"}>Lessons shaped around your goals</p>
                     </div>
                   </div>
                 </div>
               </div>
               <div className={"d-flex flex-column flex-sm-row"}>
-                <a href={"#"} className={"btn btn-primary mb-3 mb-sm-0 me-sm-3"}>Send request</a>
-                <a href={"#"} className={"btn btn-outline-primary"}>
-                  Learn more
+                <a href={"/about#team"} className={"btn btn-outline-primary"}>
+                  Ask instructor if they offer private lessons
                   <i className={"bx bx-right-arrow-alt fs-xl ms-2 me-n1"}></i>
                 </a>
               </div>
@@ -219,7 +225,8 @@ export default function ServicesPage(): JSX.Element {
           </div>
         </section>
 
-        {/* Service */}
+
+        {/* Academy */}
         <section className={"container pt-2 pt-lg-3 mb-md-3 mb-lg-5 pb-5"} id="academy">
           <div className={"row"}>
             <div className={"col-md-6 order-md-2 pb-2 pb-md-0 mb-4 mb-md-0"}>
@@ -228,7 +235,7 @@ export default function ServicesPage(): JSX.Element {
               </div>
             </div>
             <div className={"col-md-6 ordr-md-1"}>
-              <h2 className={"h3 mb-sm-4"}>Socials</h2>
+              <h2 className={"h3 mb-sm-4"}>Vibe Academy</h2>
               <ul className={"list-unstyled d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>
                 <li className={"d-flex align-items-center mb-2"}>
                   <i className={"bx bx-check lead text-primary me-2"}></i>
@@ -248,21 +255,21 @@ export default function ServicesPage(): JSX.Element {
                   <div className={"col d-flex align-items-center border-end-sm border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/insurance.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Insurance</h3>
+                      <h3 className={"h6 mb-0"}>Smaller Class</h3>
                       <p className={"fs-xs mb-0"}>Nunc dui aliquam volutpat augue.</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/banking.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Banking risk</h3>
+                      <h3 className={"h6 mb-0"}>Progressive Growth</h3>
                       <p className={"fs-xs mb-0"}>Habitasse adipiscing aenean sapien.</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-end-sm p-3"}>
                     <img src={"/assets/img/services/icons/payments.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
-                      <h3 className={"h6 mb-0"}>Payments</h3>
+                      <h3 className={"h6 mb-0"}>Consistent Group</h3>
                       <p className={"fs-xs mb-0"}>At faucibus molestie egestas sed.</p>
                     </div>
                   </div>
@@ -290,6 +297,8 @@ export default function ServicesPage(): JSX.Element {
             </div>
           </div>
         </section>
+
+
       </main>
 
       <HomeFooter />

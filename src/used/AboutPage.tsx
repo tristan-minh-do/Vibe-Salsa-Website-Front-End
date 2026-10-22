@@ -31,7 +31,7 @@ export default function AboutPage(): JSX.Element {
 
 
         {/* Hero */}
-        <section className={"position-relative pt-5 mb-5"} id="about" style={{ "backgroundColor": "#151515" }}>
+        <section className={"position-relative pt-5 mb-5"} id="story" style={{ "backgroundColor": "#151515" }} >
           <span className={"d-dark-mode-none d-block position-absolute start-0 bottom-0 w-100 bg-white"} style={{ "height": "19.875vw" }}></span>
           <span className={"d-dark-mode-block d-none position-absolute start-0 bottom-0 w-100 bg-light"} style={{ "height": "19.875vw" }}></span>
           <div className={"container position-relative zindex-2 pt-5"} data-bs-theme={"dark"}>
@@ -68,7 +68,7 @@ export default function AboutPage(): JSX.Element {
 
 
         {/* Story */}
-        <section className={"container mb-5 pb-3 pt-3"} id="story">
+        <section className={"container mb-5 pb-3 pt-3"}>
           <div className={"mt-4 py-2 pb-sm-3 pb-md-4 pb-lg-5 mx-auto text-center"} style={{ "maxWidth": "46.625rem" }}>
             <h2 className={"h1 mb-4"}>In 2022 we changed the game</h2>
             <p className={"mb-4"}>Vibe Salsa started with a genuine desire to foster a fun and safe environment where a community of Latin dance lovers can learn and grow. Ater many phases and growth periods, we now host the largest salsa events multiple times a week, every week.</p>
@@ -303,7 +303,7 @@ export default function AboutPage(): JSX.Element {
                 </div>
                 <div className={"card-body text-center p-3"}>
                   <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>James Splinter</h3>
-                  <p className={"fs-sm mb-0"}>Founder & CEO</p>
+                  <p className={"fs-sm mb-0"}>Founder - Owner</p>
                 </div>
               </div>
             </div>
@@ -330,7 +330,7 @@ export default function AboutPage(): JSX.Element {
                 </div>
                 <div className={"card-body text-center p-3"}>
                   <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Nohémie Rémy</h3>
-                  <p className={"fs-sm mb-0"}>Principal Consultant</p>
+                  <p className={"fs-sm mb-0"}>Founder - Instructor</p>
                 </div>
               </div>
             </div>
@@ -357,7 +357,7 @@ export default function AboutPage(): JSX.Element {
                 </div>
                 <div className={"card-body text-center p-3"}>
                   <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Lauren Fortier</h3>
-                  <p className={"fs-sm mb-0"}>UX Designer</p>
+                  <p className={"fs-sm mb-0"}>Founder - Instructor</p>
                 </div>
               </div>
             </div>
@@ -384,7 +384,7 @@ export default function AboutPage(): JSX.Element {
                 </div>
                 <div className={"card-body text-center p-3"}>
                   <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>John Gonzalez</h3>
-                  <p className={"fs-sm mb-0"}>Product Manager</p>
+                  <p className={"fs-sm mb-0"}>Founder - Instructor</p>
                 </div>
               </div>
             </div>
@@ -411,7 +411,7 @@ export default function AboutPage(): JSX.Element {
                 </div>
                 <div className={"card-body text-center p-3"}>
                   <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Aletta Maslova</h3>
-                  <p className={"fs-sm mb-0"}>VP of Strategy</p>
+                  <p className={"fs-sm mb-0"}>Professional Dancer - Instructor</p>
                 </div>
               </div>
             </div>
@@ -438,34 +438,7 @@ export default function AboutPage(): JSX.Element {
                 </div>
                 <div className={"card-body text-center p-3"}>
                   <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Barbara Bondariuk</h3>
-                  <p className={"fs-sm mb-0"}>Co-Founder</p>
-                </div>
-              </div>
-            </div>
-
-            {/* Item */}
-            <div className={"col"}>
-              <div className={"card card-hover border-0 bg-transparent"}>
-                <div className={"position-relative"}>
-                  <img src={"/assets/img/team/30.jpg"} className={"rounded-3"} alt={"Tito Orunesajo"} />
-                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
-                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
-                    <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
-                        <i className={"bx bxl-facebook"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div className={"card-body text-center p-3"}>
-                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Tito Orunesajo</h3>
-                  <p className={"fs-sm mb-0"}>Strategic Advisor</p>
+                  <p className={"fs-sm mb-0"}>Professional Dancer - Instructor</p>
                 </div>
               </div>
             </div>
@@ -492,35 +465,49 @@ export default function AboutPage(): JSX.Element {
                 </div>
                 <div className={"card-body text-center p-3"}>
                   <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Virginia Mott Devaney</h3>
-                  <p className={"fs-sm mb-0"}>Senior Project Manager</p>
+                  <p className={"fs-sm mb-0"}>Intermediate Instructor</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Item */}
+            <div className={"col"}>
+              <div className={"card card-hover border-0 bg-transparent"}>
+                <div className={"position-relative"}>
+                  <img src={"/assets/img/team/30.jpg"} className={"rounded-3"} alt={"Tito Orunesajo"} />
+                  <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
+                    <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
+                    <div className={"position-relative d-flex zindex-2"}>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                        <i className={"bx bxl-facebook"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
+                        <i className={"bx bxl-linkedin"}></i>
+                      </a>
+                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
+                        <i className={"bx bxl-twitter"}></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className={"card-body text-center p-3"}>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Tito Orunesajo</h3>
+                  <p className={"fs-sm mb-0"}>Intermediate Instructor</p>
                 </div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Locations */}
-        <section className={"container mb-5 "} id="location">
-          <div className={"pt-2 pt-sm-4 pb-md-3 mb-4 mt-lg-1 mt-xl-3 mx-auto text-center"} style={{ "maxWidth": "47rem" }}>
-            <h2 className={"h1 mb-4"}>Our party locations every week</h2>
-            <p className={"mb-3"}>Congue gravida vel imperdiet rutrum lectus felis purus blandit ullamcorper. In eleifend in ultrices ultrices aliquam augue praesent.</p>
-          </div>
-
-          {/* Map */}
-          <div className={"mb-4 pb-2"}>
-            <img src={"/assets/img/about/map-light.png"} alt={"Map"} className={"d-dark-mode-none d-block"} />
-            <img src={"/assets/img/about/map-dark.png"} alt={"Map"} className={"d-dark-mode-block d-none"} />
-          </div>
-        </section>
 
         {/* Stats + Partners */}
         <section className={"bg-secondary mb-5"} id="partners">
           <div className={"container pt-5"}>
             <div className={"row align-items-center gy-5 pt-2 pt-sm-3 pt-md-4"}>
               <div className={"col-lg-5 text-lg-start text-center"}>
-                <h2 className={"h1 mb-4 pb-lg-2"}>Our event structure welcomes newcomers and retains our regulars</h2>
-                <p className={"mb-4 pb-1 pb-sm-2 pb-lg-3"}>In blandit luctus proin mauris a commodo, dolor diam tempus, aenean magna fusce eu. Id porttitor aliquam eget aliquet sagittis eu aut diam ut phasellus sed convallis iaculis neque ultricies convallis sed enim</p>
-                <a href={"contacts-v2.html"} className={"btn btn-primary"}>Contact us</a>
+                <h2 className={"h1 mb-4 pb-lg-2"}>Dancing for a Greater Impact: Our Partnerships</h2>
+                <p className={"mb-4 pb-1 pb-sm-2 pb-lg-3"}>We team up with local partners and charities to raise funds, sponsor prizes, and shine a spotlight on meaningful causes. Through dance and community events, we bring people together to support the amazing work they do.</p>
+                <a href={"/contact"} className={"btn btn-primary"}>Contact us</a>
               </div>
               <div className={"col-lg-6 offset-lg-1"}>
                 <div className={"row row-cols-sm-2 row-cols-1 g-4 align-items-center"}>
@@ -561,7 +548,7 @@ export default function AboutPage(): JSX.Element {
                     <div className={"card border-0 mt-4"}>
                       <div className={"card-body m-xl-3 m-1 bg-repeat-0 bg-position-top-end"} style={{ "backgroundImage": "url(/assets/img/about/graph.svg)" }}>
                         <h5 className={"mb-3 fs-lg fw-normal lh-1 mt-5"}>
-                          <span className={"h1 d-block w-100 mb-0"}>+12k</span>
+                          <span className={"h1 d-block w-100 mb-0"}>20+</span>
                           partners and sponsors
                         </h5>
                       </div>
@@ -620,6 +607,48 @@ export default function AboutPage(): JSX.Element {
 
               {/* Pagination (bullets) */}
               <div className={"swiper-pagination position-relative pt-2 mt-4"}></div>
+            </div>
+          </div>
+        </section>
+
+
+        {/* Locations */}
+        <section className={"container pt-5 mb-5"} id="location">
+          <div className={"row pb-xl-3"}>
+            <div className={"col-md-6 pb-2 pb-md-0 mb-4 mb-md-0"}>
+              <div className={"gallery rounded-3 shadow-sm"}>
+                <a href={"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2802.217609623138!2d-75.7354418237303!3d45.3847809710729!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce069c41d38c1d%3A0x55ec39f8b3748d47!2sAmigos%20Sports%20Bar!5e0!3m2!1sen!2sca!4v1789057630156!5m2!1sen!2sca"} data-iframe={"true"} className={"gallery-item rounded-3"} data-sub-html={"<h6 class=\"fs-sm text-light\">Amigo’s, 858 Merivale Rd, Ottawa, ON</h6>"}>
+                  <img src={"/assets/img/landing/medical/map.jpg"} alt={"Map cover"} />
+                  <div className={"gallery-item-caption fs-sm fw-medium"}>Expand the map</div>
+                </a>
+              </div>
+            </div>
+            <div className={"col-xl-5 col-md-6 offset-xl-1"}>
+              <h2 className={"h1 pb-4 mb-1 mb-lg-3"}>Two Locations for Tuesdays and Thursdays</h2>
+              <ul className={"list-unstyled pb-3 mb-0 mb-lg-3"}>
+                <li className={"d-flex mb-3"}>
+                  <i className={"bx bx-map text-muted fs-xl mt-1 me-2"}></i>
+                  Tuesday: 858 Merivale Rd, Ottawa
+                  <br />
+                  Thursday: 174 Rue Wilbrod St, Ottawa
+                </li>
+                <li className={"d-flex mb-3"}>
+                  <i className={"bx bx-phone-call text-muted fs-xl mt-1 me-2"}></i>
+                  (613) 620-6176
+                </li>
+                <li className={"d-flex mb-3"}>
+                  <i className={"bx bx-time text-muted fs-xl mt-1 me-2"}></i>
+                  <div>
+                    <div><span className={"text-dark fw-semibold me-1"}>Tuesdays:</span>6:30 pm – 12:00 am</div>
+                    <div><span className={"text-dark fw-semibold me-1"}>Thursdays:</span>7:00 pm – 12:00 am</div>
+                  </div>
+                </li>
+                <li className={"d-flex mb-3"}>
+                  <i className={"bx bx-envelope text-muted fs-xl mt-1 me-2"}></i>
+                  vibesalsa@gmail.com
+                </li>
+              </ul>
+              <a href={"/checkout"} className={"btn btn-primary shadow-primary btn-lg"}>Book your class today</a>
             </div>
           </div>
         </section>
@@ -813,6 +842,8 @@ export default function AboutPage(): JSX.Element {
             </div>
           </div>
         </section>
+
+
       </main>
 
       {/* Footer */}

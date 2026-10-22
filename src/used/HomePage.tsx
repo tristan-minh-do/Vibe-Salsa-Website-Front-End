@@ -61,7 +61,7 @@ export default function LandingMedicalPage(): JSX.Element {
                   <li><strong className={"text-dark"}>Thursday:</strong> 7:00 pm – 12:00 a.m.</li>
                 </ul>
               </div>
-              <a href={"#locations"} className={"btn btn-primary btn-lg shadow-primary"}>View our locations now</a>
+              <a href={"/about#location"} className={"btn btn-primary btn-lg shadow-primary"}>View our locations now</a>
             </div>
           </div>
         </div>
@@ -84,7 +84,7 @@ export default function LandingMedicalPage(): JSX.Element {
                 <p className={"fs-sm mb-1"}>
                   A slow and sensual dance focusing on connection.
                 </p>
-                <a href={"/services#bachata"} className={"btn btn-link stretched-link px-0"}>
+                <a href={"/services#classes"} className={"btn btn-link stretched-link px-0"}>
                   Duration: 1 hour
                   <i className={"bx bx-right-arrow-alt fs-xl ms-1"}></i>
                 </a>
@@ -101,7 +101,7 @@ export default function LandingMedicalPage(): JSX.Element {
                 <p className={"fs-sm mb-1"}>
                   An energetic dance focusing on technique and rhythm.
                 </p>
-                <a href={"/services#salsa"} className={"btn btn-link stretched-link px-0"}>
+                <a href={"/services#classes"} className={"btn btn-link stretched-link px-0"}>
                   Duration: 1 hour
                   <i className={"bx bx-right-arrow-alt fs-xl ms-1"}></i>
                 </a>
@@ -116,7 +116,7 @@ export default function LandingMedicalPage(): JSX.Element {
               <div className={"card-body text-center text-sm-start text-md-center text-xxl-start pb-3 pb-sm-2 pb-md-3 pb-xxl-2"}>
                 <h3 className={"h5 mb-2 mt-n4 mt-sm-0 mt-md-n4 mt-xxl-0"}>Social Party</h3>
                 <p className={"fs-sm mb-1"}>The time to show off your new moves with people!</p>
-                <a href={"/services#social"} className={"btn btn-link stretched-link px-0"}>
+                <a href={"/services#socials"} className={"btn btn-link stretched-link px-0"}>
                   Duration: 1-3 hours
                   <i className={"bx bx-right-arrow-alt fs-xl ms-1"}></i>
                 </a>
@@ -153,7 +153,7 @@ export default function LandingMedicalPage(): JSX.Element {
           <div className={"col-lg-4 text-center text-lg-start pb-3 pb-lg-0 mb-4 mb-lg-0"}>
             <h2 className={"h1 mb-lg-4"}>Welcoming & Standout Classes</h2>
             <p className={"pb-4 mb-0 mb-lg-3"}>Taught by world-class professionals and veterans of Ottawa’s local dance community, our classes make learning feel natural, social, and fun. We appreciate your trust and presence and want to make sure you have a good time.</p>
-            <a href={"/services#packages"} className={"btn btn-primary shadow-primary btn-lg"}>View classes</a>
+            <a href={"/packages#packages"} className={"btn btn-primary shadow-primary btn-lg"}>View classes</a>
           </div>
           <div className={"col-xl-7 col-lg-8 offset-xl-1"}>
             <div className={"row row-cols-1 row-cols-md-2"}>
@@ -398,7 +398,7 @@ export default function LandingMedicalPage(): JSX.Element {
 
 
       {/* Latest news */}
-      <section className={"container py-5 mb-1 mb-md-4 mb-lg-5"}>
+      <section className={"container pb-5 mb-1 mb-md-4 mb-lg-5"}>
         <h2 className={"h1 text-center pt-1 pb-4 mb-1 mb-lg-3"}>Some of Our Reviews</h2>
         <div className={"position-relative px-xl-5"}>
           
@@ -531,47 +531,6 @@ export default function LandingMedicalPage(): JSX.Element {
         </div>
       </section>
 
-
-      {/* Contacts */}
-      <section className={"container mb-0 mb-md-4 mb-lg-5"} id="locations">
-        <div className={"row pb-xl-3"}>
-          <div className={"col-md-6 pb-2 pb-md-0 mb-4 mb-md-0"}>
-            <div className={"gallery rounded-3 shadow-sm"}>
-              <a href={"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2802.217609623138!2d-75.7354418237303!3d45.3847809710729!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce069c41d38c1d%3A0x55ec39f8b3748d47!2sAmigos%20Sports%20Bar!5e0!3m2!1sen!2sca!4v1789057630156!5m2!1sen!2sca"} data-iframe={"true"} className={"gallery-item rounded-3"} data-sub-html={"<h6 class=\"fs-sm text-light\">Amigo’s, 858 Merivale Rd, Ottawa, ON</h6>"}>
-                <img src={"/assets/img/landing/medical/map.jpg"} alt={"Map cover"} />
-                <div className={"gallery-item-caption fs-sm fw-medium"}>Expand the map</div>
-              </a>
-            </div>
-          </div>
-          <div className={"col-xl-5 col-md-6 offset-xl-1"}>
-            <h2 className={"h1 pb-4 mb-1 mb-lg-3"}>Two Locations for Tuesdays and Thursdays</h2>
-            <ul className={"list-unstyled pb-3 mb-0 mb-lg-3"}>
-              <li className={"d-flex mb-3"}>
-                <i className={"bx bx-map text-muted fs-xl mt-1 me-2"}></i>
-                Tuesday: 858 Merivale Rd, Ottawa
-                <br />
-                Thursday: 174 Rue Wilbrod St, Ottawa
-              </li>
-              <li className={"d-flex mb-3"}>
-                <i className={"bx bx-phone-call text-muted fs-xl mt-1 me-2"}></i>
-                (613) 620-6176
-              </li>
-              <li className={"d-flex mb-3"}>
-                <i className={"bx bx-time text-muted fs-xl mt-1 me-2"}></i>
-                <div>
-                  <div><span className={"text-dark fw-semibold me-1"}>Tuesdays:</span>6:30 pm – 12:00 am</div>
-                  <div><span className={"text-dark fw-semibold me-1"}>Thursdays:</span>7:00 pm – 12:00 am</div>
-                </div>
-              </li>
-              <li className={"d-flex mb-3"}>
-                <i className={"bx bx-envelope text-muted fs-xl mt-1 me-2"}></i>
-                vibesalsa@gmail.com
-              </li>
-            </ul>
-            <a href={"/checkout"} className={"btn btn-primary shadow-primary btn-lg"}>Book your class today</a>
-          </div>
-        </div>
-      </section>
     </main>
 
 
