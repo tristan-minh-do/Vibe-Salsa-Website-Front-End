@@ -34,11 +34,11 @@ export default function LandingMedicalPage(): JSX.Element {
               <p className={"fs-lg"}>Catch the vibe? <a href={"/prices"} className={"fw-medium"}>View our classes</a></p>
             </div>
             <div className={"col-xl-5 col-lg-6 offset-xl-1 position-relative zindex-5 mb-5 mb-lg-0"}>
-              <div className={"rellax card bg-primary border-0 shadow-primary py-2 p-sm-4 p-lg-5"} data-rellax-speed={"-1"} data-disable-parallax-down={"lg"}>
+              <div className={"rellax card glass-panel border-0 shadow-secondary py-2 p-sm-4 p-lg-5"} data-rellax-speed={"-1"} data-disable-parallax-down={"lg"}>
                 <div className={"card-body p-lg-3"}>
-                  <h2 className={"text-light pb-1 pb-md-3"}>Ottawa's Vibe Salsa</h2>
-                  <p className={"fs-lg text-light pb-2 pb-md-0 mb-4 mb-md-5"}>Discover salsa, bachata, and a welcoming Ottawa dance community. Learn at your own pace through differing class levels, meet great people from all walks of life, and bring your new moves straight to the social floor in a safe and supportive environment.</p>
-                  <a href={"/about"} className={"btn btn-light btn-lg"}>
+                  <h2 className={"text-primary pb-1 pb-md-3"}>Ottawa's Vibe Salsa</h2>
+                  <p className={"fs-lg pb-2 pb-md-0 mb-4 mb-md-5"}>Discover salsa, bachata, and a welcoming Ottawa dance community. Learn at your own pace through differing class levels, meet great people from all walks of life, and bring your new moves straight to the social floor in a safe and supportive environment.</p>
+                  <a href={"/about"} className={"btn btn-primary btn-lg"}>
                     About Us
                     <i className={"bx bx-right-arrow-alt lh-1 fs-4 ms-2 me-n2"}></i>
                   </a>
@@ -49,7 +49,7 @@ export default function LandingMedicalPage(): JSX.Element {
           <div className={"d-none d-lg-block"} style={{ "marginTop": "-165px" }}></div>
           <div className={"row align-items-end"}>
             <div className={"col-lg-6 d-none d-lg-block"}>
-              <img src={"/assets/img/landing/medical/hero-img-2.jpg"} className={"rellax rounded-3"} alt={"Image"} data-rellax-speed={"1.35"} data-disable-parallax-down={"md"} />
+              <img src={"/assets/img/vibe/IMG_5832.webp"} className={"rellax rounded-3"} alt={"Image"} data-rellax-speed={"1.35"} data-disable-parallax-down={"md"} />
             </div>
             <div className={"col-lg-6 d-flex flex-column flex-md-row align-items-center justify-content-between"}>
               <div className={"d-flex align-items-center ps-xl-5 mb-4 mb-md-0"}>
@@ -66,7 +66,7 @@ export default function LandingMedicalPage(): JSX.Element {
           </div>
         </div>
         <div className={"d-none d-lg-block position-absolute top-0 end-0 w-50 d-flex flex-column ps-3"} style={{ "height": "calc(100% - 108px)" }}>
-          <div className={"w-100 h-100 overflow-hidden bg-position-center bg-repeat-0 bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/landing/medical/hero-img-1.jpg)", "borderBottomLeftRadius": ".5rem" }}></div>
+          <div className={"w-100 h-100 overflow-hidden bg-position-center bg-repeat-0 bg-size-cover"} style={{ "backgroundImage": "url(/assets/img/vibe/IMG_4506-2.webp)", "borderBottomLeftRadius": ".5rem" }}></div>
         </div>
       </section>
 
@@ -243,10 +243,10 @@ export default function LandingMedicalPage(): JSX.Element {
                 {/* Swiper tabs */}
                 <div className={"swiper-tabs mx-auto"} style={{ "maxWidth": "526px" }}>
                   <div id={"image-1"} className={"swiper-tab active"}>
-                    <img src={"/assets/img/landing/medical/cta/01.jpg"} className={"rounded-3"} alt={"Image"} />
+                    <img src={"/assets/img/vibe/IMG_5089_resized.webp"} className={"rounded-3"} alt={"Image"} />
                   </div>
                   <div id={"image-2"} className={"swiper-tab"}>
-                    <img src={"/assets/img/landing/medical/cta/02.jpg"} className={"rounded-3"} alt={"Image"} />
+                    <img src={"/assets/img/vibe/IMG_5453_resized.webp"} className={"rounded-3"} alt={"Image"} />
                   </div>
                 </div>
               </div>
@@ -419,7 +419,7 @@ export default function LandingMedicalPage(): JSX.Element {
                 <div className={"swiper-slide h-auto pb-3"}>
                   <article className={"card h-100 border-0 shadow-sm mx-2"}>
                     <div className={"position-relative"}>
-                      <img src={"/assets/img/landing/medical/news/01.jpg"} className={"card-img-top"} alt={"Image"} />
+                      <img src={"/assets/img/vibe/IMG_5473_resized.webp"} className={"card-img-top"} alt={"Image"} />
                     </div>
                     <div className={"card-body pb-4"}>
                       <div className={"d-flex align-items-center justify-content-between mb-3"}>
@@ -446,7 +446,7 @@ export default function LandingMedicalPage(): JSX.Element {
                 <div className={"swiper-slide h-auto pb-3"}>
                   <article className={"card h-100 border-0 shadow-sm mx-2"}>
                     <div className={"position-relative"}>
-                      <img src={"/assets/img/landing/medical/news/02.jpg"} className={"card-img-top"} alt={"Image"} />
+                      <img src={"/assets/img/vibe/IMG_5058_resized.webp"} className={"card-img-top"} alt={"Image"} />
                     </div>
                     <div className={"card-body pb-4"}>
                       <div className={"d-flex align-items-center justify-content-between mb-3"}>
@@ -473,7 +473,7 @@ export default function LandingMedicalPage(): JSX.Element {
                 <div className={"swiper-slide h-auto pb-3"}>
                   <article className={"card h-100 border-0 shadow-sm mx-2"}>
                     <div className={"position-relative"}>
-                      <img src={"/assets/img/landing/medical/news/03.jpg"} className={"card-img-top"} alt={"Image"} />
+                      <img src={"/assets/img/vibe/IMG_4465-2_resized.webp"} className={"card-img-top"} alt={"Image"} />
                     </div>
                     <div className={"card-body pb-4"}>
                       <div className={"d-flex align-items-center justify-content-between mb-3"}>
@@ -500,7 +500,7 @@ export default function LandingMedicalPage(): JSX.Element {
                 <div className={"swiper-slide h-auto pb-3"}>
                   <article className={"card h-100 border-0 shadow-sm mx-2"}>
                     <div className={"position-relative"}>
-                      <img src={"/assets/img/landing/medical/news/04.jpg"} className={"card-img-top"} alt={"Image"} />
+                      <img src={"/assets/img/vibe/IMG_4568_resized.webp"} className={"card-img-top"} alt={"Image"} />
                     </div>
                     <div className={"card-body pb-4"}>
                       <div className={"d-flex align-items-center justify-content-between mb-3"}>

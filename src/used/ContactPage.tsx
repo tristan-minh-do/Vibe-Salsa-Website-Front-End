@@ -40,7 +40,7 @@ export default function ContactPage(): JSX.Element {
             <div className={"row justify-content-center pt-3 mt-3"}>
               <div className={"col-xl-6 col-lg-7 col-md-8 col-sm-10 text-center"}>
                 <h1 className={"mb-4"}>Get in Touch</h1>
-                <p className={"text-body fs-lg pb-3 mb-3"}>Have a project in mind? To request a quote contact us directly or fill out the form and let us know how we can help.</p>
+                <p className={"text-body fs-lg pb-3 mb-3"}>Not sure which class to try? Curious about private lessons, packages, or working together? Send us a message! We're never too far away.</p>
                 <div className={"d-flex justify-content-center"}>
                   <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook rounded-circle mx-2"} aria-label={"Facebook"}>
                     <i className={"bx bxl-facebook"}></i>
@@ -48,11 +48,8 @@ export default function ContactPage(): JSX.Element {
                   <a href={"#"} className={"btn btn-icon btn-secondary btn-instagram rounded-circle mx-2"} aria-label={"Instagram"}>
                     <i className={"bx bxl-instagram"}></i>
                   </a>
-                  <a href={"#"} className={"btn btn-icon btn-secondary btn-google rounded-circle mx-2"} aria-label={"Google"}>
-                    <i className={"bx bxl-google"}></i>
-                  </a>
-                  <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter rounded-circle mx-2"} aria-label={"Twitter"}>
-                    <i className={"bx bxl-twitter"}></i>
+                  <a href={"#"} className={"btn btn-icon btn-secondary btn-whatsapp rounded-circle mx-2"} aria-label={"WhatsApp"}>
+                    <i className={"bx bxl-whatsapp"}></i>
                   </a>
                 </div>
               </div>
@@ -78,7 +75,7 @@ export default function ContactPage(): JSX.Element {
                     <div className={"d-inline-block bg-secondary text-primary rounded-circle fs-3 lh-1 p-3 mb-3"}>
                       <i className={"bx bx-envelope"}></i>
                     </div>
-                    <p className={"pb-2 pb-sm-3 mb-3"}>Please feel free to drop us a line. We will respond as soon as possible.</p>
+                    <p className={"pb-2 pb-sm-3 mb-3"}>Please feel free to send us an email. We will respond as soon as possible.</p>
                   </div>
                   <div className={"card-footer border-0 p-0"}>
                     <a href={"mailto:email@example.com"} className={"btn btn-lg btn-primary"}>Send email</a>
@@ -88,12 +85,12 @@ export default function ContactPage(): JSX.Element {
                 <div className={"card w-sm-50 border-0 bg-transparent text-center px-sm-1 px-md-5"}>
                   <div className={"card-body p-0"}>
                     <div className={"d-inline-block bg-secondary text-primary rounded-circle fs-3 lh-1 p-3 mb-3"}>
-                      <i className={"bx bx-phone-call"}></i>
+                      <i className={"bx bx-group"}></i>
                     </div>
-                    <p className={"pb-2 pb-sm-3 mb-3"}>If you need immediate assistance feel free to call us any time.</p>
+                    <p className={"pb-2 pb-sm-3 mb-3"}>We are also available and active on our social media platforms.</p>
                   </div>
                   <div className={"card-footer border-0 p-0"}>
-                    <a href={"tel:4065550120"} className={"btn btn-lg btn-primary"}>Call us</a>
+                    <a href={"tel:4065550120"} className={"btn btn-lg btn-primary"}>DM us</a>
                   </div>
                 </div>
               </div>
@@ -112,12 +109,11 @@ export default function ContactPage(): JSX.Element {
                   {/* Item */}
                   <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
                     <h3 className={"accordion-header"}>
-                      <button className={"accordion-button shadow-none rounded-3"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-1"} aria-expanded={"true"} aria-controls={"q-1"}>What if I don't have any professional background?</button>
+                      <button className={"accordion-button shadow-none rounded-3"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-1"} aria-expanded={"true"} aria-controls={"q-1"}>Can I come if I've never danced before?</button>
                     </h3>
                     <div className={"accordion-collapse collapse show"} id={"q-1"} data-bs-parent={"#faq"}>
                       <div className={"accordion-body fs-sm pt-0"}>
-                        <p>Nunc duis id aenean gravida tincidunt eu, tempor ullamcorper. Viverra aliquam arcu, viverra et, cursus. Aliquet pretium cursus adipiscing gravida et consequat lobortis arcu velit. Nibh pharetra fermentum duis accumsan lectus non. Massa cursus molestie lorem scelerisque pellentesque. Nisi, enim, arcu purus gravida adipiscing euismod montes, duis egestas. Vehicula eu etiam quam tristique tincidunt suspendisse ut consequat.</p>
-                        <p>Ornare senectus fusce dignissim ut. Integer consequat in eu tortor, faucibus et lacinia posuere. Turpis sit viverra lorem suspendisse lacus aliquam auctor vulputate. Quis egestas aliquam nunc purus lacus, elit leo elit facilisi. Dignissim amet adipiscing massa integer.</p>
+                        <p>Absolutely! It’s normal to feel nervous and excited when learning something new, and our teachers understand. We’ve all been there! Vibe Salsa is a welcoming, judgment-free, bully-free space where you can ask questions, make mistakes, and build confidence. You don’t need to know the steps before you arrive. That’s what we’re here for!</p>
                       </div>
                     </div>
                   </div>
@@ -125,12 +121,11 @@ export default function ContactPage(): JSX.Element {
                   {/* Item */}
                   <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
                     <h3 className={"accordion-header"}>
-                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-2"} aria-expanded={"false"} aria-controls={"q-2"}>How is this different from other courses on the market?</button>
+                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-2"} aria-expanded={"false"} aria-controls={"q-2"}>Do I need a partner to join the class?</button>
                     </h3>
                     <div className={"accordion-collapse collapse"} id={"q-2"} data-bs-parent={"#faq"}>
                       <div className={"accordion-body fs-sm pt-0"}>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce in facilisis nibh. Vestibulum ac porttitor sapien. Curabitur laoreet malesuada gravida. Phasellus vehicula vestibulum consequat. Curabitur feugiat eget sem vitae laoreet. Fusce porttitor finibus tellus, quis condimentum nibh. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus vehicula malesuada magna at viverra. Fusce non est eget libero convallis fringilla suspendisse.</p>
-                        <p>Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. Dignissim amet adipiscing massa integer.</p>
+                        <p>No, you don’t need a partner to join! If you’re coming solo, our classes are a great way to meet new people while learning together. We rotate partners throughout the class, giving everyone a chance to dance with leads and followers of different heights, sizes, and styles. It’s all part of building confidence, becoming a more adaptable dancer, and getting to know the community!</p>
                       </div>
                     </div>
                   </div>
@@ -138,11 +133,11 @@ export default function ContactPage(): JSX.Element {
                   {/* Item */}
                   <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
                     <h3 className={"accordion-header"}>
-                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-3"} aria-expanded={"false"} aria-controls={"q-3"}>How much time does it take to do my homework per week? What if I don't like it?</button>
+                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-3"} aria-expanded={"false"} aria-controls={"q-3"}>What should I wear, and do I need dance shoes?</button>
                     </h3>
                     <div className={"accordion-collapse collapse"} id={"q-3"} data-bs-parent={"#faq"}>
                       <div className={"accordion-body fs-sm pt-0"}>
-                        <p>Suspendisse viverra volutpat eros. Curabitur in scelerisque lacus, quis fringilla sem. Nunc rutrum vel magna et ullamcorper. Sed consectetur augue vitae ligula consectetur, eu dapibus justo molestie. Phasellus sit amet metus magna. Sed tincidunt tempus felis vitae commodo. Etiam lobortis justo in elit pretium, sit amet aliquet tellus euismod. Curabitur in purus sed turpis aliquet pretium. Nunc ut magna tempus, iaculis sem id, vulputate ipsum. Etiam fermentum malesuada quam, in tempus purus pulvinar at. Vestibulum auctor congue pharetra. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nulla facilisi. Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. In hac habitasse platea dictumst. Nullam porta risus vitae lectus pellentesque interdum. Proin ac leo fermentum, volutpat odio ut, lacinia erat. Suspendisse potenti. Praesent vitae faucibus lectus. Sed tincidunt at ex id maximus. Morbi tristique ullamcorper velit, non cursus libero eleifend quis. Aliquam aliquam odio dui.</p>
+                        <p>Wear something comfortable that lets you move freely. Dance shoes aren’t necessary to get started—comfortable shoes that stay securely on your feet and allow you to turn easily will do.</p>
                       </div>
                     </div>
                   </div>
@@ -150,12 +145,12 @@ export default function ContactPage(): JSX.Element {
                   {/* Item */}
                   <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
                     <h3 className={"accordion-header"}>
-                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-4"} aria-expanded={"false"} aria-controls={"q-4"}>Is there any kind of certificate of completion?</button>
+                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-4"} aria-expanded={"false"} aria-controls={"q-4"}>How do I know which class level is right for me?</button>
                     </h3>
                     <div className={"accordion-collapse collapse"} id={"q-4"} data-bs-parent={"#faq"}>
                       <div className={"accordion-body fs-sm pt-0"}>
-                        <p>Nunc duis id aenean gravida tincidunt eu, tempor ullamcorper. Viverra aliquam arcu, viverra et, cursus. Aliquet pretium cursus adipiscing gravida et consequat lobortis arcu velit. Nibh pharetra fermentum duis accumsan lectus non. Massa cursus molestie lorem scelerisque pellentesque. Nisi, enim, arcu purus gravida adipiscing euismod montes, duis egestas. Vehicula eu etiam quam tristique tincidunt suspendisse ut consequat.</p>
-                        <p>Ornare senectus fusce dignissim ut. Integer consequat in eu tortor, faucibus et lacinia posuere. Turpis sit viverra lorem suspendisse lacus aliquam auctor vulputate. Quis egestas aliquam nunc purus lacus, elit leo elit facilisi. Dignissim amet adipiscing massa integer.</p>
+                        <p>If you’ve never danced before, our Newcomer VIP class will guide you through the basics and help you feel ready to get started. If you’ve danced before but aren’t sure where you fit, just ask one of our instructors! We’re happy to do a quick assessment and help you find the group where you’ll learn the most.</p>
+                        <p>Keep in mind that an instructor may ask you to move down a level during a lesson if you’re still building the skills needed for that class. This helps you strengthen your foundations, get more out of your learning, and keep both you and your dance partners safe.</p>
                       </div>
                     </div>
                   </div>
@@ -163,12 +158,13 @@ export default function ContactPage(): JSX.Element {
                   {/* Item */}
                   <div className={"accordion-item border-0 rounded-3 shadow-sm mb-3"}>
                     <h3 className={"accordion-header"}>
-                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-5"} aria-expanded={"false"} aria-controls={"q-5"}>YouTube is full of free tutorials, videos and courses. Why should I take any courses here?</button>
+                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-5"} aria-expanded={"false"} aria-controls={"q-5"}>What’s the difference between drop-ins, packages, and flex passes?</button>
                     </h3>
                     <div className={"accordion-collapse collapse"} id={"q-5"} data-bs-parent={"#faq"}>
                       <div className={"accordion-body fs-sm pt-0"}>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce in facilisis nibh. Vestibulum ac porttitor sapien. Curabitur laoreet malesuada gravida. Phasellus vehicula vestibulum consequat. Curabitur feugiat eget sem vitae laoreet. Fusce porttitor finibus tellus, quis condimentum nibh. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus vehicula malesuada magna at viverra. Fusce non est eget libero convallis fringilla suspendisse.</p>
-                        <p>Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. Dignissim amet adipiscing massa integer.</p>
+                        <p>Drop-ins give you paid entry to one evening’s lesson(s) and/or social, depending on the option you choose.</p>
+                        <p>Our 6-week packages help you save by prepaying for six weeks of classes and socials. These sessions run in repeating six-week cycles, and your package applies to that specific session. Missed classes are your responsibility and don’t carry over.</p>
+                        <p>Flex passes give you four entries for class(es) and/or socials, depending on your pass, and never expire! They’re a great option if you want to dance regularly but need more flexibility in your schedule.</p>
                       </div>
                     </div>
                   </div>
@@ -176,11 +172,11 @@ export default function ContactPage(): JSX.Element {
                   {/* Item */}
                   <div className={"accordion-item border-0 rounded-3 shadow-sm"}>
                     <h3 className={"accordion-header"}>
-                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-6"} aria-expanded={"false"} aria-controls={"q-6"}>What happens if I forget or lose my password?</button>
+                      <button className={"accordion-button shadow-none rounded-3 collapsed"} type={"button"} data-bs-toggle={"collapse"} data-bs-target={"#q-6"} aria-expanded={"false"} aria-controls={"q-6"}>Who should I contact about payments, missed classes, or package questions?</button>
                     </h3>
                     <div className={"accordion-collapse collapse"} id={"q-6"} data-bs-parent={"#faq"}>
                       <div className={"accordion-body fs-sm pt-0"}>
-                        <p>Suspendisse viverra volutpat eros. Curabitur in scelerisque lacus, quis fringilla sem. Nunc rutrum vel magna et ullamcorper. Sed consectetur augue vitae ligula consectetur, eu dapibus justo molestie. Phasellus sit amet metus magna. Sed tincidunt tempus felis vitae commodo. Etiam lobortis justo in elit pretium, sit amet aliquet tellus euismod. Curabitur in purus sed turpis aliquet pretium. Nunc ut magna tempus, iaculis sem id, vulputate ipsum. Etiam fermentum malesuada quam, in tempus purus pulvinar at. Vestibulum auctor congue pharetra. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nulla facilisi. Nunc dolor velit, interdum finibus bibendum vel, mattis a magna. Mauris mollis sapien ac mi aliquet varius. Proin nec est nibh. In hac habitasse platea dictumst. Nullam porta risus vitae lectus pellentesque interdum. Proin ac leo fermentum, volutpat odio ut, lacinia erat. Suspendisse potenti. Praesent vitae faucibus lectus. Sed tincidunt at ex id maximus. Morbi tristique ullamcorper velit, non cursus libero eleifend quis. Aliquam aliquam odio dui.</p>
+                        <p>Send us a message through our contact form, and we’ll help you sort it out! Include the class date or package you’re asking about, along with any relevant details, so we can assist you more easily. You can also stop by the front desk during our Tuesday or Thursday dance nights at the respective location to speak with us directly.</p>
                       </div>
                     </div>
                   </div>
@@ -195,8 +191,8 @@ export default function ContactPage(): JSX.Element {
           <div className={"container position-relative zindex-5 pb-2 pb-md-4 pb-lg-5"}>
             <div className={"row justify-content-center text-center pt-xl-2 pb-4 mb-1 mb-lg-3"}>
               <div className={"col-xl-6 col-lg-7 col-md-8 col-sm-11"}>
-                <h2 className={"mb-4"}>Let's Change the Game Together</h2>
-                <p className={"text-muted mb-0"}>Like what you have seen? Let’s get started. Just fill in a few details and we will get in touch as soon as possible.</p>
+                <h2 className={"mb-4"}>Message Us Through the Form Below</h2>
+                <p className={"text-muted mb-0"}>Just fill in a few details about who you are and what you're interested in and we will get in touch as soon as possible through the email you provide.</p>
               </div>
             </div>
             <div className={"row justify-content-center"}>
@@ -219,42 +215,7 @@ export default function ContactPage(): JSX.Element {
                   </div>
                   <div className={"col-sm-6 mb-4"}>
                     <label htmlFor={"phone"} className={"form-label"}>Phone</label>
-                    <input type={"text"} id={"phone"} className={"form-control"} data-format={"{\"numericOnly\": true, \"delimiters\": [\"+1 \", \" \", \" \"], \"blocks\": [0, 3, 3, 2]}"} placeholder={"+1 ___ ___ __"} />
-                  </div>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"city"} className={"form-label"}>City</label>
-                    <select id={"city"} className={"form-select"} required>
-                      <option value={""} disabled defaultChecked>Choose city</option>
-                      <option value={"Boston"}>Boston</option>
-                      <option value={"Chicago"}>Chicago</option>
-                      <option value={"Los Angeles"}>Los Angeles</option>
-                      <option value={"Miami"}>Miami</option>
-                      <option value={"New York"}>New York</option>
-                      <option value={"Philadelphia"}>Philadelphia</option>
-                    </select>
-                    <div className={"invalid-feedback"}>Please, choose your city!</div>
-                  </div>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"company"} className={"form-label"}>Your company</label>
-                    <input type={"text"} id={"company"} className={"form-control"} />
-                  </div>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"position"} className={"form-label"}>Your position</label>
-                    <select id={"position"} className={"form-select"}>
-                      <option value={"Owner"}>Owner</option>
-                      <option value={"CEO"}>CEO</option>
-                      <option value={"Manager"}>Manager</option>
-                      <option value={"Accountant"}>Accountant</option>
-                    </select>
-                  </div>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"people"} className={"form-label"}>People in company</label>
-                    <select id={"people"} className={"form-select"}>
-                      <option value={"0-10"}>0-10</option>
-                      <option value={"10-25"}>10-25</option>
-                      <option value={"25-50"}>25-50</option>
-                      <option value={"50-100"}>50-100</option>
-                    </select>
+                    <input type={"text"} id={"phone"} className={"form-control"} data-format={"{\"numericOnly\": true, \"delimiters\": [\"(\", \") \", \" \", \" \"], \"blocks\": [0, 3, 3, 4]}"} placeholder={"(___) ___ ____"} />
                   </div>
                   <div className={"col-12 mb-4"}>
                     <label htmlFor={"message"} className={"form-label"}>Message</label>
@@ -262,7 +223,7 @@ export default function ContactPage(): JSX.Element {
                     <div className={"invalid-feedback"}>Please, enter your message!</div>
                   </div>
                   <div className={"col-12 text-center pt-2 pt-md-3 pt-lg-4"}>
-                    <button type={"submit"} className={"btn btn-primary shadow-primary btn-lg"}>Send a request</button>
+                    <button type={"submit"} className={"btn btn-primary shadow-primary btn-lg"}>Send message</button>
                   </div>
                 </form>
               </div>

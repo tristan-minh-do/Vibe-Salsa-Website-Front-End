@@ -129,7 +129,7 @@ export default function PackagesPage(): JSX.Element {
                     Salsa & Bachata Classes (+ Social)
                     <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
                   </h2>
-                  <p className={"fs-sm text-body mb-0"}>Nisi, dis sed cursus eget pellentesque mattis. Odio eu proin aliquam a. Semper bibendum tellus non tellus, facilisi dignissim in quam massa. Aliquam, feugiat ut cum tellus, sit. Quis consectetur gravida ac ac lectus cursus egestas.</p>
+                  <p className={"fs-sm text-body mb-0"}>Take both salsa and bachata classes, then stay for the social included with your package. A full evening to work on both styles and practise what you’ve learned on the dance floor.</p>
                 </div>
               </button>
             </div>
@@ -145,7 +145,7 @@ export default function PackagesPage(): JSX.Element {
                     Salsa Class Only(+ Social)
                     <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
                   </h2>
-                  <p className={"fs-sm text-body mb-0"}>Id eget blandit sapien cras massa lectus lorem placerat. Quam dolor commodo fermentum bibendum dictumst. Risus pretium eget at viverra eget. Sit neque adipiscing malesuada blandit justo, quam.</p>
+                  <p className={"fs-sm text-body mb-0"}>Only have eyes for salsa? That’s okay! We won’t take it personally. Choose a salsa drop-in, package, or pass, and your social entry is included so you can keep dancing after class.</p>
                 </div>
               </button>
             </div>
@@ -161,7 +161,7 @@ export default function PackagesPage(): JSX.Element {
                     Bachata Class Only (+ Social)
                     <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
                   </h2>
-                  <p className={"fs-sm text-body mb-0"}>Nunc, justo, diam orci, dictum purus convallis risus. Suscipit hendrerit at egestas id id blandit interdum est. Integer fames placerat turpis pretium quis hac leo lacus. Orci, dictum nunc mus quis semper eu bibendum enim, morbi.</p>
+                  <p className={"fs-sm text-body mb-0"}>Bachata more your thing? You can stick with what you love. Choose a bachata drop-in, package, or pass, with the evening’s social included for when class ends and you’re not ready to leave.</p>
                 </div>
               </button>
             </div>
@@ -177,7 +177,7 @@ export default function PackagesPage(): JSX.Element {
                     Social Only
                     <i className={"bx bx-right-arrow-circle text-primary fs-3 ms-2"}></i>
                   </h2>
-                  <p className={"fs-sm text-body mb-0"}>Gravida eget euismod tempus diam dignissim quam. Dignissim magnis blandit faucibus convallis augue nisl, etiam. Feugiat ut molestie non arcu senectus sed. Diam pellentesque sit mattis nec amet varius nunc a sed.</p>
+                  <p className={"fs-sm text-body mb-0"}>Skip the classes and join us afterwards for social dancing. This option covers entry to the social, giving you time to dance, meet other dancers, and practise steps you already know. Come join us for the party!</p>
                 </div>
               </button>
             </div>
@@ -201,51 +201,51 @@ export default function PackagesPage(): JSX.Element {
                   <h3 className={"h5 mb-2 mb-md-3"}>Prices</h3>
                   <ul className={"d-md-none list-unstyled"}>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
-                      <span className={"text-dark fw-medium"}>Combo Flex Pass <span className={"badge bg-faded-success text-success fs-xs fw-normal"}>Good Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>Combo Flex Pass</a> <span className={"badge bg-faded-success text-success fs-xs fw-normal"}>Good Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
                       <span className={"fw-normal text-nowrap"}>$60</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>Bachata/Salsa Flex Pass <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>Bachata/Salsa Flex Pass</a> <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
                       <span className={"fw-normal text-nowrap"}>$40</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
-                      <span className={"text-dark fw-medium"}>Social Flex Pass <span className={"badge bg-faded-success text-success fs-xs fw-normal"}>Good Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>Social Flex Pass</a> <span className={"badge bg-faded-success text-success fs-xs fw-normal"}>Good Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
                       <span className={"fw-normal text-nowrap"}>$25</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>6-Week Combo Pass <span className={"badge bg-success fs-xs fw-normal"}>Best Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Combo Pass</a> <span className={"badge bg-success fs-xs fw-normal"}>Best Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
                       <span className={"fw-normal text-nowrap"}>$75</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
-                      <span className={"text-dark fw-medium"}>6-Week Bachata/Salsa Pass <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Bachata/Salsa Pass</a> <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
                       <span className={"fw-normal text-nowrap"}>$55</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>6-Week Social Pass <span className={"badge bg-success fs-xs fw-normal"}>Great Value</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Social Pass</a> <span className={"badge bg-success fs-xs fw-normal"}>Great Value</span></span>
                       <span className={"fw-normal text-nowrap"}>$30</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
-                      <span className={"text-dark fw-medium"}>Combo Drop-In</span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>Combo Drop-In</a></span>
                       <span className={"fw-normal text-nowrap"}>$22</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>Bachata/Salsa Drop-In <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>Bachata/Salsa Drop-In</a> <span className={"badge bg-danger fs-xs fw-normal"}>One Dance Only</span></span>
                       <span className={"fw-normal text-nowrap"}>$18</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
-                      <span className={"text-dark fw-medium"}>Social Drop-In <span className={"badge bg-warning text-dark fs-xs fw-normal"}>Popular</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>Social Drop-In</a> <span className={"badge bg-warning text-dark fs-xs fw-normal"}>Popular</span></span>
                       <span className={"fw-normal text-nowrap"}>$10</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>6-Week Combo Super Pass <span className={"badge bg-success fs-xs fw-normal"}>Best Value</span> <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Combo Super Pass</a> <span className={"badge bg-success fs-xs fw-normal"}>Best Value</span> <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
                       <span className={"fw-normal text-nowrap"}>$120</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
-                      <span className={"text-dark fw-medium"}>6-Week Bachata/Salsa Super Pass <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Bachata/Salsa Super Pass</a> <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
                       <span className={"fw-normal text-nowrap"}>$90</span>
                     </li>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2 bg-secondary"}>
-                      <span className={"text-dark fw-medium"}>6-Week Social Super Pass <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
+                      <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Social Super Pass</a> <span className={"badge bg-info fs-xs fw-normal"}>Both Days</span></span>
                       <span className={"fw-normal text-nowrap"}>$60</span>
                     </li>
                   </ul>
@@ -259,7 +259,7 @@ export default function PackagesPage(): JSX.Element {
           </div>
           <div className={"d-none d-md-block pt-5 mt-2 pb-4"}>
             <div className={"row g-0"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Combo Flex Pass <span className="badge bg-faded-success d-none d-lg-inline text-success fs-xs fw-normal">Good Value</span> <span className="badge bg-warning d-none d-lg-inline fs-xs fw-normal text-dark">Popular</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>Combo Flex Pass</a> <span className="badge bg-faded-success d-none d-lg-inline text-success fs-xs fw-normal">Good Value</span> <span className="badge bg-warning d-none d-lg-inline fs-xs fw-normal text-dark">Popular</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$8/class</div>
@@ -272,7 +272,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0 bg-secondary rounded-3"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Bachata/Salsa Flex Pass <span className="badge bg-danger d-none d-lg-inline fs-xs fw-normal">One Dance Only</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>Bachata/Salsa Flex Pass</a> <span className="badge bg-danger d-none d-lg-inline fs-xs fw-normal">One Dance Only</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4"}>$10/class</div>
@@ -284,7 +284,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Social Flex Pass <span className="badge bg-faded-success d-none d-lg-inline text-success fs-xs fw-normal">Good Value</span> <span className="badge bg-warning d-none d-lg-inline fs-xs fw-normal text-dark">Popular</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>Social Flex Pass</a> <span className="badge bg-faded-success d-none d-lg-inline text-success fs-xs fw-normal">Good Value</span> <span className="badge bg-warning d-none d-lg-inline fs-xs fw-normal text-dark">Popular</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4"}>$6/social</div>
@@ -296,7 +296,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0 bg-secondary rounded-3"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Combo Pass <span className="badge d-none d-lg-inline bg-success fs-xs fw-normal">Best Value</span> <span className="badge d-none d-lg-inline bg-warning fs-xs fw-normal text-dark">Popular</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Combo Pass</a> <span className="badge d-none d-lg-inline bg-success fs-xs fw-normal">Best Value</span> <span className="badge d-none d-lg-inline bg-warning fs-xs fw-normal text-dark">Popular</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4"}>$6/class</div>
@@ -308,7 +308,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Bachata/Salsa Pass <span className="badge d-none d-lg-inline bg-danger fs-xs fw-normal">One Dance Only</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Bachata/Salsa Pass</a> <span className="badge d-none d-lg-inline bg-danger fs-xs fw-normal">One Dance Only</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4"}>$9/class</div>
@@ -320,7 +320,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0 bg-secondary rounded-3"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Social Pass <span className="badge d-none d-lg-inline bg-success fs-xs fw-normal">Great Value</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Social Pass</a> <span className="badge d-none d-lg-inline bg-success fs-xs fw-normal">Great Value</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4"}>$5/social</div>
@@ -332,7 +332,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Combo Drop-In</div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>Combo Drop-In</a></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$11/class</div>
@@ -344,7 +344,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0 bg-secondary rounded-3"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Bachata/Salsa Drop-In <span className="badge bg-danger d-none d-lg-inline fs-xs fw-normal">One Dance Only</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>Bachata/Salsa Drop-In</a> <span className="badge bg-danger d-none d-lg-inline fs-xs fw-normal">One Dance Only</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$18/class</div>
@@ -356,7 +356,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>Social Drop-In <span className="badge bg-warning d-none d-lg-inline text-dark fs-xs fw-normal">Popular</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>Social Drop-In</a> <span className="badge bg-warning d-none d-lg-inline text-dark fs-xs fw-normal">Popular</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$10/social</div>
@@ -368,7 +368,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0 bg-secondary rounded-3"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Combo Super Pass <span className="badge bg-success d-none d-lg-inline fs-xs fw-normal">Best Value</span> <span className="badge bg-info d-none d-lg-inline fs-xs fw-normal">Both Days</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Combo Super Pass</a> <span className="badge bg-success d-none d-lg-inline fs-xs fw-normal">Best Value</span> <span className="badge bg-info d-none d-lg-inline fs-xs fw-normal">Both Days</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$5/class</div>
@@ -380,7 +380,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Bachata/Salsa Super Pass <span className="badge bg-info fs-xs fw-normal d-none d-lg-inline">Both Days</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Bachata/Salsa Super Pass</a> <span className="badge bg-info fs-xs fw-normal d-none d-lg-inline">Both Days</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$8/class</div>
@@ -392,7 +392,7 @@ export default function PackagesPage(): JSX.Element {
               </div>
             </div>
             <div className={"row g-0 bg-secondary rounded-3"}>
-              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}>6-Week Social Super Pass <span className="badge bg-info fs-xs fw-normal d-none d-lg-inline">Both Days</span></div>
+              <div className={"col-md-4 text-dark fw-semibold ps-4 pe-2 py-4"}><a href={"/shop"} className={"text-decoration-none"}>6-Week Social Super Pass</a> <span className="badge bg-info fs-xs fw-normal d-none d-lg-inline">Both Days</span></div>
               <div className={"col-md-8 text-center d-flex"}>
                 <div className={"row row-cols-3 g-0 w-100 align-items-stretch"}>
                   <div className={"col px-2 py-4 d-flex align-items-center justify-content-center"}>$5/social</div>

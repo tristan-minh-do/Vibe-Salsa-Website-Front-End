@@ -54,13 +54,13 @@ export default function AboutPage(): JSX.Element {
             {/* Gallery */}
             <div className={"row g-md-4 g-3"}>
               <div className={"col-md-6"}>
-                <img src={"/assets/img/about/hero/05.jpg"} alt={"Hero image"} className={"rounded-3"} />
+                <img src={"/assets/img/vibe/IMG_5603_resized.webp"} alt={"Hero image"} className={"rounded-3"} />
               </div>
               <div className={"col-md-3 col-6 d-md-block d-none mt-5 pt-3 pt-xl-4"}>
-                <img src={"/assets/img/about/hero/06.jpg"} alt={"Hero image"} className={"rounded-3"} />
+                <img src={"/assets/img/vibe/IMG_5519_resized.webp"} alt={"Hero image"} className={"rounded-3"} />
               </div>
               <div className={"col-md-3 col-6 d-md-block d-none"}>
-                <img src={"/assets/img/about/hero/07.jpg"} alt={"Hero image"} className={"rounded-3"} />
+                <img src={"/assets/img/vibe/IMG_5282_resized.webp"} alt={"Hero image"} className={"rounded-3"} />
               </div>
             </div>
           </div>

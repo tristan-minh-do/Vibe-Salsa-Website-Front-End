@@ -1,4 +1,5 @@
 import type { CSSProperties, JSX } from 'react'
+import { useLocation} from 'react-router-dom'
 
 
 type HomeNavbarProps = {
@@ -7,6 +8,9 @@ type HomeNavbarProps = {
 
 /** Homepage header extracted from HomePage. */
 export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
+  const location = useLocation()
+  var currentPath = location.pathname
+  
   return (
     <header className={"header navbar navbar-expand-lg navbar-sticky " + (props.type === "relative" ? "position-relative" : "position-absolute")}>
       <div className={"container px-3"}>
@@ -53,7 +57,7 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
               <li className={"nav-item dropdown"}>
                 <a href={"/packages"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Packages</a>
                 <ul className={"dropdown-menu"}>
-                  <li><a href={"/packages#comparisons"} className={"dropdown-item"}>Drop-Ins</a></li>
+                  <li><a href={"/packages#comparison"} className={"dropdown-item"}>Drop-Ins</a></li>
                   <li><a href={"/packages#packages"} className={"dropdown-item"}>By Classes</a></li>
                   <li><a href={"/packages#prices"} className={"dropdown-item"}>By Prices</a></li>
                 </ul>

@@ -20,3 +20,20 @@
 .font-inter {
   font-family: "Inter", sans-serif;
 }
+
+.glass-panel {
+  /* Semi-transparent background color */
+  background: rgba(255, 255, 255, 0.8); 
+  
+  /* The core frosting effect */
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+  /* Subtle highlight border to emulate glass edges */
+  border: 3px solid rgba(255, 255, 255, 0.35); 
+
+  /* Soft shadow to separate from background graphics */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15); 
+
+  border-radius: 1rem;
+}

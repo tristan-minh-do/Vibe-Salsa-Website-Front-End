@@ -113,7 +113,7 @@ export default function ShopPage(): JSX.Element {
         </div>
 
         {/* Pagination: Basic example */}
-        <nav className={""} aria-label={"Page navigation example"}>
+        <nav className={"mb-5"} aria-label={"Page navigation example"}>
           <ul className={"pagination justify-content-center"}>
             <li className={"page-item disabled"}>
               <span className={"page-link"}>
@@ -135,6 +135,8 @@ export default function ShopPage(): JSX.Element {
             </li>
           </ul>
         </nav>
+
+
       </section>
     </main>
 

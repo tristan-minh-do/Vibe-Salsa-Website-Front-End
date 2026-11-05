@@ -236,49 +236,36 @@ export default function ServicesPage(): JSX.Element {
             </div>
             <div className={"col-md-6 ordr-md-1"}>
               <h2 className={"h3 mb-sm-4"}>Vibe Academy</h2>
-              <ul className={"list-unstyled d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>
-                <li className={"d-flex align-items-center mb-2"}>
-                  <i className={"bx bx-check lead text-primary me-2"}></i>
-                  Sagittis quam egestas sit sit convallis turpis sit augue interdum morbi.
-                </li>
-                <li className={"d-flex align-items-center mb-2"}>
-                  <i className={"bx bx-check lead text-primary me-2"}></i>
-                  Sollicitudin cursus habitasse adipiscing est sed aenean sapien.
-                </li>
-                <li className={"d-flex align-items-center"}>
-                  <i className={"bx bx-check lead text-primary me-2"}></i>
-                  At arcu arcu morbi scelerisque nibh. Quam velit fermentum porta facilisi massa.
-                </li>
-              </ul>
+              <p className={"d-md-none d-xl-block pb-2 pb-md-3 mb-3"}>Vibe Academy with John Gonzales is a progressive dance program with a limited number of couples. The same group works through a set pattern, building complexity over successive lessons. Smaller classes allow for more focused instruction and individual feedback as dancers progress together.</p>
               <div className={"border rounded-3 mb-4 mb-lg-5"}>
                 <div className={"row row-cols-1 row-cols-sm-2 g-0"}>
                   <div className={"col d-flex align-items-center border-end-sm border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/insurance.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
                       <h3 className={"h6 mb-0"}>Smaller Class</h3>
-                      <p className={"fs-xs mb-0"}>Nunc dui aliquam volutpat augue.</p>
+                      <p className={"fs-xs mb-0"}>More attention for each dancer</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-bottom p-3"}>
                     <img src={"/assets/img/services/icons/banking.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
                       <h3 className={"h6 mb-0"}>Progressive Growth</h3>
-                      <p className={"fs-xs mb-0"}>Habitasse adipiscing aenean sapien.</p>
+                      <p className={"fs-xs mb-0"}>Build complex moves over time</p>
                     </div>
                   </div>
                   <div className={"col d-flex align-items-center border-end-sm p-3"}>
                     <img src={"/assets/img/services/icons/payments.svg"} width={48} alt={"Icon"} />
                     <div className={"ps-2 ms-1"}>
                       <h3 className={"h6 mb-0"}>Consistent Group</h3>
-                      <p className={"fs-xs mb-0"}>At faucibus molestie egestas sed.</p>
+                      <p className={"fs-xs mb-0"}>Learn alongside the same group</p>
                     </div>
                   </div>
                 </div>
               </div>
               <div className={"d-flex flex-column flex-sm-row"}>
-                <a href={"#"} className={"btn btn-primary mb-3 mb-sm-0 me-sm-3"}>Send request</a>
-                <a href={"#"} className={"btn btn-outline-primary"}>
-                  Learn more
+                <a href={"/packages#packages"} className={"btn btn-primary mb-3 mb-sm-0 me-sm-3 disabled"}>Next Session: TBD</a>
+                <a href={"/shop"} className={"btn btn-outline-primary"}>
+                  See availability
                   <i className={"bx bx-right-arrow-alt fs-xl ms-2 me-n1"}></i>
                 </a>
               </div>

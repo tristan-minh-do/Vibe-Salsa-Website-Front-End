@@ -52,7 +52,7 @@ export default function DarkNavbar(props: DarkNavbarProps): JSX.Element {
               <li className={"nav-item dropdown"}>
                 <a href={"/packages"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Packages</a>
                 <ul className={"dropdown-menu dropdown-menu-dark"}>
-                  <li><a href={"/packages#comparisons"} className={"dropdown-item"}>Drop-Ins</a></li>
+                  <li><a href={"/packages#comparison"} className={"dropdown-item"}>Drop-Ins</a></li>
                   <li><a href={"/packages#packages"} className={"dropdown-item"}>By Classes</a></li>
                   <li><a href={"/packages#prices"} className={"dropdown-item"}>By Prices</a></li>
                 </ul>
