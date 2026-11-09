@@ -285,7 +285,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/24.jpg"} className={"rounded-3"} alt={"James Splinter"} />
+                  <img src={"/assets/img/vibe/IMG_3121_resized.webp"} className={"rounded-3"} alt={"James Splinter"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
@@ -312,7 +312,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/25.jpg"} className={"rounded-3"} alt={"Nohémie Rémy"} />
+                  <img src={"/assets/img/vibe/IMG_3078_resized.webp"} className={"rounded-3"} alt={"Nohémie Rémy"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
@@ -339,7 +339,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/26.jpg"} className={"rounded-3"} alt={"Lauren Fortier"} />
+                  <img src={"/assets/img/vibe/IMG_5708_resized.webp"} className={"rounded-3"} alt={"Lauren Fortier"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
@@ -366,7 +366,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/27.jpg"} className={"rounded-3"} alt={"John Gonzalez"} />
+                  <img src={"/assets/img/vibe/IMG_3003_resized.webp"} className={"rounded-3"} alt={"John Gonzalez"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
@@ -393,7 +393,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/28.jpg"} className={"rounded-3"} alt={"Aletta Maslova"} />
+                  <img src={"/assets/img/vibe/IMG_6250_resized.webp"} className={"rounded-3"} alt={"Aletta Maslova"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
@@ -420,7 +420,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/29.jpg"} className={"rounded-3"} alt={"Barbara Bondariuk"} />
+                  <img src={"/assets/img/vibe/IMG_6244_resized.webp"} className={"rounded-3"} alt={"Barbara Bondariuk"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
@@ -447,7 +447,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/31.jpg"} className={"rounded-3"} alt={"Virginia Mott Devaney"} />
+                  <img src={"/assets/img/vibe/IMG_6265_resized.webp"} className={"rounded-3"} alt={"Emilie Moreau"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
@@ -464,7 +464,7 @@ export default function AboutPage(): JSX.Element {
                   </div>
                 </div>
                 <div className={"card-body text-center p-3"}>
-                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Virginia Mott Devaney</h3>
+                  <h3 className={"fs-lg fw-semibold pt-1 mb-2"}>Emilie Moreau</h3>
                   <p className={"fs-sm mb-0"}>Intermediate Instructor</p>
                 </div>
               </div>
@@ -474,7 +474,7 @@ export default function AboutPage(): JSX.Element {
             <div className={"col"}>
               <div className={"card card-hover border-0 bg-transparent"}>
                 <div className={"position-relative"}>
-                  <img src={"/assets/img/team/30.jpg"} className={"rounded-3"} alt={"Tito Orunesajo"} />
+                  <img src={"/assets/img/vibe/IMG_2530_resized.webp"} className={"rounded-3"} alt={"Tito Orunesajo"} />
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>

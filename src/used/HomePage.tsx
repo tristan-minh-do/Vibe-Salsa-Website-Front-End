@@ -78,7 +78,7 @@ export default function LandingMedicalPage(): JSX.Element {
           {/* Item */}
           <div className={"col"}>
             <div className={"card flex-column flex-sm-row flex-md-column flex-xxl-row align-items-center card-hover border-primary h-100"}>
-              <img src={"/assets/img/landing/medical/icons/doctor.svg"} width={168} alt={"Doctor icon"} />
+              <img src={"/assets/img/svgs/bachata.svg"} className="p-4" width={168} alt={"Doctor icon"} />
               <div className={"card-body text-center text-sm-start text-md-center text-xxl-start pb-3 pb-sm-2 pb-md-3 pb-xxl-2"}>
                 <h3 className={"h5 mb-2 mt-n4 mt-sm-0 mt-md-n4 mt-xxl-0"}>Bachata Class</h3>
                 <p className={"fs-sm mb-1"}>
@@ -95,7 +95,7 @@ export default function LandingMedicalPage(): JSX.Element {
           {/* Item */}
           <div className={"col"}>
             <div className={"card flex-column flex-sm-row flex-md-column flex-xxl-row align-items-center card-hover border-primary h-100"}>
-              <img src={"/assets/img/landing/medical/icons/ambulance.svg"} width={168} alt={"Ambulance icon"} />
+              <img src={"/assets/img/svgs/salsa.svg"} className="p-4" width={168} alt={"Ambulance icon"} />
               <div className={"card-body text-center text-sm-start text-md-center text-xxl-start pb-3 pb-sm-2 pb-md-3 pb-xxl-2"}>
                 <h3 className={"h5 mb-3 mt-n4 mt-sm-0 mt-md-n4 mt-xxl-0"}>Salsa Class</h3>
                 <p className={"fs-sm mb-1"}>
@@ -112,7 +112,7 @@ export default function LandingMedicalPage(): JSX.Element {
           {/* Item */}
           <div className={"col"}>
             <div className={"card flex-column flex-sm-row flex-md-column flex-xxl-row align-items-center card-hover border-primary h-100"}>
-              <img src={"/assets/img/landing/medical/icons/virus.svg"} width={168} alt={"Virus icon"} />
+              <img src={"/assets/img/svgs/social.svg"} className="p-4" width={168} alt={"Virus icon"} />
               <div className={"card-body text-center text-sm-start text-md-center text-xxl-start pb-3 pb-sm-2 pb-md-3 pb-xxl-2"}>
                 <h3 className={"h5 mb-2 mt-n4 mt-sm-0 mt-md-n4 mt-xxl-0"}>Social Party</h3>
                 <p className={"fs-sm mb-1"}>The time to show off your new moves with people!</p>
@@ -161,21 +161,21 @@ export default function LandingMedicalPage(): JSX.Element {
                 <div className={"card card-hover bg-secondary border-0 mb-4"}>
                   <div className={"card-body d-flex align-items-start"}>
                     <div className={"flex-shrink-0 bg-light rounded-3 p-3"}>
-                      <img src={"/assets/img/landing/medical/services/cardiology.svg"} width={28} alt={"Icon"} />
+<svg  xmlns="http://www.w3.org/2000/svg" width={36} height={36} fill={"#adb0c1"} viewBox={"0 0 24 24"}>{/* Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free */}<path d="m20.42 6.11-7.97-4c-.28-.14-.62-.14-.9 0l-7.97 4c-.31.15-.51.45-.55.79-.01.11-.96 10.76 8.55 15.01a.98.98 0 0 0 .82 0C21.91 17.66 20.97 7 20.95 6.9a.98.98 0 0 0-.55-.79ZM12 19.9C5.26 16.63 4.94 9.64 5 7.64l7-3.51 7 3.51c.04 1.99-.33 9.02-7 12.26"></path><path d="m11 12.59-1.29-1.3-1.42 1.42 2.71 2.7 4.71-4.7-1.42-1.42z"></path></svg>
                     </div>
                     <div className={"ps-4"}>
                       <h3 className={"h5 pb-2 mb-1"}>Beginner Friendly</h3>
-                      <p className={"pb-2 mb-1"}>No experience, no partner, no problem. We help newcomers get started with basics.</p>
+                      <p className={"pb-2 mb-1"}>No experience, no problem. We help newcomers get started with the basics.</p>
                     </div>
                   </div>
                 </div>
                 <div className={"card card-hover bg-secondary border-0 mb-4"}>
                   <div className={"card-body d-flex align-items-start"}>
                     <div className={"flex-shrink-0 bg-light rounded-3 p-3"}>
-                      <img src={"/assets/img/landing/medical/services/scalpel.svg"} width={28} alt={"Icon"} />
+                    <svg  xmlns="http://www.w3.org/2000/svg" width={36} height={36} fill={"#adb0c1"} viewBox={"0 0 24 24"}>{/* Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free */}<path d="M19.5 3h-5c-.83 0-1.5.67-1.5 1.5v15c0 .83.67 1.5 1.5 1.5h5c.83 0 1.5-.67 1.5-1.5v-15c0-.83-.67-1.5-1.5-1.5M19 19h-4V5h4zM4.5 11h5c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5h-5C3.67 3 3 3.67 3 4.5v5c0 .83.67 1.5 1.5 1.5M5 5h4v4H5zm-.5 16h5c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5h-5c-.83 0-1.5.67-1.5 1.5v5c0 .83.67 1.5 1.5 1.5m.5-6h4v4H5z"></path></svg>
                     </div>
                     <div className={"ps-4"}>
-                      <h3 className={"h5 pb-2 mb-1"}>Structured Curriculum</h3>
+                      <h3 className={"h5 pb-2 mb-1"}>Structured Lessons</h3>
                       <p className={"pb-2 mb-1"}>Thoughtfully designed lessons that make every class easy to follow.</p>
                     </div>
                   </div>
@@ -183,7 +183,7 @@ export default function LandingMedicalPage(): JSX.Element {
                 <div className={"card card-hover bg-secondary border-0 mb-4"}>
                   <div className={"card-body d-flex align-items-start"}>
                     <div className={"flex-shrink-0 bg-light rounded-3 p-3"}>
-                      <img src={"/assets/img/landing/medical/services/x-ray.svg"} width={28} alt={"Icon"} />
+                    <svg  xmlns="http://www.w3.org/2000/svg" width={36} height={36} fill={"#adb0c1"} viewBox={"0 0 24 24"}>{/* Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free */}<path d="M4 2H2v19c0 .55.45 1 1 1h19v-2H4z"></path><path d="M15.4 12.8c.4.3.96.26 1.31-.09l5-5L20.3 6.3l-4.39 4.39-3.31-2.48c-.4-.3-.96-.26-1.31.09l-6 6 1.41 1.41 5.39-5.39z"></path></svg>
                     </div>
                     <div className={"ps-4"}>
                       <h3 className={"h5 pb-2 mb-1"}>Progressive Learning</h3>
@@ -196,33 +196,33 @@ export default function LandingMedicalPage(): JSX.Element {
                 <div className={"card card-hover bg-secondary border-0 mb-4"}>
                   <div className={"card-body d-flex align-items-start"}>
                     <div className={"flex-shrink-0 bg-light rounded-3 p-3"}>
-                      <img src={"/assets/img/landing/medical/services/stethoscope.svg"} width={28} alt={"Icon"} />
+                    <svg  xmlns="http://www.w3.org/2000/svg" width={36} height={36} fill={"#adb0c1"} viewBox={"0 0 24 24"}>{/* Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free */}<path d="M9.88 18.36a3 3 0 0 1-4.24 0 3 3 0 0 1 0-4.24l2.83-2.83-1.41-1.41-2.83 2.83a5.003 5.003 0 0 0 0 7.07c.98.97 2.25 1.46 3.54 1.46s2.56-.49 3.54-1.46l2.83-2.83-1.41-1.41-2.83 2.83Zm2.83-14.14L9.88 7.05l1.41 1.41 2.83-2.83a3 3 0 0 1 4.24 0 3 3 0 0 1 0 4.24l-2.83 2.83 1.41 1.41 2.83-2.83a5.003 5.003 0 0 0 0-7.07 5.003 5.003 0 0 0-7.07 0Z"></path><path d="m16.95 8.46-.71-.7-.7-.71-4.25 4.24-4.24 4.25.71.7.7.71 4.25-4.24z"></path></svg>
                     </div>
                     <div className={"ps-4"}>
                       <h3 className={"h5 pb-2 mb-1"}>Connection Focused</h3>
-                      <p className={"pb-2 mb-1"}>Develop clear communication and responsiveness while dancing with a partner.</p>
+                      <p className={"pb-2 mb-1"}>Communicate clearly through signals while dancing with a partner.</p>
                     </div>
                   </div>
                 </div>
                 <div className={"card card-hover bg-secondary border-0 mb-4"}>
                   <div className={"card-body d-flex align-items-start"}>
                     <div className={"flex-shrink-0 bg-light rounded-3 p-3"}>
-                      <img src={"/assets/img/landing/medical/services/lungs.svg"} width={28} alt={"Icon"} />
+                    <svg  xmlns="http://www.w3.org/2000/svg" width={36} height={36} fill={"#adb0c1"} viewBox={"0 0 24 24"}>{/* Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free */}<path d="M16.83 7.17c-.1-.1-.21-.2-.32-.3.3-.51.49-1.12.49-1.87 0-2.93-2.39-4-4-4v2c.46 0 2 .17 2 2 0 .18-.03.33-.07.48-1.1-.89-2.21-1.63-3.24-2.13-2.49-1.19-3.76-.69-4.39-.06-.17.17-.32.38-.44.65s-.04.11-.04.11c-.04.1-.07.2-.1.31L2.49 17.34a3.27 3.27 0 0 0 .81 3.36c.63.63 1.47.97 2.33.97.34 0 .69-.05 1.03-.16l13.14-4.28c.08-.03.17-.05.25-.08h.02c.27-.12.48-.27.65-.44.63-.63 1.13-1.9-.06-4.39a15.6 15.6 0 0 0-1.47-2.41c.76-.52 1.7-.91 2.83-.91V7c-1.67 0-3.03.59-4.08 1.34-.35-.39-.71-.78-1.09-1.17Zm-4.98 10c-.42-.2-.89-.49-1.36-.84-.51-.38-1.02-.82-1.51-1.31s-.93-.99-1.31-1.51a9 9 0 0 1-.84-1.36c-.18-.38-.26-.64-.29-.81l1.05-3.23c.8 1.52 2.04 3.17 3.58 4.71s3.19 2.78 4.71 3.58l-3.23 1.05c-.16-.03-.43-.1-.81-.29Zm-5.81 2.44a1.31 1.31 0 0 1-1.65-1.65l1.26-3.87c.13.2.26.4.41.61.44.59.94 1.17 1.5 1.73s1.14 1.06 1.73 1.5c.21.15.41.28.61.41L6.03 19.6Zm13.26-4.32s-.01 0-.02.01l-.16.05c-.3.04-.94-.04-1.94-.51-1.43-.68-3.06-1.9-4.59-3.43S9.85 8.25 9.16 6.82c-.48-1-.56-1.64-.51-1.94l.05-.16s0-.02.01-.02c.04-.04.15-.07.33-.07.34 0 .93.12 1.79.52.8.38 1.67.95 2.55 1.63-.68.2-1.32.21-1.37.21v2c.84 0 2.03-.2 3.05-.76.12.12.25.22.37.34.36.36.7.72 1.02 1.09-.85.95-1.29 1.8-1.33 1.88l1.79.89s.28-.54.8-1.17c.46.65.86 1.29 1.15 1.9.62 1.3.57 2 .45 2.12Z"></path></svg>
                     </div>
                     <div className={"ps-4"}>
-                      <h3 className={"h5 pb-2 mb-1"}>Practical Practice</h3>
-                      <p className={"pb-2 mb-1"}>Take what you learn straight to the social floor through guided application.</p>
+                      <h3 className={"h5 pb-2 mb-1"}>Practical Application</h3>
+                      <p className={"pb-2 mb-1"}>Take what you learn straight to the social floor to practice what you learned.</p>
                     </div>
                   </div>
                 </div>
                 <div className={"card card-hover bg-secondary border-0 mb-4"}>
                   <div className={"card-body d-flex align-items-start"}>
                     <div className={"flex-shrink-0 bg-light rounded-3 p-3"}>
-                      <img src={"/assets/img/landing/medical/services/tooth.svg"} width={28} alt={"Icon"} />
+                    <svg  xmlns="http://www.w3.org/2000/svg" width={36} height={36} fill={"#adb0c1"} viewBox={"0 0 24 24"}>{/* Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free */}<path d="M16.13 9.64c-.17-.95-1-1.64-1.97-1.64H9.83c-.97 0-1.79.69-1.97 1.64L6.16 19H3.99v2h16v-2h-2.17l-1.7-9.36ZM8.19 19l1.64-9h4.33l1.64 9H8.2ZM11 4.5V6h2V3h-2zm8 6.5v2h3v-2zM5 12v-1H2v2h3zm12.3-6.72-1.06 1.06.71.71.71.71 1.06-1.06 1.06-1.06-.71-.71-.71-.71zM5.64 4.22l-.71.71-.71.71L5.28 6.7l1.06 1.06.71-.71.71-.71L6.7 5.28z"></path></svg>
                     </div>
                     <div className={"ps-4"}>
                       <h3 className={"h5 pb-2 mb-1"}>Safe Inclusivity</h3>
-                      <p className={"pb-2 mb-1"}>Dance freely in a space where the safety and comfort of our community is a priority.</p>
+                      <p className={"pb-2 mb-1"}>Dance in a space where the safety of our community is always a top priority.</p>
                     </div>
                   </div>
                 </div>
@@ -301,7 +301,7 @@ export default function LandingMedicalPage(): JSX.Element {
           <div className={"col"}>
             <div className={"card card-hover border-0 bg-transparent"}>
               <div className={"position-relative"}>
-                <img src={"/assets/img/team/16.jpg"} className={"rounded-3"} alt={"Dr. Ronald Richards"} />
+                <img src={"/assets/img/vibe/IMG_3121_resized.webp"} className={"rounded-3"} alt={"Dr. Ronald Richards"} />
                 <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                   <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                   <div className={"position-relative d-flex zindex-2"}>
@@ -325,7 +325,7 @@ export default function LandingMedicalPage(): JSX.Element {
           <div className={"col"}>
             <div className={"card card-hover border-0 bg-transparent"}>
               <div className={"position-relative"}>
-                <img src={"/assets/img/team/17.jpg"} className={"rounded-3"} alt={"Nohémie Rémy"} />
+                <img src={"/assets/img/vibe/IMG_3078_resized.webp"} className={"rounded-3"} alt={"Nohémie Rémy"} />
                 <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                   <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                   <div className={"position-relative d-flex zindex-2"}>
@@ -349,7 +349,7 @@ export default function LandingMedicalPage(): JSX.Element {
           <div className={"col"}>
             <div className={"card card-hover border-0 bg-transparent"}>
               <div className={"position-relative"}>
-                <img src={"/assets/img/team/18.jpg"} className={"rounded-3"} alt={"Dr. Jerome Bell"} />
+                <img src={"/assets/img/vibe/IMG_5708_resized.webp"} className={"rounded-3"} alt={"Lauren Fortier"} />
                 <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                   <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                   <div className={"position-relative d-flex zindex-2"}>
@@ -373,7 +373,7 @@ export default function LandingMedicalPage(): JSX.Element {
           <div className={"col"}>
             <div className={"card card-hover border-0 bg-transparent"}>
               <div className={"position-relative"}>
-                <img src={"/assets/img/team/19.jpg"} className={"rounded-3"} alt={"Dr. Ralph Edwards"} />
+                <img src={"/assets/img/vibe/IMG_3003_resized.webp"} className={"rounded-3"} alt={"John Gonzalez"} />
                 <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                   <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                   <div className={"position-relative d-flex zindex-2"}>

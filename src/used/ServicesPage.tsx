@@ -52,7 +52,7 @@ export default function ServicesPage(): JSX.Element {
           <div className={"row"}>
             <div className={"col-md-6 pb-2 pb-md-0 mb-4 mb-md-0"}>
               <div className={"pe-lg-5"}>
-                <img src={"/assets/img/services/service01.jpg"} className={"rounded-3"} alt={"Image"} />
+                <img src={"/assets/img/vibe/IMG_5218_resized.webp"} className={"rounded-3"} alt={"Image"} />
               </div>
             </div>
             <div className={"col-md-6"}>
@@ -108,7 +108,7 @@ export default function ServicesPage(): JSX.Element {
           <div className={"row"}>
             <div className={"col-md-6 order-md-2 pb-2 pb-md-0 mb-4 mb-md-0"}>
               <div className={"ps-lg-5"}>
-                <img src={"/assets/img/services/service02.jpg"} className={"rounded-3"} alt={"Image"} />
+                <img src={"/assets/img/vibe/IMG_4923-2_resized.webp"} className={"rounded-3"} alt={"Image"} />
               </div>
             </div>
             <div className={"col-md-6 ordr-md-1"}>
@@ -176,7 +176,7 @@ export default function ServicesPage(): JSX.Element {
           <div className={"row"}>
             <div className={"col-md-6 pb-2 pb-md-0 mb-4 mb-md-0"}>
               <div className={"pe-lg-5"}>
-                <img src={"/assets/img/services/service03.jpg"} className={"rounded-3"} alt={"Image"} />
+                <img src={"/assets/img/vibe/IMG_4584_resized.webp"} className={"rounded-3"} alt={"Image"} />
               </div>
             </div>
             <div className={"col-md-6"}>
@@ -231,7 +231,7 @@ export default function ServicesPage(): JSX.Element {
           <div className={"row"}>
             <div className={"col-md-6 order-md-2 pb-2 pb-md-0 mb-4 mb-md-0"}>
               <div className={"ps-lg-5"}>
-                <img src={"/assets/img/services/service02.jpg"} className={"rounded-3"} alt={"Image"} />
+                <img src={"/assets/img/vibe/IMG_5603_resized.webp"} className={"rounded-3"} alt={"Image"} />
               </div>
             </div>
             <div className={"col-md-6 ordr-md-1"}>
@@ -276,7 +276,7 @@ export default function ServicesPage(): JSX.Element {
         {/* CTA */}
         <section className={"container"} id="special-events">
           <div className={"position-relative bg-dark rounded-3 overflow-hidden px-3 py-5 mb-5"}>
-            <span className={"position-absolute top-0 start-0 w-100 h-100"} style={{ "backgroundColor": "rgba(255, 255, 255, .05)" }}></span>
+            <span className={"position-absolute top-0 start-0 w-100 h-100"} style={{"backgroundImage": "url(/assets/img/vibe/IMG_6030.webp)", "backgroundSize": "cover", "backgroundPosition": "center","filter":"brightness(0.2)"}}></span>
             <div className={"position-relative zindex-5 text-center my-xl-3 py-1 py-md-4 py-lg-5 px-0 px-md-5"}>
               <p className={"lead text-light opacity-70 mb-3"}>We Also Host Special Events</p>
               <h2 className={"h1 text-light pb-3 pb-lg-0 mb-lg-5"}>Performances - Live Bands - Birthdays - Galas - Charities</h2>
