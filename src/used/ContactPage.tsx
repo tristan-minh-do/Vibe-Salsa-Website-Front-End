@@ -42,10 +42,10 @@ export default function ContactPage(): JSX.Element {
                 <h1 className={"mb-4"}>Get in Touch</h1>
                 <p className={"text-body fs-lg pb-3 mb-3"}>Not sure which class to try? Curious about private lessons, packages, or working together? Send us a message! We're never too far away.</p>
                 <div className={"d-flex justify-content-center"}>
-                  <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook rounded-circle mx-2"} aria-label={"Facebook"}>
+                  <a href={"https://www.facebook.com/vibesalsa"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook rounded-circle mx-2"} aria-label={"Facebook"}>
                     <i className={"bx bxl-facebook"}></i>
                   </a>
-                  <a href={"#"} className={"btn btn-icon btn-secondary btn-instagram rounded-circle mx-2"} aria-label={"Instagram"}>
+                  <a href={"https://www.instagram.com/vibesalsa"} target="_blank" className={"btn btn-icon btn-secondary btn-instagram rounded-circle mx-2"} aria-label={"Instagram"}>
                     <i className={"bx bxl-instagram"}></i>
                   </a>
                   <a href={"#"} className={"btn btn-icon btn-secondary btn-whatsapp rounded-circle mx-2"} aria-label={"WhatsApp"}>

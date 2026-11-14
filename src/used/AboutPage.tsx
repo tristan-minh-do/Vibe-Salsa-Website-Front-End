@@ -133,43 +133,50 @@ export default function AboutPage(): JSX.Element {
           <ul className={"nav nav-tabs flex-nowrap justify-content-lg-center overflow-auto pb-2 mb-3 mb-lg-4"} role={"tablist"}>
             <li className={"nav-item"} role={"presentation"}>
               <button className={"nav-link text-nowrap active"} id={"salsa-tab"} data-bs-toggle={"tab"} data-bs-target={"#salsa"} type={"button"} role={"tab"} aria-controls={"education"} aria-selected={"true"}>
-                <i className={"bx bxs-graduation fs-xl opacity-60 me-2"}></i>
+                <img src={"/assets/img/vibe/icons/about/dance/salsa.webp"} className={"d-block opacity-60 me-2 d-dark-mode-none"} width={20} alt={"Image"} />
+                <img src={"/assets/img/vibe/icons/about/dance/salsa-dark.webp"} className={"d-none opacity-60 me-2 d-dark-mode-block"} width={20} alt={"Image"} />
                 Salsa
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
               <button className={"nav-link text-nowrap"} id={"bachata-tab"} data-bs-toggle={"tab"} data-bs-target={"#bachata"} type={"button"} role={"tab"} aria-controls={"bachata"} aria-selected={"false"}>
-                <i className={"bx bx-cart-alt fs-lg opacity-60 me-2"}></i>
+                <img src={"/assets/img/vibe/icons/about/dance/bachata.webp"} className={"d-block opacity-60 me-2 d-dark-mode-none"} width={20} alt={"Image"} />
+                <img src={"/assets/img/vibe/icons/about/dance/bachata-dark.webp"} className={"d-none opacity-60 me-2 d-dark-mode-block"} width={20} alt={"Image"} />
                 Bachata
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
               <button className={"nav-link text-nowrap"} id={"kizomba-tab"} data-bs-toggle={"tab"} data-bs-target={"#kizomba"} type={"button"} role={"tab"} aria-controls={"kizomba"} aria-selected={"false"}>
-                <i className={"bx bx-paint-roll fs-lg opacity-60 me-2"}></i>
+                <img src={"/assets/img/vibe/icons/about/dance/kizomba.webp"} className={"d-block opacity-60 me-2 d-dark-mode-none"} width={20} alt={"Image"} />
+                <img src={"/assets/img/vibe/icons/about/dance/kizomba-dark.webp"} className={"d-none opacity-60 me-2 d-dark-mode-block"} width={20} alt={"Image"} />
                 Kizomba
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
               <button className={"nav-link text-nowrap"} id={"zouk-tab"} data-bs-toggle={"tab"} data-bs-target={"#zouk"} type={"button"} role={"tab"} aria-controls={"zouk"} aria-selected={"false"}>
-                <i className={"bx bx-run fs-xl opacity-60 me-2"}></i>
+                <img src={"/assets/img/vibe/icons/about/dance/zouk.webp"} className={"d-block opacity-60 me-2 d-dark-mode-none"} width={20} alt={"Image"} />
+                <img src={"/assets/img/vibe/icons/about/dance/zouk-dark.webp"} className={"d-none opacity-60 me-2 d-dark-mode-block"} width={20} alt={"Image"} />
                 Zouk
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
               <button className={"nav-link text-nowrap"} id={"merengue-tab"} data-bs-toggle={"tab"} data-bs-target={"#merengue"} type={"button"} role={"tab"} aria-controls={"merengue"} aria-selected={"false"}>
-                <i className={"bx bx-plus-medical fs-bse opacity-60 me-2"}></i>
+                <img src={"/assets/img/vibe/icons/about/dance/merengue.webp"} className={"d-block opacity-60 me-2 d-dark-mode-none"} width={20} alt={"Image"} />
+                <img src={"/assets/img/vibe/icons/about/dance/merengue-dark.webp"} className={"d-none opacity-60 me-2 d-dark-mode-block"} width={20} alt={"Image"} />
                 Merengue
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
               <button className={"nav-link text-nowrap"} id={"cha-cha-tab"} data-bs-toggle={"tab"} data-bs-target={"#cha-cha"} type={"button"} role={"tab"} aria-controls={"cha-cha"} aria-selected={"false"}>
-                <i className={"bx bx-buildings fs-lg opacity-60 me-2"}></i>
+                <img src={"/assets/img/vibe/icons/about/dance/chacha.webp"} className={"d-block opacity-60 me-2 d-dark-mode-none"} width={20} alt={"Image"} />
+                <img src={"/assets/img/vibe/icons/about/dance/chacha-dark.webp"} className={"d-none opacity-60 me-2 d-dark-mode-block"} width={20} alt={"Image"} />
                 Cha-Cha
               </button>
             </li>
             <li className={"nav-item"} role={"presentation"}>
               <button className={"nav-link text-nowrap"} id={"rumba-tab"} data-bs-toggle={"tab"} data-bs-target={"#rumba"} type={"button"} role={"tab"} aria-controls={"rumba"} aria-selected={"false"}>
-                <i className={"bx bx-spa fs-lg opacity-60 me-2"}></i>
+                <img src={"/assets/img/vibe/icons/about/dance/rumba.webp"} className={"d-block opacity-60 me-2 d-dark-mode-none"} width={20} alt={"Image"} />
+                <img src={"/assets/img/vibe/icons/about/dance/rumba-dark.webp"} className={"d-none opacity-60 me-2 d-dark-mode-block"} width={20} alt={"Image"} />
                 Rumba
               </button>
             </li>
@@ -186,7 +193,7 @@ export default function AboutPage(): JSX.Element {
                   <p>Salsa is a lively social dance full of rhythm, personality, and playful connection. With an approachable basic step, it welcomes beginners to find their rhythm, build confidence, and enjoy spontaneous moments with a partner on the dance floor.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
-                  <img src={"/assets/img/services/industries/education.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                  <img src={"/assets/img/vibe/icons/about/dance/salsa-pic-final.webp"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
                 </div>
               </div>
             </div>
@@ -199,7 +206,7 @@ export default function AboutPage(): JSX.Element {
                   <p>Bachata is a sensual partner dance from the Dominican Republic, known for its close connection, flowing hip movements, and romantic music. The basic rhythm follows three steps and a tap, with room for playful footwork and smooth body movement.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
-                  <img src={"/assets/img/services/industries/ecommerce.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                  <img src={"/assets/img/vibe/icons/about/dance/bachata-pic-final.webp"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
                 </div>
               </div>
             </div>
@@ -212,7 +219,7 @@ export default function AboutPage(): JSX.Element {
                   <p>Kizomba is characterized by an unhurried pace, grounded steps, and a close embrace. Subtle shifts in weight guide walking patterns, pivots, and measured hip motion, with an emphasis on musicality and communication between partners.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
-                  <img src={"/assets/img/services/industries/construction.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                  <img src={"/assets/img/vibe/icons/about/dance/kizomba-pic-final.webp"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
                 </div>
               </div>
             </div>
@@ -225,7 +232,7 @@ export default function AboutPage(): JSX.Element {
                   <p>Brazilian Zouk is recognized for its sweeping turns, flowing body waves, and expressive upper-body movements. Partners weave through circular patterns, alternating between expansive motion and softer pauses, adapting to different music.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
-                  <img src={"/assets/img/services/industries/sports.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                  <img src={"/assets/img/vibe/icons/about/dance/zouk-pic-final.webp"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
                 </div>
               </div>
             </div>
@@ -238,7 +245,7 @@ export default function AboutPage(): JSX.Element {
                   <p>Merengue keeps things simple with a marching step on every beat, natural hip action, and easy turns. Repeating patterns make it easy for beginners, building balance and coordination without the pressure of memorizing complicated sequences.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
-                  <img src={"/assets/img/services/industries/medicine.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                  <img src={"/assets/img/vibe/icons/about/dance/merengue-pic-final.webp"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
                 </div>
               </div>
             </div>
@@ -251,7 +258,7 @@ export default function AboutPage(): JSX.Element {
                   <p>Cha-cha is a Cuban dance distinguished by its unmistakable “cha-cha-cha” rhythm. Crisp footwork, quick weight changes, and sharp accents give it a cheeky character, while compact steps and timing keep dancers closely matched to the beat.</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
-                  <img src={"/assets/img/services/industries/real-estate.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                  <img src={"/assets/img/vibe/icons/about/dance/chacha-pic-final.webp"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
                 </div>
               </div>
             </div>
@@ -264,7 +271,7 @@ export default function AboutPage(): JSX.Element {
                   <p>Ballroom rumba is a slow, expressive dance with Cuban roots, marked by deliberate steps and pronounced hip action. Controlled weight transfers and subtle gestures give it a romantic, graceful character attuned to the timing that goes "slow, quick, quick".</p>
                 </div>
                 <div className={"col-lg-6 col-md-7 mt-2 mb-3 mt-md-3"}>
-                  <img src={"/assets/img/services/industries/wellness.jpg"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
+                  <img src={"/assets/img/vibe/icons/about/dance/rumba-pic-final.webp"} className={"d-block rounded-3 my-lg-2 mx-auto me-md-0"} width={564} alt={"Image"} />
                 </div>
               </div>
             </div>
@@ -289,14 +296,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/master.james.splinter"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/james_splinter/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -316,14 +320,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/nohemie.re"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/mimzremy/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -343,14 +344,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/lauren.fortier.3"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/lfortch/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -370,14 +368,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/john.gonzalez.3152130"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/john_ngr/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -397,14 +392,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/aletta.maslova"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/alettamaslova/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -424,14 +416,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/barbara.bondaruk.5"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/bondarukbarbara/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -451,14 +440,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/emilie.moreau.850818"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/emilie.moreau_/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -478,14 +464,11 @@ export default function AboutPage(): JSX.Element {
                   <div className={"card-img-overlay d-flex flex-column align-items-center justify-content-center rounded-3"}>
                     <span className={"position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-35 rounded-3"}></span>
                     <div className={"position-relative d-flex zindex-2"}>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
+                      <a href={"https://www.facebook.com/oboluwatito"} target="_blank" className={"btn btn-icon btn-secondary btn-facebook btn-sm bg-white me-2"} aria-label={"Facebook"}>
                         <i className={"bx bxl-facebook"}></i>
                       </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-linkedin btn-sm bg-white me-2"} aria-label={"LinkedIn"}>
-                        <i className={"bx bxl-linkedin"}></i>
-                      </a>
-                      <a href={"#"} className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Twitter"}>
-                        <i className={"bx bxl-twitter"}></i>
+                      <a href={"https://www.instagram.com/shajo_x/"} target="_blank" className={"btn btn-icon btn-secondary btn-twitter btn-sm bg-white"} aria-label={"Instagram"}>
+                        <i className={"bx bxl-instagram"}></i>
                       </a>
                     </div>
                   </div>
@@ -513,13 +496,13 @@ export default function AboutPage(): JSX.Element {
                 <div className={"row row-cols-sm-2 row-cols-1 g-4 align-items-center"}>
                   <div className={"col"}>
                     <div className={"card border-0"}>
-                      <div className={"card-body m-xl-3 m-1 text-center"}>
-                        <a href={"#"} className={"d-inline-block mb-4 pb-2"}>
-                          <img src={"/assets/img/about/clutch-logo-dark.svg"} width={116} alt={"Clutch"} className={"d-dark-mode-none d-block"} />
-                          <img src={"/assets/img/about/clutch-logo-light.svg"} width={116} alt={"Clutch"} className={"d-dark-mode-block d-none"} />
-                        </a>
+                      <div className={"card-body m-xl-3 m-1 text-center "}>
+                        <div className={"d-inline-block mb-4 pb-2"}>
+                          <img src={"/assets/img/vibe/icons/about/cards/google.webp"} width={116} alt={"Google"} className={"d-dark-mode-none d-block"} />
+                          <img src={"/assets/img/vibe/icons/about/cards/google-dark.webp"} width={116} alt={"Google"} className={"d-dark-mode-block d-none"} />
+                        </div>
                         <h5 className={"mb-3 fs-lg fw-normal lh-1"}>
-                          <span className={"h1 d-block w-100 mb-0"}>100%</span>
+                          <span className={"h1 d-block w-100 mb-0"}>4.9/5</span>
                           Positive Feedback
                         </h5>
                         <div className={"mb-3 text-nowrap"}>
@@ -529,16 +512,16 @@ export default function AboutPage(): JSX.Element {
                           <i className={"bx bxs-star text-warning fs-sm"}></i>
                           <i className={"bx bxs-star text-warning fs-sm"}></i>
                         </div>
-                        <img src={"/assets/img/about/members-light.png"} width={168} alt={"Members"} className={"d-dark-mode-none d-block mx-auto"} />
-                        <img src={"/assets/img/about/members-dark.png"} width={168} alt={"Members"} className={"d-dark-mode-block d-none mx-auto"} />
+                        <img src={"/assets/img/vibe/icons/about/cards/members-light.webp"} width={168} alt={"Members"} className={"d-dark-mode-none d-block mx-auto"} />
+                        <img src={"/assets/img/vibe/icons/about/cards/members-dark.webp"} width={168} alt={"Members"} className={"d-dark-mode-block d-none mx-auto"} />
                       </div>
                     </div>
                   </div>
                   <div className={"col"}>
                     <div className={"card border-0"}>
                       <div className={"card-body m-xl-3 m-1 text-center"}>
-                        <img src={"/assets/img/about/chat-light.svg"} width={56} alt={"Icon"} className={"d-dark-mode-none d-block mx-auto mb-4"} />
-                        <img src={"/assets/img/about/chat-dark.svg"} width={56} alt={"Icon"} className={"d-dark-mode-block d-none mx-auto mb-4"} />
+                        <img src={"/assets/img/vibe/icons/about/cards/community.webp"} width={56} alt={"Icon"} className={"d-dark-mode-none d-block mx-auto mb-4"} />
+                        <img src={"/assets/img/vibe/icons/about/cards/community-dark.webp"} width={56} alt={"Icon"} className={"d-dark-mode-block d-none mx-auto mb-4"} />
                         <h5 className={"mb-3 fs-lg fw-normal lh-1"}>
                           <span className={"h1 d-block w-100 mb-0"}>24/7</span>
                           Community building
@@ -548,7 +531,7 @@ export default function AboutPage(): JSX.Element {
                     <div className={"card border-0 mt-4"}>
                       <div className={"card-body m-xl-3 m-1 bg-repeat-0 bg-position-top-end"} style={{ "backgroundImage": "url(/assets/img/about/graph.svg)" }}>
                         <h5 className={"mb-3 fs-lg fw-normal lh-1 mt-5"}>
-                          <span className={"h1 d-block w-100 mb-0"}>20+</span>
+                          <span className={"h1 d-block w-100 mb-0"}>12+</span>
                           partners and sponsors
                         </h5>
                       </div>
@@ -560,47 +543,47 @@ export default function AboutPage(): JSX.Element {
 
             {/* Brands (carousel) */}
             <div className={"swiper mx-n2 mt-lg-5 mt-sm-2 mt-md-4 pt-4"} data-swiper-options={"{\n            \"slidesPerView\": 2,\n            \"loop\": true,\n            \"autoplay\": {\n              \"delay\": 6000,\n              \"disableOnInteraction\": false\n            },\n            \"breakpoints\": {\n              \"500\": {\n                \"slidesPerView\": 3,\n                \"spaceBetween\": 8\n              },\n              \"650\": {\n                \"slidesPerView\": 4,\n                \"spaceBetween\": 8\n              },\n              \"900\": {\n                \"slidesPerView\": 5,\n                \"spaceBetween\": 8\n              },\n              \"1100\": {\n                \"slidesPerView\": 6,\n                \"spaceBetween\": 8\n              }\n            }\n          }"}>
-              <div className={"swiper-wrapper"}>
+              <div className={"swiper-wrapper align-items-center"}>
 
                 {/* Item */}
-                <div className={"swiper-slide py-3"}>
+                <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
                   <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
-                    <img src={"/assets/img/brands/01.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                    <img src={"/assets/img/vibe/icons/about/brands/cheo.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
                   </a>
                 </div>
 
                 {/* Item */}
-                <div className={"swiper-slide py-3"}>
+                <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
                   <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
-                    <img src={"/assets/img/brands/02.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                    <img src={"/assets/img/vibe/icons/about/brands/lsf.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
                   </a>
                 </div>
 
                 {/* Item */}
-                <div className={"swiper-slide py-3"}>
+                <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
                   <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
-                    <img src={"/assets/img/brands/03.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                    <img src={"/assets/img/vibe/icons/about/brands/heart-and-stroke.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
                   </a>
                 </div>
 
                 {/* Item */}
-                <div className={"swiper-slide py-3"}>
+                <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
                   <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
-                    <img src={"/assets/img/brands/04.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                    <img src={"/assets/img/vibe/icons/about/brands/nuit-blanche.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
                   </a>
                 </div>
 
                 {/* Item */}
-                <div className={"swiper-slide py-3"}>
+                <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
                   <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
-                    <img src={"/assets/img/brands/05.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                    <img src={"/assets/img/vibe/icons/about/brands/byward.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
                   </a>
                 </div>
 
                 {/* Item */}
-                <div className={"swiper-slide py-3"}>
+                <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
                   <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
-                    <img src={"/assets/img/brands/06.svg"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
+                    <img src={"/assets/img/vibe/icons/about/brands/ottawa-food-bank.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
                   </a>
                 </div>
               </div>
@@ -689,10 +672,10 @@ export default function AboutPage(): JSX.Element {
                         </div>
                       </div>
                       <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/avatar/03.jpg"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
+                        <img src={"/assets/img/vibe/icons/pfp/sandra.png"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
                         <div className={"ps-3"}>
                           <h6 className={"fs-sm fw-semibold mb-0"}>Sandra Bojic</h6>
-                          <span className={"fs-xs text-muted"}>5 months ago</span>
+                          <span className={"fs-xs text-muted"}>6 months ago</span>
                         </div>
                       </figcaption>
                     </figure>
@@ -717,10 +700,10 @@ export default function AboutPage(): JSX.Element {
                         </div>
                       </div>
                       <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/avatar/02.jpg"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
+                        <img src={"/assets/img/vibe/icons/pfp/lexmi.png"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
                         <div className={"ps-3"}>
                           <h6 className={"fs-sm fw-semibold mb-0"}>Lexmi Vijayasree</h6>
-                          <span className={"fs-xs text-muted"}>A month ago</span>
+                          <span className={"fs-xs text-muted"}>2 months ago</span>
                         </div>
                       </figcaption>
                     </figure>
@@ -745,10 +728,10 @@ export default function AboutPage(): JSX.Element {
                         </div>
                       </div>
                       <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/avatar/10.jpg"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
+                        <img src={"/assets/img/vibe/icons/pfp/marjolaine.png"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
                         <div className={"ps-3"}>
                           <h6 className={"fs-sm fw-semibold mb-0"}>Marjolaine Walker</h6>
-                          <span className={"fs-xs text-muted"}>6 months ago </span>
+                          <span className={"fs-xs text-muted"}>9 months ago </span>
                         </div>
                       </figcaption>
                     </figure>
@@ -769,14 +752,14 @@ export default function AboutPage(): JSX.Element {
                           <i className={"bx bxs-star text-warning"}></i>
                           <i className={"bx bxs-star text-warning"}></i>
                           <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bx-star text-muted opacity-75"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
                         </div>
                       </div>
                       <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/avatar/03.jpg"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
+                        <img src={"/assets/img/vibe/icons/pfp/martina.png"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
                         <div className={"ps-3"}>
                           <h6 className={"fs-sm fw-semibold mb-0"}>Martina Vavro</h6>
-                          <span className={"fs-xs text-muted"}>5 months ago</span>
+                          <span className={"fs-xs text-muted"}>6 months ago</span>
                         </div>
                       </figcaption>
                     </figure>
@@ -801,10 +784,10 @@ export default function AboutPage(): JSX.Element {
                         </div>
                       </div>
                       <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/avatar/02.jpg"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
+                        <img src={"/assets/img/vibe/icons/pfp/mathiew.png"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
                         <div className={"ps-3"}>
                           <h6 className={"fs-sm fw-semibold mb-0"}>Mathiew Giroux</h6>
-                          <span className={"fs-xs text-muted"}>6 months ago</span>
+                          <span className={"fs-xs text-muted"}>7 months ago</span>
                         </div>
                       </figcaption>
                     </figure>
@@ -825,14 +808,14 @@ export default function AboutPage(): JSX.Element {
                           <i className={"bx bxs-star text-warning"}></i>
                           <i className={"bx bxs-star text-warning"}></i>
                           <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bx-star text-muted opacity-75"}></i>
+                          <i className={"bx bxs-star text-warning"}></i>
                         </div>
                       </div>
                       <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/avatar/10.jpg"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
+                        <img src={"/assets/img/vibe/icons/pfp/chantal.png"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
                         <div className={"ps-3"}>
                           <h6 className={"fs-sm fw-semibold mb-0"}>Chantal Patton</h6>
-                          <span className={"fs-xs text-muted"}>6 months ago</span>
+                          <span className={"fs-xs text-muted"}>7 months ago</span>
                         </div>
                       </figcaption>
                     </figure>
