@@ -3,6 +3,9 @@ import HomeNavbar from '../components/HomeNavbar.tsx'
 import HomeFooter from '../components/HomeFooter.tsx'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 
+/** File in public/. Example: public/assets/video/showreel.mp4 */
+const showreelVideo = '/assets/video/vibe_video.mp4'
+
 /** Converted from src/pages/landing-medical.html. Original HTML was not modified. */
 export default function LandingMedicalPage(): JSX.Element {
   const rootRef = useRef<HTMLDivElement>(null)
@@ -136,13 +139,7 @@ export default function LandingMedicalPage(): JSX.Element {
             </div>
           </div>
           <div className={"position-relative rounded-3 overflow-hidden mb-lg-3"}>
-            <div className={"position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center zindex-5"}>
-              <a href={"https://www.youtube.com/watch?v=wJC1LFT_GD0"} className={"btn btn-video btn-icon btn-xl stretched-link bg-white"} data-bs-toggle={"video"} aria-label={"Play video"}>
-                <i className={"bx bx-play"}></i>
-              </a>
-            </div>
-            <span className={"position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-35"}></span>
-            <img src={"/assets/img/landing/medical/video-cover.jpg"} alt={"Cover image"} />
+            <video className={"d-block w-100"} src={showreelVideo} controls playsInline poster={"/assets/video/video_thumbnail.webp"}/>
           </div>
         </section>
 
@@ -427,12 +424,12 @@ export default function LandingMedicalPage(): JSX.Element {
                           <span className={"fs-sm text-muted"}>8 months dancing...</span>
                         </div>
                         <h6 className={"h6 mb-0"}>
-                          Updates on COVID-19 vaccination efforts in your area
+                          Really welcoming community, I've made some great friends here
                         </h6>
                       </div>
                       <div className={"card-footer py-4"}>
                         <a href={"https://www.instagram.com/wentaoluk/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
-                          <img src={"/assets/img/vibe/IMG_5259_resized.webp"} className={"rounded"} width={48} alt={"Avatar"} />
+                          <img src={"/assets/img/vibe/icons/pfp/luke_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
                             <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/wentaoluk/"} target="_blank">Luke Suzuki</a></h6>
                           </div>
@@ -458,7 +455,7 @@ export default function LandingMedicalPage(): JSX.Element {
                       </div>
                       <div className={"card-footer py-4"}>
                         <a href={"https://www.instagram.com/fit_withnick/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
-                          <img src={"/assets/img/avatar/37.jpg"} className={"rounded"} width={48} alt={"Avatar"} />
+                          <img src={"/assets/img/vibe/icons/pfp/nick_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
                             <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/fit_withnick/"} target="_blank">Nick Benoit</a></h6>
                           </div>
@@ -471,22 +468,22 @@ export default function LandingMedicalPage(): JSX.Element {
                   <div className={"swiper-slide h-auto pb-3"}>
                     <article className={"card h-100 border-0 shadow-sm mx-2"}>
                       <div className={"position-relative"}>
-                        <img src={"/assets/img/vibe/IMG_5460_resized.webp"} className={"card-img-top"} alt={"Image"} />
+                        <img src={"/assets/img/vibe/IMG_6145.webp"} className={"card-img-top"} alt={"Image"} />
                       </div>
                       <div className={"card-body pb-4"}>
                         <div className={"d-flex align-items-center justify-content-between mb-3"}>
                           <a href={"#"} className={"badge fs-sm text-nav bg-secondary text-decoration-none"}>Intermediate</a>
-                          <span className={"fs-sm text-muted"}>6 months dancing...</span>
+                          <span className={"fs-sm text-muted"}>2 years dancing...</span>
                         </div>
                         <h6 className={"h6 mb-0"}>
-                          Empowering women to make their health a priority
+                          Moves you beyond social and integrates you into the community
                         </h6>
                       </div>
                       <div className={"card-footer py-4"}>
-                        <a href={"https://www.instagram.com/ian.llol/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
-                          <img src={"/assets/img/avatar/38.jpg"} className={"rounded"} width={48} alt={"Avatar"} />
+                        <a href={"https://www.instagram.com/mathiewroy/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
+                          <img src={"/assets/img/vibe/icons/pfp/mathiew_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
-                            <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/ian.llol/"} target="_blank">Ian</a></h6>
+                            <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/mathiewroy/"} target="_blank">Mathiew Roy</a></h6>
                           </div>
                         </a>
                       </div>
@@ -505,12 +502,12 @@ export default function LandingMedicalPage(): JSX.Element {
                           <span className={"fs-sm text-muted"}>4 years dancing...</span>
                         </div>
                         <h6 className={"h6 mb-0"}>
-                          Vitamin D: benefits, deficiency, sources, and dosage
+                        Always great times, great dances and great people at Vibe Salsa
                         </h6>
                       </div>
                       <div className={"card-footer py-4"}>
                         <a href={"https://www.instagram.com/danielvilleneuve9724/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
-                          <img src={"/assets/img/avatar/37.jpg"} className={"rounded"} width={48} alt={"Avatar"} />
+                          <img src={"/assets/img/vibe/icons/pfp/dan_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
                             <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/danielvilleneuve9724/"} target="_blank">Dan Villeneuve</a></h6>
                           </div>

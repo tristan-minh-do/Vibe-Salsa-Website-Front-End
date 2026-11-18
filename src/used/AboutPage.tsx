@@ -547,44 +547,44 @@ export default function AboutPage(): JSX.Element {
 
                 {/* Item */}
                 <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
-                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                  <div className={"card card-body bg-none border-0 px-2 mx-2"}>
                     <img src={"/assets/img/vibe/icons/about/brands/cheo.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-                  </a>
+                  </div>
                 </div>
 
                 {/* Item */}
                 <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
-                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                  <div className={"card card-body bg-none border-0 px-2 mx-2"}>
                     <img src={"/assets/img/vibe/icons/about/brands/lsf.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-                  </a>
+                  </div>
                 </div>
 
                 {/* Item */}
                 <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
-                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                  <div className={"card card-body bg-none border-0 px-2 mx-2"}>
                     <img src={"/assets/img/vibe/icons/about/brands/heart-and-stroke.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-                  </a>
+                  </div>
                 </div>
 
                 {/* Item */}
                 <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
-                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                  <div className={"card card-body bg-none border-0 px-2 mx-2"}>
                     <img src={"/assets/img/vibe/icons/about/brands/nuit-blanche.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-                  </a>
+                  </div>
                 </div>
 
                 {/* Item */}
                 <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
-                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                  <div className={"card card-body bg-none border-0 px-2 mx-2"}>
                     <img src={"/assets/img/vibe/icons/about/brands/byward.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-                  </a>
+                  </div>
                 </div>
 
                 {/* Item */}
                 <div className={"swiper-slide py-3 d-flex align-items-center justify-content-center"}>
-                  <a href={"#"} className={"card card-body bg-none border-0 px-2 mx-2"}>
+                  <div className={"card card-body bg-none border-0 px-2 mx-2"}>
                     <img src={"/assets/img/vibe/icons/about/brands/ottawa-food-bank.webp"} className={"d-block mx-auto my-2"} width={154} alt={"Brand"} />
-                  </a>
+                  </div>
                 </div>
               </div>
 
@@ -655,62 +655,69 @@ export default function AboutPage(): JSX.Element {
 
                   {/* Item */}
                   <div className={"swiper-slide h-auto p-2 pb-4"}>
-                    <figure className={"d-flex flex-column h-100 mt-4"}>
-                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
-                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
-                          <i className={"bx bxs-quote-left"}></i>
-                        </span>
-                        <blockquote className={"card-body pb-3 mb-0"}>
-                          <p className={"mb-0"}>Best spot in Ottawa for social dancing! Super welcoming if you're new, and easy to go solo or with friends. Best price and two locations and the community is genuinely very supportive!!</p>
-                        </blockquote>
-                        <div className={"card-footer border-0 text-nowrap pt-0"}>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
+                    <a href={"https://www.google.com/maps/contrib/114457022174278258177/place/ChIJ09PSymAHzkwRmv0G-8IUKqY/@45.3847429,-96.8266416,4z/data=!4m6!1m5!8m4!1e1!2s114457022174278258177!3m1!1e1?hl=en-CA&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"} target="_blank" className="text-decoration-none">
+                      <figure className={"d-flex flex-column h-100 mt-4"}>
+                        <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                          <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                            <i className={"bx bxs-quote-left"}></i>
+                          </span>
+                          <blockquote className={"card-body pb-3 mb-0"}>
+                            <p className={"mb-0"}>Best spot in Ottawa for social dancing! Super welcoming if you're new, and easy to go solo or with friends. Best price and two locations and the community is genuinely very supportive!!</p>
+                          </blockquote>
+                          <div className={"card-footer border-0 text-nowrap pt-0"}>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                          </div>
                         </div>
-                      </div>
-                      <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/vibe/icons/pfp/sandra.png"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
-                        <div className={"ps-3"}>
-                          <h6 className={"fs-sm fw-semibold mb-0"}>Sandra Bojic</h6>
-                          <span className={"fs-xs text-muted"}>6 months ago</span>
-                        </div>
-                      </figcaption>
-                    </figure>
+
+                        <figcaption className={"d-flex align-items-center pt-4"}>
+
+                          <img src={"/assets/img/vibe/icons/pfp/sandra.png"} width={48} className={"rounded-circle"} alt={"Annette Black"} />
+                          <div className={"ps-3"}>
+                            <h6 className={"fs-sm fw-semibold mb-0"}>Sandra Bojic</h6>
+                            <span className={"fs-xs text-muted"}>6 months ago</span>
+                          </div>
+                        </figcaption>
+                      </figure>
+                    </a>
                   </div>
 
                   {/* Item */}
                   <div className={"swiper-slide h-auto p-2 pb-4"}>
-                    <figure className={"d-flex flex-column h-100 mt-4"}>
-                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
-                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
-                          <i className={"bx bxs-quote-left"}></i>
-                        </span>
-                        <blockquote className={"card-body pb-3 mb-0"}>
-                          <p className={"mb-0"}>I joined Vibe Salsa 3 months ago and absolutely love it. The instructors are great, the classes are so much fun, and everyone is incredibly friendly and welcoming...</p>
-                        </blockquote>
-                        <div className={"card-footer border-0 text-nowrap pt-0"}>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
+                    <a href={"https://www.google.com/maps/contrib/103227466365139368033/place/ChIJ09PSymAHzkwRmv0G-8IUKqY/@45.3847429,-117.9203916,3z/data=!4m6!1m5!8m4!1e1!2s103227466365139368033!3m1!1e1?hl=en-CA&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"} target="_blank" className="text-decoration-none">
+                      <figure className={"d-flex flex-column h-100 mt-4"}>
+                        <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                          <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                            <i className={"bx bxs-quote-left"}></i>
+                          </span>
+                          <blockquote className={"card-body pb-3 mb-0"}>
+                            <p className={"mb-0"}>I joined Vibe Salsa 3 months ago and absolutely love it. The instructors are great, the classes are so much fun, and everyone is incredibly friendly and welcoming...</p>
+                          </blockquote>
+                          <div className={"card-footer border-0 text-nowrap pt-0"}>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                          </div>
                         </div>
-                      </div>
-                      <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/vibe/icons/pfp/lexmi.png"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
-                        <div className={"ps-3"}>
-                          <h6 className={"fs-sm fw-semibold mb-0"}>Lexmi Vijayasree</h6>
-                          <span className={"fs-xs text-muted"}>2 months ago</span>
-                        </div>
-                      </figcaption>
-                    </figure>
+                        <figcaption className={"d-flex align-items-center pt-4"}>
+                          <img src={"/assets/img/vibe/icons/pfp/lexmi.png"} width={48} className={"rounded-circle"} alt={"Robert Fox"} />
+                          <div className={"ps-3"}>
+                            <h6 className={"fs-sm fw-semibold mb-0"}>Lexmi Vijayasree</h6>
+                            <span className={"fs-xs text-muted"}>2 months ago</span>
+                          </div>
+                        </figcaption>
+                      </figure>
+                    </a>
                   </div>
 
                   {/* Item */}
                   <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <a href={"https://www.google.com/maps/contrib/116583998078212225599/place/ChIJ09PSymAHzkwRmv0G-8IUKqY/@45.4901473,-75.8003317,10z/data=!4m6!1m5!8m4!1e1!2s116583998078212225599!3m1!1e1?hl=en-CA&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"} target="_blank" className="text-decoration-none">
                     <figure className={"d-flex flex-column h-100 mt-4"}>
                       <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
                         <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
@@ -735,10 +742,12 @@ export default function AboutPage(): JSX.Element {
                         </div>
                       </figcaption>
                     </figure>
+                    </a>
                   </div>
 
                   {/* Item */}
                   <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <a href={"https://www.google.com/maps/contrib/102323867287961430766/place/ChIJ09PSymAHzkwRmv0G-8IUKqY/@29.3093621,-139.6206665,3z/data=!4m6!1m5!8m4!1e1!2s102323867287961430766!3m1!1e1?hl=en-CA&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"} target="_blank" className="text-decoration-none">
                     <figure className={"d-flex flex-column h-100 mt-4"}>
                       <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
                         <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
@@ -763,10 +772,12 @@ export default function AboutPage(): JSX.Element {
                         </div>
                       </figcaption>
                     </figure>
+                    </a>
                   </div>
 
                   {/* Item */}
                   <div className={"swiper-slide h-auto p-2 pb-4"}>
+                    <a href={"https://www.google.com/maps/contrib/102875973930509637499/place/ChIJ09PSymAHzkwRmv0G-8IUKqY/@48.2815067,-95.6284729,5z/data=!4m6!1m5!8m4!1e1!2s102875973930509637499!3m1!1e1?hl=en-CA&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"} target="_blank" className="text-decoration-none">
                     <figure className={"d-flex flex-column h-100 mt-4"}>
                       <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
                         <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
@@ -791,34 +802,37 @@ export default function AboutPage(): JSX.Element {
                         </div>
                       </figcaption>
                     </figure>
+                    </a>
                   </div>
 
                   {/* Item */}
                   <div className={"swiper-slide h-auto p-2 pb-4"}>
-                    <figure className={"d-flex flex-column h-100 mt-4"}>
-                      <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
-                        <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
-                          <i className={"bx bxs-quote-left"}></i>
-                        </span>
-                        <blockquote className={"card-body pb-3 mb-0"}>
-                          <p className={"mb-0"}>I’ve been attending Vibe Salsa workshops since last summer, and it has been a game-changer. Coming back to Canada wasn’t easy, and I don’t think I would have adjusted without this...</p>
-                        </blockquote>
-                        <div className={"card-footer border-0 text-nowrap pt-0"}>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
-                          <i className={"bx bxs-star text-warning"}></i>
+                    <a href={"https://www.google.com/maps/contrib/111192759398826814619/reviews?hl=en-CA"} target="_blank" className="text-decoration-none">
+                      <figure className={"d-flex flex-column h-100 mt-4"}>
+                        <div className={"card h-100 position-relative border-0 shadow-sm pt-4"}>
+                          <span className={"btn btn-icon btn-primary shadow-primary pe-none position-absolute top-0 start-0 translate-middle-y ms-4"}>
+                            <i className={"bx bxs-quote-left"}></i>
+                          </span>
+                          <blockquote className={"card-body pb-3 mb-0"}>
+                            <p className={"mb-0"}>I’ve been attending Vibe Salsa workshops since last summer, and it has been a game-changer. Coming back to Canada wasn’t easy, and I don’t think I would have adjusted without this...</p>
+                          </blockquote>
+                          <div className={"card-footer border-0 text-nowrap pt-0"}>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                            <i className={"bx bxs-star text-warning"}></i>
+                          </div>
                         </div>
-                      </div>
-                      <figcaption className={"d-flex align-items-center pt-4"}>
-                        <img src={"/assets/img/vibe/icons/pfp/chantal.png"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
-                        <div className={"ps-3"}>
-                          <h6 className={"fs-sm fw-semibold mb-0"}>Chantal Patton</h6>
-                          <span className={"fs-xs text-muted"}>7 months ago</span>
-                        </div>
-                      </figcaption>
-                    </figure>
+                        <figcaption className={"d-flex align-items-center pt-4"}>
+                          <img src={"/assets/img/vibe/icons/pfp/chantal.png"} width={48} className={"rounded-circle"} alt={"Tito Orunesajo"} />
+                          <div className={"ps-3"}>
+                            <h6 className={"fs-sm fw-semibold mb-0"}>Chantal Patton</h6>
+                            <span className={"fs-xs text-muted"}>7 months ago</span>
+                          </div>
+                        </figcaption>
+                      </figure>
+                    </a>
                   </div>
                 </div>
               </div>

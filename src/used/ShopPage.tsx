@@ -4,22 +4,22 @@ import { HomeFooter, HomeNavbar } from '../components/index'
 
 /** Converted from src/pages/portfolio-courses.html. Original HTML was not modified. */
 const packages = [
-  { title: 'Combo Flex Pass', detail: 'Salsa & Bachata Classes (+ Social)', value: '4 Classes + 4 Socials', price: '$60', unit: '$8/class', term: 'Never expires', image: '01.jpg' },
-  { title: 'Salsa Flex Pass', detail: 'Salsa Class (+ Social)', value: '4 Classes + 4 Socials', price: '$40', unit: '$10/class', term: 'Never expires', image: '02.jpg' },
-  { title: 'Bachata Flex Pass', detail: 'Bachata Class (+ Social)', value: '4 Classes + 4 Socials', price: '$40', unit: '$10/class', term: 'Never expires', image: '04.jpg' },
-  { title: 'Social Flex Pass', detail: 'Social Only', value: '4 Socials', price: '$25', unit: '$6/social', term: 'Never expires', image: '03.jpg' },
-  { title: '6-Week Combo Pass', detail: 'Salsa & Bachata Classes (+ Social)', value: '6 Classes + 6 Socials', price: '$75', unit: '$6/class', term: '6-week session', image: '04.jpg' },
-  { title: '6-Week Salsa Pass', detail: 'Salsa Class (+ Social)', value: '6 Classes + 6 Socials', price: '$55', unit: '$9/class', term: '6-week session', image: '05.jpg' },
-  { title: '6-Week Bachata Pass', detail: 'Bachata Class (+ Social)', value: '6 Classes + 6 Socials', price: '$55', unit: '$9/class', term: '6-week session', image: '06.jpg' },
-  { title: '6-Week Social Pass', detail: 'Social Only', value: '6 Socials', price: '$30', unit: '$5/social', term: '6-week session', image: '06.jpg' },
-  { title: 'Combo Drop-In', detail: 'Salsa & Bachata Classes (+ Social)', value: '1 Class + 1 Social', price: '$22', unit: '$11/class', term: '1 visit', image: '07.jpg' },
-  { title: 'Salsa Drop-In', detail: 'Salsa Class (+ Social)', value: '1 Class + 1 Social', price: '$18', unit: '$18/class', term: '1 visit', image: '08.jpg' },
-  { title: 'Bachata Drop-In', detail: 'Bachata Class (+ Social)', value: '1 Class + 1 Social', price: '$18', unit: '$18/class', term: '1 visit', image: '09.jpg' },
-  { title: 'Social Drop-In', detail: 'Social Only', value: '1 Social', price: '$10', unit: '$10/social', term: '1 visit', image: '09.jpg' },
-  { title: '6-Week Combo Super Pass', detail: 'Salsa & Bachata Classes (+ Social)', value: 'Both class days', price: '$120', unit: '$5/class', term: '6-week session', image: '01.jpg' },
-  { title: '6-Week Salsa Super Pass', detail: 'Salsa Class (+ Social)', value: 'Both class days', price: '$90', unit: '$8/class', term: '6-week session', image: '05.jpg' },
-  { title: '6-Week Bachata Super Pass', detail: 'Bachata Class (+ Social)', value: 'Both class days', price: '$90', unit: '$8/class', term: '6-week session', image: '02.jpg' },
-  { title: '6-Week Social Super Pass', detail: 'Social Only', value: 'Both social nights', price: '$60', unit: '$5/social', term: '6-week session', image: '03.jpg' },
+  { title: 'Combo Flex Pass', detail: 'Salsa & Bachata Classes (+ Social)', value: '4 Classes + 4 Socials', price: '$60', unit: '$8/class', term: 'Never expires', image: 'combo-flex.webp' },
+  { title: 'Salsa Flex Pass', detail: 'Salsa Class (+ Social)', value: '4 Classes + 4 Socials', price: '$40', unit: '$10/class', term: 'Never expires', image: 'salsa-flex.webp' },
+  { title: 'Bachata Flex Pass', detail: 'Bachata Class (+ Social)', value: '4 Classes + 4 Socials', price: '$40', unit: '$10/class', term: 'Never expires', image: 'bachata-flex.webp' },
+  { title: 'Social Flex Pass', detail: 'Social Only', value: '4 Socials', price: '$25', unit: '$6/social', term: 'Never expires', image: 'social-flex.webp' },
+  { title: '6-Week Combo Pass', detail: 'Salsa & Bachata Classes (+ Social)', value: '6 Classes + 6 Socials', price: '$75', unit: '$6/class', term: '6-week session', image: 'combo-6.webp' },
+  { title: '6-Week Salsa Pass', detail: 'Salsa Class (+ Social)', value: '6 Classes + 6 Socials', price: '$55', unit: '$9/class', term: '6-week session', image: 'salsa-6.webp' },
+  { title: '6-Week Bachata Pass', detail: 'Bachata Class (+ Social)', value: '6 Classes + 6 Socials', price: '$55', unit: '$9/class', term: '6-week session', image: 'bachata-6.webp' },
+  { title: '6-Week Social Pass', detail: 'Social Only', value: '6 Socials', price: '$30', unit: '$5/social', term: '6-week session', image: 'social-6.webp' },
+  { title: 'Combo Drop-In', detail: 'Salsa & Bachata Classes (+ Social)', value: '1 Class + 1 Social', price: '$22', unit: '$11/class', term: '1 visit', image: 'combo-dropin.webp' },
+  { title: 'Salsa Drop-In', detail: 'Salsa Class (+ Social)', value: '1 Class + 1 Social', price: '$18', unit: '$18/class', term: '1 visit', image: 'salsa-dropin.webp' },
+  { title: 'Bachata Drop-In', detail: 'Bachata Class (+ Social)', value: '1 Class + 1 Social', price: '$18', unit: '$18/class', term: '1 visit', image: 'bachata-dropin.webp' },
+  { title: 'Social Drop-In', detail: 'Social Only', value: '1 Social', price: '$10', unit: '$10/social', term: '1 visit', image: 'social-dropin.webp' },
+  { title: '6-Week Combo Super Pass', detail: 'Salsa & Bachata Classes (+ Social)', value: 'Both class days', price: '$120', unit: '$5/class', term: '6-week session', image: 'combo-super.webp' },
+  { title: '6-Week Salsa Super Pass', detail: 'Salsa Class (+ Social)', value: 'Both class days', price: '$90', unit: '$8/class', term: '6-week session', image: 'salsa-super.webp' },
+  { title: '6-Week Bachata Super Pass', detail: 'Bachata Class (+ Social)', value: 'Both class days', price: '$90', unit: '$8/class', term: '6-week session', image: 'bachata-super.webp' },
+  { title: '6-Week Social Super Pass', detail: 'Social Only', value: 'Both social nights', price: '$60', unit: '$5/social', term: '6-week session', image: 'social-super.webp' },
 ]
 
 export default function ShopPage(): JSX.Element {
@@ -47,7 +47,7 @@ export default function ShopPage(): JSX.Element {
         <nav className={"pt-4 mt-lg-3"} aria-label={"breadcrumb"}>
           <ol className={"breadcrumb mb-0"}>
             <li className={"breadcrumb-item"}>
-              <a href={"landing-online-courses.html"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
+              <a href={"/"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
             </li>
             <li className={"breadcrumb-item active"} aria-current={"page"}>Shop</li>
           </ol>
@@ -83,10 +83,7 @@ export default function ShopPage(): JSX.Element {
             <article className={"card h-100 border-0 shadow-sm"}>
               <div className={"position-relative"}>
                 <a href={"/packages"} className={"d-block position-absolute w-100 h-100 top-0 start-0"} aria-label={item.title}></a>
-                <a href={"#"} className={"btn btn-icon btn-light bg-white border-white btn-sm rounded-circle position-absolute top-0 end-0 zindex-2 me-3 mt-3"} data-bs-toggle={"tooltip"} data-bs-placement={"left"} title={"Save to Favorites"} aria-label={"Save to Favorites"}>
-                  <i className={"bx bx-bookmark"}></i>
-                </a>
-                <img src={"/assets/img/portfolio/courses/" + item.image} className={"card-img-top"} alt={item.title} />
+                <img src={"/assets/img/vibe/tickets/" + item.image} className={"card-img-top"} alt={item.title} />
               </div>
               <div className={"card-body pb-3"}>
                 <h3 className={"h5 mb-2"}>

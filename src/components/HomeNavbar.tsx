@@ -36,23 +36,13 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
               </li>
               <li className={"nav-item dropdown"}>
                 <a href={"/services"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"} aria-current={"page"}>Services</a>
-                <div className={"dropdown-menu p-0"}>
-                  <div className={"d-lg-flex"}>
-                    <div className={"mega-dropdown-column d-lg-flex d-none justify-content-center align-items-center rounded-3 rounded-end-0 px-0"} style={{ "margin": "-1px", "backgroundColor": "#f3f6ff" }}>
-                      <img src={"/assets/img/landings.jpg"} alt={"Landings"} className="rounded-3" />
-                    </div>
-                    <div className={"mega-dropdown-column pt-lg-3 pb-lg-4"} style={{ "--si-mega-dropdown-column-width": "15rem" } as CSSProperties}>
-                      <ul className={"list-unstyled mb-0"}>
+                      <ul className={"dropdown-menu"}>
                         <li><a href={"/services#classes"} className={"dropdown-item"}>Dance Classes</a></li>
                         <li><a href={"/services#socials"} className={"dropdown-item"}>Party Socials</a></li>
                         <li><a href={"/services#privates"} className={"dropdown-item"}>Private Lessons</a></li>
                         <li><a href={"/services#academy"} className={"dropdown-item"}>Vibe Academy</a></li>
                         <li><a href={"/services#special-events"} className={"dropdown-item"}>Special Events</a></li>
                       </ul>
-                    </div>
-
-                  </div>
-                </div>
               </li>
               <li className={"nav-item dropdown"}>
                 <a href={"/packages"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Packages</a>

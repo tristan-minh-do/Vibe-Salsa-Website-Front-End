@@ -49,7 +49,7 @@ export default function PackagesPage(): JSX.Element {
         </section>
 
         {/* Pricing plans */}
-        <section className={"container position-relative zindex-2"} style={{ "marginTop": "-350px" }}  id="comparison">
+        <section className={"container position-relative zindex-2"} style={{ "marginTop": "-350px" }} id="comparison">
           <div className={"price-switch-wrapper"}>
             <div className={"pb-2 pb-lg-3"} data-bs-theme={"dark"}>
               <div className={"form-check form-switch price-switch justify-content-center mt-2 mb-4"} data-bs-toggle={"price"}>
@@ -72,7 +72,7 @@ export default function PackagesPage(): JSX.Element {
                       <div className={"text-muted mb-5"}>per entry (after division)</div>
                     </div>
                     <div className={"card-footer border-0 text-center pt-0 pb-4"}>
-                      <a href={"#"} className={"btn btn-outline-primary btn-lg"}>Select class</a>
+                      <a href={"#packages"} className={"btn btn-outline-primary btn-lg"}>Select class</a>
                     </div>
                   </div>
                 </div>
@@ -88,7 +88,7 @@ export default function PackagesPage(): JSX.Element {
                       <div className={"opacity-50 mb-5"}>per entry (after division)</div>
                     </div>
                     <div className={"card-footer border-0 text-center pt-0 pb-4"}>
-                      <a href={"#"} className={"btn btn-light btn-lg shadow-secondary"}>Add to cart</a>
+                      <a href={"/checkout"} className={"btn btn-light btn-lg shadow-secondary"}>Add to cart</a>
                     </div>
                   </div>
                 </div>
@@ -104,7 +104,7 @@ export default function PackagesPage(): JSX.Element {
                       <div className={"text-muted mb-5"}>per entry (after division)</div>
                     </div>
                     <div className={"card-footer border-0 text-center pt-0 pb-4"}>
-                      <a href={"#"} className={"btn btn-outline-primary btn-lg"}>Select pass</a>
+                      <a href={"#prices"} className={"btn btn-outline-primary btn-lg"}>Select pass</a>
                     </div>
                   </div>
                 </div>
@@ -198,7 +198,7 @@ export default function PackagesPage(): JSX.Element {
                   <h3 className={"h5 mb-2 mb-md-3"}>Price per Class</h3>
                 </div>
                 <div className={"col text-md-center pb-2 mb-4"}>
-                  <h3 className={"h5 mb-2 mb-md-3"}>Prices</h3>
+                  <h3 className={"h5 mb-2 mb-md-3"}>Total Price</h3>
                   <ul className={"d-md-none list-unstyled"}>
                     <li className={"d-flex align-items-center justify-content-between flex-wrap gap-2 p-2"}>
                       <span className={"text-dark fw-medium"}><a href={"/shop"} className={"text-decoration-none"}>Combo Flex Pass</a> <span className={"badge bg-faded-success text-success fs-xs fw-normal"}>Good Value</span> <span className={"badge bg-warning fs-xs fw-normal text-dark"}>Popular</span></span>
@@ -413,7 +413,7 @@ export default function PackagesPage(): JSX.Element {
       {/* Footer */}
       <HomeFooter />
 
-{/* TURN INTO REACT COMPONENTS */}
+      {/* TURN INTO REACT COMPONENTS */}
       <div className="modal fade" id="salsaBachataModal" tabIndex={-1} role="dialog" aria-labelledby="salsaBachataModalLabel" aria-hidden="true">
         <div className="modal-dialog modal-xl modal-dialog-centered" role="document">
           <div className="modal-content">
@@ -440,10 +440,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
-                        </div>
+                        <a href={""} className={"text-decoration-none"}>
+                          <div className={"d-flex align-items-center me-3"}>
+                            <i className={"bx bx-cart fs-lg text-dark me-1"}></i>
+                            <span className={"fs-sm text-dark"}>Add to cart</span>
+                          </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -463,10 +465,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
-                        </div>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                            <span className={"fs-sm text-dark"}>Add to cart</span>
+                          </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -486,10 +490,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
-                        </div>
+                            <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                            <span className={"fs-sm text-dark"}>Add to cart</span>
+                          </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -529,10 +535,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -552,10 +560,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -575,10 +585,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -617,10 +629,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -640,10 +654,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -663,10 +679,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -706,10 +724,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}>Value: 1 Social</p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -729,10 +749,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -752,10 +774,12 @@ export default function PackagesPage(): JSX.Element {
                         <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
                       </div>
                       <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
+                        <a href={""} className={"text-decoration-none"}>
                         <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart fs-lg me-1"}></i>
-                          <span className={"fs-sm"}>Add to cart</span>
+                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
+                          <span className={"fs-sm text-dark"}>Add to cart</span>
                         </div>
+                        </a>
                       </div>
                     </article>
                   </div>
@@ -766,7 +790,7 @@ export default function PackagesPage(): JSX.Element {
           </div>
         </div>
       </div>
-{/* TURN INTO REACT COMPONENTS */}
+      {/* TURN INTO REACT COMPONENTS */}
 
       {/* Back to top button */}
       <a href={"#top"} className={"btn-scroll-top"} data-scroll={""}>

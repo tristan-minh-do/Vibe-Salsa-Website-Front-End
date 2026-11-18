@@ -12,7 +12,7 @@ type PackageOption = {
 }
 
 const PACKAGES: PackageOption[] = [
-  { id: 'drop-in', name: 'Drop-In Class', description: 'One salsa or bachata class.', price: 20 },
+  { id: 'drop-in', name: 'Drop-In Class', description: 'One salsa or bachata class.', price: 22 },
   { id: 'flex-pass', name: 'Flex Pass', description: '10 classes to use any Tuesday or Thursday.', price: 160 },
   { id: 'session-pass', name: 'Session Pass', description: 'Full session of group classes.', price: 180 },
   { id: 'private', name: 'Private Class', description: 'One-hour private lesson.', price: 80 },
@@ -65,7 +65,7 @@ export default function CustomCheckoutPage(): JSX.Element {
   return (
     <div ref={rootRef}>
       <main className="page-wrapper">
-        <HomeNavbar />
+        <HomeNavbar type="absolute" />
 
         <section className="container pt-5 mt-5 mb-5 pb-lg-3">
           <nav className="pt-4 mb-4" aria-label="breadcrumb">
@@ -73,7 +73,6 @@ export default function CustomCheckoutPage(): JSX.Element {
               <li className="breadcrumb-item">
                 <a href="/"><i className="bx bx-home-alt fs-lg me-1"></i>Home</a>
               </li>
-              <li className="breadcrumb-item"><a href="/prices">Prices</a></li>
               <li className="breadcrumb-item active" aria-current="page">Checkout</li>
             </ol>
           </nav>
