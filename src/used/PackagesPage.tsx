@@ -1,6 +1,7 @@
 import { useRef, type JSX, useEffect } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 import { DarkNavbar, HomeFooter } from '../components/index.ts'
+import ItemModal from './itemModal'
 
 /** Converted from src/pages/services-v1.html. Original HTML was not modified. */
 export default function PackagesPage(): JSX.Element {
@@ -123,7 +124,7 @@ export default function PackagesPage(): JSX.Element {
               <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 me-xl-2"} data-bs-toggle={"modal"} data-bs-target="#salsaBachataModal">
                 <div className={"card-body pt-3"}>
                   <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                    <img src={"/assets/img/services/icons/cms.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                    <img src={"/assets/img/svgs/package_combo.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
                   </div>
                   <h2 className={"h4 d-inline-flex align-items-center"}>
                     Salsa & Bachata Classes (+ Social)
@@ -139,7 +140,7 @@ export default function PackagesPage(): JSX.Element {
               <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#salsaModal">
                 <div className={"card-body pt-3"}>
                   <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                    <img src={"/assets/img/services/icons/rocket.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                    <img src={"/assets/img/svgs/package_salsa.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
                   </div>
                   <h2 className={"h4 d-inline-flex align-items-center"}>
                     Salsa Class Only(+ Social)
@@ -155,7 +156,7 @@ export default function PackagesPage(): JSX.Element {
               <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#bachataModal">
                 <div className={"card-body pt-3"}>
                   <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                    <img src={"/assets/img/services/icons/mobile-app.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                    <img src={"/assets/img/svgs/package_bachata.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
                   </div>
                   <h2 className={"h4 d-inline-flex align-items-center"}>
                     Bachata Class Only (+ Social)
@@ -171,7 +172,7 @@ export default function PackagesPage(): JSX.Element {
               <button type="button" className={"card card-hover h-100 border-0 shadow-sm text-decoration-none text-start w-100 align-items-stretch pt-5 px-sm-3 px-md-0 px-lg-3 pb-sm-3 pb-md-0 pb-lg-3 ms-xl-2"} data-bs-toggle={"modal"} data-bs-target="#socialModal">
                 <div className={"card-body pt-3"}>
                   <div className={"d-inline-block bg-primary shadow-primary rounded-3 position-absolute top-0 translate-middle-y p-3"}>
-                    <img src={"/assets/img/services/icons/analytics.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
+                    <img src={"/assets/img/svgs/package_social.svg"} className={"d-block m-1"} width={40} alt={"Icon"} />
                   </div>
                   <h2 className={"h4 d-inline-flex align-items-center"}>
                     Social Only
@@ -410,387 +411,69 @@ export default function PackagesPage(): JSX.Element {
       </main>
 
 
+      <ItemModal id="salsaBachataModal"
+        title="Salsa & Bachata Classes (+ Social)"
+        title1="Combo Drop-In"
+        price1={22}
+        value1="1 Class + 1 Social"
+        expires1="entry night"
+        title2="Combo Flex Pass"
+        price2={60}
+        value2="8 Classes + 4 Socials"
+        expires2="never expires"
+        title3="Combo 6-Week Pass"
+        price3={75}
+        value3="12 Classes + 6 Socials"
+        expires3="expires every 6-Week Session" />
+
+      <ItemModal id="salsaModal"
+        title="Salsa Class Only (+ Social)"
+        title1="Salsa Drop-In"
+        price1={18}
+        value1="1 Class + 1 Social"
+        expires1="entry night"
+        title2="Salsa Flex Pass"
+        price2={40}
+        value2="4 Classes + 4 Socials"
+        expires2="never expires"
+        title3="Salsa 6-Week Pass"
+        price3={55}
+        value3="6 Classes + 6 Socials"
+        expires3="expires every 6-Week Session" />
+
+      <ItemModal id="bachataModal"
+        title="Bachata Class Only (+ Social)"
+        title1="Bachata Drop-In"
+        price1={18}
+        value1="1 Class + 1 Social"
+        expires1="entry night"
+        title2="Bachata Flex Pass"
+        price2={40}
+        value2="4 Classes + 4 Socials"
+        expires2="never expires"
+        title3="Bachata 6-Week Pass"
+        price3={55}
+        value3="6 Classes + 6 Socials"
+        expires3="expires every 6-Week Session" />
+
+
+      <ItemModal id="socialModal"
+        title="Social Only"
+        title1="Social Drop-In"
+        price1={10}
+        value1="1 Social"
+        expires1="entry night"
+        title2="Social Flex Pass"
+        price2={25}
+        value2="4 Socials"
+        expires2="never expires"
+        title3="Social 6-Week Pass"
+        price3={30}
+        value3="6 Socials"
+        expires3="expires every 6-Week Session" />
+
       {/* Footer */}
       <HomeFooter />
-
-      {/* TURN INTO REACT COMPONENTS */}
-      <div className="modal fade" id="salsaBachataModal" tabIndex={-1} role="dialog" aria-labelledby="salsaBachataModalLabel" aria-hidden="true">
-        <div className="modal-dialog modal-xl modal-dialog-centered" role="document">
-          <div className="modal-content">
-            <div className="modal-header">
-              <h5 className="modal-title" id="salsaBachataModalLabel">Salsa & Bachata Classes (+ Social)</h5>
-              <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div className="modal-body">
-
-              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#combo-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
-                <div className={"swiper-wrapper"}>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Combo Drop-In - $22</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                          <div className={"d-flex align-items-center me-3"}>
-                            <i className={"bx bx-cart fs-lg text-dark me-1"}></i>
-                            <span className={"fs-sm text-dark"}>Add to cart</span>
-                          </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Combo Flex Pass - $60</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 4 Classes + 4 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                            <span className={"fs-sm text-dark"}>Add to cart</span>
-                          </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Combo 6-Week Pass - $75</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 6 Classes + 6 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                            <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                            <span className={"fs-sm text-dark"}>Add to cart</span>
-                          </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                </div>
-                <div id="combo-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="modal fade" id="salsaModal" tabIndex={-1} role="dialog" aria-labelledby="salsaModalLabel" aria-hidden="true">
-        <div className="modal-dialog modal-xl modal-dialog-centered" role="document">
-          <div className="modal-content">
-            <div className="modal-header">
-              <h5 className="modal-title" id="salsaModalLabel">Salsa Class Only (+ Social)</h5>
-              <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div className="modal-body">
-
-              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#salsa-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
-                <div className={"swiper-wrapper"}>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Salsa Drop-In - $18</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Salsa Flex Pass - $40</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 4 Classes + 4 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Salsa 6-Week Pass - $55</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 6 Classes + 6 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                </div>
-                <div id="salsa-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="modal fade" id="bachataModal" tabIndex={-1} role="dialog" aria-labelledby="bachataModalLabel" aria-hidden="true">
-        <div className="modal-dialog modal-xl modal-dialog-centered" role="document">
-          <div className="modal-content">
-            <div className="modal-header">
-              <h5 className="modal-title" id="bachataModalLabel">Bachata Class Only (+ Social)</h5>
-              <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div className="modal-body">
-              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#bachata-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
-                <div className={"swiper-wrapper"}>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Bachata Drop-In - $18</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 1 Class + 1 Social</p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Bachata Flex Pass - $40</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 4 Classes + 4 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Bachata 6-Week Pass - $55</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 6 Classes + 6 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                </div>
-                <div id="bachata-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="modal fade" id="socialModal" tabIndex={-1} role="dialog" aria-labelledby="socialModalLabel" aria-hidden="true">
-        <div className="modal-dialog modal-xl modal-dialog-centered" role="document">
-          <div className="modal-content">
-            <div className="modal-header">
-              <h5 className="modal-title" id="socialModalLabel">Social Only</h5>
-              <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div className="modal-body">
-
-              <div className={"swiper swiper-nav-onhover mx-n2"} data-swiper-options={"{\n          \"slidesPerView\": 1,\n          \"spaceBetween\": 8,\n          \"observer\": true,\n          \"observeParents\": true,\n          \"pagination\": {\n            \"el\": \"#social-swiper-pagination\",\n            \"clickable\": true\n          },\n          \"breakpoints\": {\n            \"0\": {\n              \"slidesPerView\": 1\n            },\n            \"560\": {\n              \"slidesPerView\": 2\n            },\n            \"992\": {\n              \"slidesPerView\": 2\n            },\n            \"1200\": {\n              \"slidesPerView\": 3\n            }\n          }\n        }"}>
-                <div className={"swiper-wrapper"}>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Social Drop-In - $10</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 1 Social</p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Social Flex Pass - $25</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 4 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(never expires)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-
-                  {/* Item */}
-                  <div className={"swiper-slide py-3"}>
-                    <article className={"card p-md-3 p-2 border-0 shadow-sm card-hover-primary mx-2"} style={{ "height": "250px" }}>
-                      <div className={"card-body pb-0"}>
-                        <div className={"d-flex align-items-center mb-3"}>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2 me-1"}>Tuesday</div>
-                          <div className={"badge fs-sm bg-dark text-decoration-none position-relative zindex-2"}>Thursday</div>
-                        </div>
-                        <h3 className={"h6"}>
-                          <div>Social 6-Week Pass - $30</div>
-                        </h3>
-                        <p className={"mb-0 fs-xs"}>Value: 6 Socials</p>
-                        <p className={"mb-0 fs-xs"}><strong><em>(expires every 6-Week Session)</em></strong></p>
-                      </div>
-                      <div className={"card-footer d-flex position-absolute bottom-0 ms-4 align-items-center py-4 text-muted border-top-0"}>
-                        <a href={""} className={"text-decoration-none"}>
-                        <div className={"d-flex align-items-center me-3"}>
-                          <i className={"bx bx-cart text-dark fs-lg me-1"}></i>
-                          <span className={"fs-sm text-dark"}>Add to cart</span>
-                        </div>
-                        </a>
-                      </div>
-                    </article>
-                  </div>
-                </div>
-                <div id="social-swiper-pagination" className={"swiper-pagination position-relative pt-2 mt-3"}></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      {/* TURN INTO REACT COMPONENTS */}
 
       {/* Back to top button */}
       <a href={"#top"} className={"btn-scroll-top"} data-scroll={""}>

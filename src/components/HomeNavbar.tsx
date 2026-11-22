@@ -1,6 +1,6 @@
-import type { CSSProperties, JSX } from 'react'
-import { useLocation} from 'react-router-dom'
-
+import { type JSX} from 'react'
+import { useLocation } from 'react-router-dom'
+import { useCart } from '../hooks/cartContext.ts'
 
 type HomeNavbarProps = {
   type: string;
@@ -11,8 +11,11 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
   const location = useLocation()
   var currentPath = location.pathname
   
+  const { items } = useCart()
+  
+
   return (
-    <header className={"header navbar navbar-expand-lg navbar-sticky " + (props.type === "relative" ? "position-relative" : "position-absolute")}>
+    <header className={"header navbar navbar-expand-lg navbar-sticky shadow-secondary shadow-sm" + (props.type === "relative" ? "position-relative" : "position-absolute")}>
       <div className={"container px-3"}>
         <a href={"/"} className={"navbar-brand pe-3 font-mumford"}>
           <img src={"/assets/img/logo.svg"} width={47} alt={"Vibe Salsa"} />
@@ -28,28 +31,28 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
               <li className={"nav-item dropdown"}>
                 <a href={"/about"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>About</a>
                 <ul className={"dropdown-menu"}>
-                  <li><a href={"/about#story"} className={"dropdown-item"}>the Story</a></li>
-                  <li><a href={"/about#dance"} className={"dropdown-item"}>the Dance</a></li>
-                  <li><a href={"/about#team"} className={"dropdown-item"}>the Team</a></li>
-                  <li><a href={"/about#location"} className={"dropdown-item"}>the Location</a></li>
+                  <li><a href={currentPath=="/about"? "#story" : "/about#story"} className={"dropdown-item"}>the Story</a></li>
+                  <li><a href={currentPath=="/about"? "#dance" : "/about#dance"} className={"dropdown-item"}>the Dance</a></li>
+                  <li><a href={currentPath=="/about"? "#team" : "/about#team"} className={"dropdown-item"}>the Team</a></li>
+                  <li><a href={currentPath=="/about"? "#location" : "/about#location"} className={"dropdown-item"}>the Location</a></li>
                 </ul>
               </li>
               <li className={"nav-item dropdown"}>
                 <a href={"/services"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"} aria-current={"page"}>Services</a>
                       <ul className={"dropdown-menu"}>
-                        <li><a href={"/services#classes"} className={"dropdown-item"}>Dance Classes</a></li>
-                        <li><a href={"/services#socials"} className={"dropdown-item"}>Party Socials</a></li>
-                        <li><a href={"/services#privates"} className={"dropdown-item"}>Private Lessons</a></li>
-                        <li><a href={"/services#academy"} className={"dropdown-item"}>Vibe Academy</a></li>
-                        <li><a href={"/services#special-events"} className={"dropdown-item"}>Special Events</a></li>
+                        <li><a href={currentPath=="/services"? "#classes" : "/services#classes"} className={"dropdown-item"}>Dance Classes</a></li>
+                        <li><a href={currentPath=="/services"? "#socials" : "/services#socials"} className={"dropdown-item"}>Party Socials</a></li>
+                        <li><a href={currentPath=="/services"? "#privates" : "/services#privates"} className={"dropdown-item"}>Private Lessons</a></li>
+                        <li><a href={currentPath=="/services"? "#academy" : "/services#academy"} className={"dropdown-item"}>Vibe Academy</a></li>
+                        <li><a href={currentPath=="/services"? "#special-events" : "/services#special-events"} className={"dropdown-item"}>Special Events</a></li>
                       </ul>
               </li>
               <li className={"nav-item dropdown"}>
                 <a href={"/packages"} className={"nav-link dropdown-toggle"} data-bs-toggle={"dropdown"}>Packages</a>
                 <ul className={"dropdown-menu"}>
-                  <li><a href={"/packages#comparison"} className={"dropdown-item"}>Drop-Ins</a></li>
-                  <li><a href={"/packages#packages"} className={"dropdown-item"}>By Classes</a></li>
-                  <li><a href={"/packages#prices"} className={"dropdown-item"}>By Prices</a></li>
+                  <li><a href={currentPath=="/packages"? "#comparison" : "/packages#comparison"} className={"dropdown-item"}>Drop-Ins</a></li>
+                  <li><a href={currentPath=="/packages"? "#packages" : "/packages#packages"} className={"dropdown-item"}>By Classes</a></li>
+                  <li><a href={currentPath=="/packages"? "#prices" : "/packages#prices"} className={"dropdown-item"}>By Prices</a></li>
                 </ul>
               </li>
               <li className={"nav-item"}>
@@ -58,9 +61,10 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
             </ul>
           </div>
           <div className={"offcanvas-header border-top"}>
-            <a href={"/shop"} className={"btn btn-primary w-100"} target={"_blank"} rel={"noopener"}>
+            <a href={currentPath==="/shop" ? "/checkout" : "/shop"} className={"btn btn-primary w-100"} target={currentPath==="/shop" || currentPath === "/checkout" ? "" : "/blank"} rel={"noopener"}>
               <i className={"bx bx-cart fs-4 lh-1 me-1"}></i>
-              Cart
+              {currentPath==="/shop" ? "Cart" : "Shop"}
+              {items.length > 0 ? (<span className="badge rounded-pill bg-light ms-2">{items.reduce((total, item) => {return total + item.quantity},0)}</span> ): ""}
             </a>
           </div>
         </div>
@@ -72,9 +76,10 @@ export default function HomeNavbar(props: HomeNavbarProps): JSX.Element {
         <button type={"button"} className={"navbar-toggler"} data-bs-toggle={"offcanvas"} data-bs-target={"#navbarNav"} aria-controls={"navbarNav"} aria-expanded={"false"} aria-label={"Toggle navigation"}>
           <span className={"navbar-toggler-icon"}></span>
         </button>
-        <a href={"/shop"} className={"btn btn-primary btn-sm fs-sm rounded d-none d-lg-inline-flex"} target={"_blank"} rel={"noopener"}>
+        <a href={currentPath==="/shop" ? "/checkout" : "/shop"} className={"btn btn-primary btn-sm fs-sm rounded d-none d-lg-inline-flex"} target={currentPath==="/shop" || currentPath === "/checkout" ? "" : "/blank"} rel={"noopener"}>
           <i className={"bx bx-cart fs-5 lh-1 me-1"}></i>
-          Shop
+          {currentPath==="/shop" ? "Cart" : "Shop"}
+          {items.length > 0 ? (<span className="badge rounded-pill bg-light ms-2">{items.reduce((total, item) => {return total + item.quantity},0)}</span> ): ""}
         </a>
       </div>
     </header>

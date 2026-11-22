@@ -62,6 +62,11 @@ function setDocumentTheme(theme: string) {
   document.documentElement.setAttribute('data-bs-theme', theme)
 }
 
+export function getCart() {
+  var cartItems = JSON.parse(localStorage.getItem("cart") || "[]")
+  return cartItems
+}
+
 export function applyStoredTheme() {
   const theme = getPreferredTheme()
   setDocumentTheme(theme)

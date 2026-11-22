@@ -25,12 +25,54 @@ export default function LandingMedicalPage(): JSX.Element {
 
 
         {/* Navbar */}
-        <HomeNavbar type="absolute" />
+        <HomeNavbar type="relative" />
+
+
+        {/* <!-- Fade transition --> */}
+        <div className="swiper d-block d-lg-none swiper-nav-onhover shadow-primary" style={{ minHeight: '100vh' }} data-swiper-options='{
+  "effect": "fade",
+  "loop": true,
+  "navigation": {
+    "prevEl": ".btn-prev",
+    "nextEl": ".btn-next"
+  }
+}'>
+          <div className="swiper-wrapper">
+
+            {/* <!-- Slide --> */}
+            <div className="swiper-slide bg-light">
+              <div className="h-100 bg-faded-info">
+                <div className="position-relative d-flex align-items-center justify-content-center display-4">
+                  <img src="/assets/img/vibe/IMG_4506-2.webp" className="object-fit-cover" alt="Vibe Salsa" />
+                </div>
+              </div>
+            </div>
+
+            {/* <!-- Slide --> */}
+            <div className="swiper-slide bg-light">
+              <div className="h-100 bg-faded-success">
+                <div className="position-relative d-flex align-items-center justify-content-center display-4">
+                  <img src="/assets/img/vibe/IMG_5832.webp" className="object-fit-cover" alt="Vibe Salsa" />
+                </div>
+              </div>
+            </div>
+
+            {/* <!-- Slide --> */}
+            <div className="swiper-slide bg-light">
+              <div className="h-100 bg-faded-warning">
+                <div className="position-relative d-flex align-items-center justify-content-center display-4">
+                  <img src="/assets/img/vibe/IMG_2381.webp" className="object-fit-cover" alt="Vibe Salsa" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
 
         {/* Hero */}
         <section className={"position-relative pt-md-3 pt-lg-5 mb-md-3 mb-lg-5"}>
-          <div className={"container position-relative zindex-5 pt-5"}>
-            <div className={"row mt-4 pt-5"}>
+          <div className={"container position-relative zindex-5 pt-lg-5 pt-0"}>
+            <div className={"row mt-4 pt-4 pt-md-5"}>
               <div className={"col-xl-4 col-lg-5 text-center text-lg-start pb-3 pb-md-4 pb-lg-0"}>
                 <h1 className={"fs-xl text-uppercase"}>The Destination for Latin Dance</h1>
                 <h3 className={"display-4 pb-md-2 pb-lg-4"}>Learn To Salsa & Bachata</h3>
@@ -139,7 +181,7 @@ export default function LandingMedicalPage(): JSX.Element {
             </div>
           </div>
           <div className={"position-relative rounded-3 overflow-hidden mb-lg-3"}>
-            <video className={"d-block w-100"} src={showreelVideo} controls playsInline poster={"/assets/video/video_thumbnail.webp"}/>
+            <video className={"d-block w-100"} src={showreelVideo} controls muted autoPlay loop playsInline poster={"/assets/video/video_thumbnail.webp"} />
           </div>
         </section>
 
@@ -431,7 +473,7 @@ export default function LandingMedicalPage(): JSX.Element {
                         <a href={"https://www.instagram.com/wentaoluk/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
                           <img src={"/assets/img/vibe/icons/pfp/luke_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
-                            <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/wentaoluk/"} target="_blank">Luke Suzuki</a></h6>
+                            <h6 className={"fs-base fw-semibold mb-0"}>Luke Suzuki</h6>
                           </div>
                         </a>
                       </div>
@@ -457,7 +499,7 @@ export default function LandingMedicalPage(): JSX.Element {
                         <a href={"https://www.instagram.com/fit_withnick/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
                           <img src={"/assets/img/vibe/icons/pfp/nick_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
-                            <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/fit_withnick/"} target="_blank">Nick Benoit</a></h6>
+                            <h6 className={"fs-base fw-semibold mb-0"}>Nick Benoit</h6>
                           </div>
                         </a>
                       </div>
@@ -483,7 +525,7 @@ export default function LandingMedicalPage(): JSX.Element {
                         <a href={"https://www.instagram.com/mathiewroy/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
                           <img src={"/assets/img/vibe/icons/pfp/mathiew_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
-                            <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/mathiewroy/"} target="_blank">Mathiew Roy</a></h6>
+                            <h6 className={"fs-base fw-semibold mb-0"}>Mathiew Roy</h6>
                           </div>
                         </a>
                       </div>
@@ -502,14 +544,14 @@ export default function LandingMedicalPage(): JSX.Element {
                           <span className={"fs-sm text-muted"}>4 years dancing...</span>
                         </div>
                         <h6 className={"h6 mb-0"}>
-                        Always great times, great dances and great people at Vibe Salsa
+                          Always great times, great dances and great people at Vibe Salsa
                         </h6>
                       </div>
                       <div className={"card-footer py-4"}>
                         <a href={"https://www.instagram.com/danielvilleneuve9724/"} target="_blank" className={"d-flex align-items-center text-decoration-none"}>
                           <img src={"/assets/img/vibe/icons/pfp/dan_pfp.webp"} className={"rounded"} width={48} alt={"Avatar"} />
                           <div className={"ps-3"}>
-                            <h6 className={"fs-base fw-semibold mb-0"}><a href={"https://www.instagram.com/danielvilleneuve9724/"} target="_blank">Dan Villeneuve</a></h6>
+                            <h6 className={"fs-base fw-semibold mb-0"}>Dan Villeneuve</h6>
                           </div>
                         </a>
                       </div>

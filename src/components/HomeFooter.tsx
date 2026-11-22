@@ -40,9 +40,15 @@ export default function HomeFooter(): JSX.Element {
                                     </ul>
                                 </div>
                             </div>
-                            <div className={"col-xl-4 col-lg-5 pt-2 pt-lg-0"}>
-                                <h6 className={"mb-2"}>Contact Us</h6>
-                                <a href={"mailto:email@example.com"} className={"fw-medium"}>vibesalsa@gmail.com</a>
+                            <div className={"col-xl-4 col-lg-3 pt-2 pt-lg-0"}>
+                                <h6 className={"mb-2"}>
+                                    <a href={"#contact-us"} className={"d-block text-dark dropdown-toggle d-lg-none py-2"} data-bs-toggle={"collapse"}>Contact Us</a>
+                                </h6>
+                                <div id={"contact-us"} className={"collapse d-lg-block"} data-bs-parent={"#footer-links"}>
+                                    <ul className={"nav flex-column mb-2 mb-lg-0"}>
+                                        <li className={"nav-item"}><a href={"mailto:email@example.com"} className={"fw-medium text-decoration-none"}>vibesalsa@gmail.com</a></li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                     </div>

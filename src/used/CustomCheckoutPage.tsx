@@ -3,21 +3,9 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import HomeNavbar from '../components/HomeNavbar.tsx'
 import HomeFooter from '../components/HomeFooter.tsx'
 import { useThemeEffects } from '../hooks/useThemeEffects'
+import packageOptions from './packages.tsx'
 
-type PackageOption = {
-  id: string
-  name: string
-  description: string
-  price: number
-}
-
-const PACKAGES: PackageOption[] = [
-  { id: 'drop-in', name: 'Drop-In Class', description: 'One salsa or bachata class.', price: 22 },
-  { id: 'flex-pass', name: 'Flex Pass', description: '10 classes to use any Tuesday or Thursday.', price: 160 },
-  { id: 'session-pass', name: 'Session Pass', description: 'Full session of group classes.', price: 180 },
-  { id: 'private', name: 'Private Class', description: 'One-hour private lesson.', price: 80 },
-  { id: 'academy', name: 'Vibe Academy', description: 'Structured academy program.', price: 250 },
-]
+const PACKAGES = packageOptions
 
 function formatPrice(value: number) {
   return new Intl.NumberFormat('en-CA', { style: 'currency', currency: 'CAD' }).format(value)
@@ -64,10 +52,11 @@ export default function CustomCheckoutPage(): JSX.Element {
 
   return (
     <div ref={rootRef}>
+      
       <main className="page-wrapper">
-        <HomeNavbar type="absolute" />
+        <HomeNavbar type="relative" />
 
-        <section className="container pt-5 mt-5 mb-5 pb-lg-3">
+        <section className="container mt-lg-3 mt-0 mb-5 pb-lg-3">
           <nav className="pt-4 mb-4" aria-label="breadcrumb">
             <ol className="breadcrumb mb-0">
               <li className="breadcrumb-item">
@@ -79,8 +68,8 @@ export default function CustomCheckoutPage(): JSX.Element {
 
           <div className="row pb-2">
             <div className="col-lg-8">
-              <h1 className="h2 mb-2">Checkout</h1>
-              <p className="fs-lg text-muted mb-4">Select the packages you want, then complete the form to finish your order.</p>
+              <h1 className="mb-0">Checkout</h1>
+              <p className="fs-md text-muted mb-2">Select the packages you want, then complete the form to finish your order.</p>
             </div>
           </div>
 
