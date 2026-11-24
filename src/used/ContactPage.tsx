@@ -98,8 +98,54 @@ export default function ContactPage(): JSX.Element {
           </div>
         </section>
 
+
+        {/* Contact form */}
+        <section className={"position-relative pt-2"}>
+          <div className={"container position-relative zindex-5 pb-2 pb-md-4 pb-lg-5"}>
+            <div className={"row justify-content-center text-center pt-xl-2 pb-4 mb-1 mb-lg-3"}>
+              <div className={"col-xl-6 col-lg-7 col-md-8 col-sm-11"}>
+                <h2 className={"mb-4"}>Message Us Through the Form Below</h2>
+                <p className={"text-muted mb-0"}>Just fill in a few details about who you are and what you're interested in and we will get in touch as soon as possible through the email you provide.</p>
+              </div>
+            </div>
+            <div className={"row justify-content-center"}>
+              <div className={"col-lg-8 col-md-10"}>
+                <form className={"row needs-validation"} noValidate>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"fn"} className={"form-label"}>First name</label>
+                    <input type={"text"} id={"fn"} className={"form-control"} required />
+                    <div className={"invalid-feedback"}>Please, enter your first name!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"ln"} className={"form-label"}>Last name</label>
+                    <input type={"text"} id={"ln"} className={"form-control"} required />
+                    <div className={"invalid-feedback"}>Please, enter your last name!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"email"} className={"form-label"}>Email address</label>
+                    <input type={"email"} id={"email"} className={"form-control"} required />
+                    <div className={"invalid-feedback"}>Please, provide a valid email address!</div>
+                  </div>
+                  <div className={"col-sm-6 mb-4"}>
+                    <label htmlFor={"phone"} className={"form-label"}>Phone</label>
+                    <input type={"text"} id={"phone"} className={"form-control"} data-format={"{\"numericOnly\": true, \"delimiters\": [\"(\", \") \", \" \", \" \"], \"blocks\": [0, 3, 3, 4]}"} placeholder={"(___) ___ ____"} />
+                  </div>
+                  <div className={"col-12 mb-4"}>
+                    <label htmlFor={"message"} className={"form-label"}>Message</label>
+                    <textarea id={"message"} className={"form-control"} rows={4} required></textarea>
+                    <div className={"invalid-feedback"}>Please, enter your message!</div>
+                  </div>
+                  <div className={"col-12 text-center pt-2 pt-md-3 pt-lg-4"}>
+                    <button type={"submit"} className={"btn btn-primary shadow-primary btn-lg"}>Send message</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* FAQ (Accordion) */}
-        <section className={"container mb-5"}>
+        <section className={"container my-5"}>
           <div className={"bg-secondary rounded-3 py-5 px-3 px-sm-4 px-md-0"}>
             <h2 className={"text-center pt-md-1 pt-lg-3 pt-xl-4 pb-4 mt-xl-1 mb-2"}>Frequently Asked Questions</h2>
             <div className={"row justify-content-center pb-lg-4 pb-xl-5"}>
@@ -186,50 +232,6 @@ export default function ContactPage(): JSX.Element {
           </div>
         </section>
 
-        {/* Contact form */}
-        <section className={"position-relative pt-2 pt-lg-5 pb-5"}>
-          <div className={"container position-relative zindex-5 pb-2 pb-md-4 pb-lg-5"}>
-            <div className={"row justify-content-center text-center pt-xl-2 pb-4 mb-1 mb-lg-3"}>
-              <div className={"col-xl-6 col-lg-7 col-md-8 col-sm-11"}>
-                <h2 className={"mb-4"}>Message Us Through the Form Below</h2>
-                <p className={"text-muted mb-0"}>Just fill in a few details about who you are and what you're interested in and we will get in touch as soon as possible through the email you provide.</p>
-              </div>
-            </div>
-            <div className={"row justify-content-center"}>
-              <div className={"col-lg-8 col-md-10"}>
-                <form className={"row needs-validation"} noValidate>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"fn"} className={"form-label"}>First name</label>
-                    <input type={"text"} id={"fn"} className={"form-control"} required />
-                    <div className={"invalid-feedback"}>Please, enter your first name!</div>
-                  </div>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"ln"} className={"form-label"}>Last name</label>
-                    <input type={"text"} id={"ln"} className={"form-control"} required />
-                    <div className={"invalid-feedback"}>Please, enter your last name!</div>
-                  </div>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"email"} className={"form-label"}>Email address</label>
-                    <input type={"email"} id={"email"} className={"form-control"} required />
-                    <div className={"invalid-feedback"}>Please, provide a valid email address!</div>
-                  </div>
-                  <div className={"col-sm-6 mb-4"}>
-                    <label htmlFor={"phone"} className={"form-label"}>Phone</label>
-                    <input type={"text"} id={"phone"} className={"form-control"} data-format={"{\"numericOnly\": true, \"delimiters\": [\"(\", \") \", \" \", \" \"], \"blocks\": [0, 3, 3, 4]}"} placeholder={"(___) ___ ____"} />
-                  </div>
-                  <div className={"col-12 mb-4"}>
-                    <label htmlFor={"message"} className={"form-label"}>Message</label>
-                    <textarea id={"message"} className={"form-control"} rows={4} required></textarea>
-                    <div className={"invalid-feedback"}>Please, enter your message!</div>
-                  </div>
-                  <div className={"col-12 text-center pt-2 pt-md-3 pt-lg-4"}>
-                    <button type={"submit"} className={"btn btn-primary shadow-primary btn-lg"}>Send message</button>
-                  </div>
-                </form>
-              </div>
-            </div>
-          </div>
-        </section>
 
       </main>
 

@@ -64,14 +64,18 @@ export default function ShopPage(): JSX.Element {
   const numberOfPages = Math.ceil(searchedPackages.length / itemsPerPage)
   const pageButton = []
 
-  for (let i = 1; i <= numberOfPages; i++) {
-    pageButton.push(
-      <li className={"page-item"} aria-current={"page"} onClick={(event) => changePage(event, i)}>
-        <span className={page === i ? "page-link active" : "page-link"}>
-          {i}
-        </span>
-      </li>
-    )
+  // If there are more than 1 page, show the page buttons
+  if (numberOfPages > 1) {
+    for (let i = 1; i <= numberOfPages; i++) {
+      pageButton.push(
+        <li className={"page-item"} aria-current={"page"} onClick={(event) => changePage(event, i)} style={{ cursor: "pointer" }}>
+          <span className={page === i ? "page-link active" : "page-link"}>
+            {i}
+          </span>
+        </li>
+      )
+    }
+
   }
 
   return (
@@ -100,6 +104,7 @@ export default function ShopPage(): JSX.Element {
                 <a href={"/"}><i className={"bx bx-home-alt fs-lg me-1"}></i>Home</a>
               </li>
               <li className={"breadcrumb-item active"} aria-current={"page"}>Shop</li>
+              <li className="breadcrumb-item"><a href="/checkout">Checkout</a></li>
             </ol>
           </nav>
 
@@ -168,11 +173,13 @@ export default function ShopPage(): JSX.Element {
           ))}
 
           {/* Pagination: Basic example */}
-          <nav className={"mb-5"} aria-label={"Page navigation example"}>
-            <ul className={"pagination justify-content-center"}>
-              {pageButton}
-            </ul>
-          </nav>
+          {numberOfPages > 1 ? (
+            <nav className={"mb-5"} aria-label={"Page navigation example"}>
+              <ul className={"pagination justify-content-center"}>
+                {pageButton}
+              </ul>
+            </nav>
+          ) : null}
 
 
         </section>
