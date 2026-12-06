@@ -10,8 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@stripe/react-stripe-js": "^8.0.0",
+    "@stripe/stripe-js": "^10.5.0",
     "bootstrap": "^5.3.8",
     "cleave.js": "^1.6.0",
+    "dotenv": "^18.0.10",
     "imagesloaded": "^5.0.0",
     "jquery": "^4.1.0",
     "lightgallery": "^2.7.2",

@@ -55,9 +55,13 @@ export default function ShopPage(): JSX.Element {
   )
 
   const keyword = search.trim().toLowerCase();
-  const searchedPackages = filteredPackages.filter((item) =>
+  const almostPackages = filteredPackages.filter((item) =>
     item.name.toLowerCase().includes(keyword)
   )
+
+const searchedPackages = almostPackages.filter((item) =>
+    item.day === "Tuesday" || item.day === ""
+)
 
 
   const visiblePackages = searchedPackages.slice(first, last)

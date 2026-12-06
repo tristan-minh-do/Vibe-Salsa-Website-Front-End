@@ -1,6 +1,6 @@
 import { useRef, type JSX } from 'react'
 import { useThemeEffects } from '../hooks/useThemeEffects'
-import { DarkFooter, DarkNavbar, HomeFooter } from '../components'
+import { DarkNavbar, HomeFooter } from '../components'
 
 /** Converted from src/pages/contacts-v1.html. Original HTML was not modified. */
 export default function ContactPage(): JSX.Element {

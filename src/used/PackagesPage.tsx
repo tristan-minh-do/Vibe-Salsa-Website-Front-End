@@ -73,7 +73,7 @@ export default function PackagesPage(): JSX.Element {
                       <div className={"text-muted mb-5"}>per entry (after division)</div>
                     </div>
                     <div className={"card-footer border-0 text-center pt-0 pb-4"}>
-                      <a href={"#packages"} className={"btn btn-outline-primary btn-lg"}>Select class</a>
+                      <a href={"#packages"} className={"btn btn-outline-primary btn-lg" }>Select class</a>
                     </div>
                   </div>
                 </div>
@@ -89,7 +89,7 @@ export default function PackagesPage(): JSX.Element {
                       <div className={"opacity-50 mb-5"}>per entry (after division)</div>
                     </div>
                     <div className={"card-footer border-0 text-center pt-0 pb-4"}>
-                      <a href={"/checkout"} className={"btn btn-light btn-lg shadow-secondary"}>Add to cart</a>
+                      <a href={""} className={"btn btn-light btn-lg shadow-secondary"} data-bs-toggle={"modal"} data-bs-target="#salsaBachataModal">Add to cart</a>
                     </div>
                   </div>
                 </div>
@@ -105,7 +105,7 @@ export default function PackagesPage(): JSX.Element {
                       <div className={"text-muted mb-5"}>per entry (after division)</div>
                     </div>
                     <div className={"card-footer border-0 text-center pt-0 pb-4"}>
-                      <a href={"#prices"} className={"btn btn-outline-primary btn-lg"}>Select pass</a>
+                      <a href={""} className={"btn btn-outline-primary btn-lg"} data-bs-toggle={"modal"} data-bs-target="#socialModal">Select pass</a>
                     </div>
                   </div>
                 </div>
@@ -421,7 +421,7 @@ export default function PackagesPage(): JSX.Element {
         price2={60}
         value2="8 Classes + 4 Socials"
         expires2="never expires"
-        title3="Combo 6-Week Pass"
+        title3="6-Week Combo Pass"
         price3={75}
         value3="12 Classes + 6 Socials"
         expires3="expires every 6-Week Session" />
@@ -436,7 +436,7 @@ export default function PackagesPage(): JSX.Element {
         price2={40}
         value2="4 Classes + 4 Socials"
         expires2="never expires"
-        title3="Salsa 6-Week Pass"
+        title3="6-Week Salsa Pass"
         price3={55}
         value3="6 Classes + 6 Socials"
         expires3="expires every 6-Week Session" />
@@ -451,7 +451,7 @@ export default function PackagesPage(): JSX.Element {
         price2={40}
         value2="4 Classes + 4 Socials"
         expires2="never expires"
-        title3="Bachata 6-Week Pass"
+        title3="6-Week Bachata Pass"
         price3={55}
         value3="6 Classes + 6 Socials"
         expires3="expires every 6-Week Session" />
@@ -467,7 +467,7 @@ export default function PackagesPage(): JSX.Element {
         price2={25}
         value2="4 Socials"
         expires2="never expires"
-        title3="Social 6-Week Pass"
+        title3="6-Week Social Pass"
         price3={30}
         value3="6 Socials"
         expires3="expires every 6-Week Session" />

@@ -4,7 +4,6 @@ import HomeNavbar from '../components/HomeNavbar.tsx'
 import HomeFooter from '../components/HomeFooter.tsx'
 import { useThemeEffects } from '../hooks/useThemeEffects'
 import packageOptions from './packages.tsx'
-// import Toaster, { toast } from "react-hot-toast"
 
 import { useCart } from '../hooks/cartContext.ts'
 
@@ -28,6 +27,7 @@ export default function CustomCheckoutPage(): JSX.Element {
     phone: '',
     notes: ''
   })
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   function handleForm(event: any) {
     const { name, value } = event.currentTarget
@@ -50,7 +50,7 @@ export default function CustomCheckoutPage(): JSX.Element {
 
   const total = inCart.reduce((sum, item) => sum + item.total, 0)
 
-  const handleSubmit = (event: any) => {
+  const handleSubmit = async (event: any) => {
     event.preventDefault()
     const form = event.currentTarget
     if (inCart.length === 0) {
@@ -61,7 +61,34 @@ export default function CustomCheckoutPage(): JSX.Element {
       form.classList.add('was-validated')
       return
     }
-    navigate('/purchases')
+
+    setIsSubmitting(true);
+
+    try {
+      const response = await fetch(
+        `${import.meta.env.VITE_API_URL}/api/stripe/create-checkout-session`,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ items })
+        }
+      );
+
+      if (!response.ok) {
+        throw new Error("Unable to create checkout session.");
+      }
+
+      const data = await response.json();
+
+      window.location.href = data.url; // THIS WILL REDIRECT THE USER TO THE RETURNED URL FROM session
+
+    } catch (error) {
+      console.error(error);
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -112,10 +139,15 @@ export default function CustomCheckoutPage(): JSX.Element {
                                     </span>
                                     <span className="d-block fs-sm text-muted mt-1">{item.description}</span>
                                   </span>
-                                  <div className="btn-group position-relative mt-3" role="group" aria-label="First group">
-                                    <button type="button" className="btn btn-outline-secondary btn-sm" onClick={() => decreaseItems(item.no)}>-</button>
-                                    <button type="button" className="btn btn-outline-secondary btn-sm disabled">{item.quantity}</button>
-                                    <button type="button" className="btn btn-outline-secondary btn-sm" onClick={() => addItems(item.no, 1)}>+</button>
+                                  <div className="d-flex justify-content-between align-items-center mt-3">
+                                    <div className="btn-group position-relative" role="group" aria-label="First group">
+                                      <button type="button" className="btn btn-outline-secondary btn-sm" onClick={() => decreaseItems(item.no)}>-</button>
+                                      <button type="button" className="btn btn-outline-secondary btn-sm disabled">{item.quantity}</button>
+                                      <button type="button" className="btn btn-outline-secondary btn-sm" onClick={() => addItems(item.no, 1)}>+</button>
+                                    </div>
+                                    <div className="fw-semibold">
+                                      <em>{item.day}</em>
+                                    </div>
                                   </div>
                                 </div>
                               </div>
@@ -189,8 +221,8 @@ export default function CustomCheckoutPage(): JSX.Element {
                       <span className="fw-semibold">Total</span>
                       <span className="h5 mb-0">{formatPrice(total)}</span>
                     </div>
-                    <button type="submit" className="btn btn-primary btn-lg w-100" disabled={inCart.length === 0}>
-                      Complete checkout
+                    <button type="submit" className="btn btn-primary btn-lg w-100" disabled={isSubmitting || !(inCart.length > 0)}>
+                      {isSubmitting ? "Redirecting..." : "Complete checkout"}
                     </button>
                     <p className="fs-sm text-muted text-center mt-3 mb-0">
                       After you submit, you will be taken to your purchases.
